@@ -1,0 +1,194 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>每日財經雷達</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@112,800&family=Archivo:wght@400;600&family=Noto+Sans+TC:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+/* VOICE work: a morning briefing desk for one investor
+   IDEA a Swiss departure board: each story is a timed departure, grouped by line (market)
+   PICTURE the category × sentiment board: one row per market, red/grey/black blocks per story
+   COLOUR white ground, black ink, signal red for negative, black for positive, grey for neutral
+   TYPE Archivo wide 800 for numerals and titles + Noto Sans TC for Chinese text
+   LAYOUT laptop: title + figures left, board right; below, trends then the searchable list with hanging times. phone: stacked */
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#dcdcdc,#2c2c2c);--red:light-dark(#e4002b,#ff4d6a);--grey:light-dark(#b9b9b9,#5a5a5a);--soft:light-dark(#f4f4f4,#181818)}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 "Archivo","Noto Sans TC",system-ui,sans-serif;overflow-x:clip}
+.band{padding-block:clamp(24px,3.5vw,48px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.wrap{max-width:1240px;margin:0 auto}
+.top{border-top:8px solid var(--ink)}
+.head{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:clamp(24px,4vw,56px);align-items:start}
+h1{font:800 clamp(32px,4.4vw,48px)/1.08 "Noto Sans TC","Archivo",sans-serif;letter-spacing:-.02em;margin:0 0 6px}
+.date{display:flex;gap:10px;align-items:center;flex-wrap:wrap;color:var(--mute);margin-bottom:22px}
+select,input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);border:1.5px solid var(--ink);border-radius:0;padding:8px 10px;min-height:44px}
+.finding{font-size:19px;line-height:1.5;font-weight:600;margin:0 0 24px;max-width:34em}
+.figs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));border-top:2px solid var(--ink)}
+.figs div{padding:12px 12px 0 0}
+.figs b{display:block;font:800 clamp(34px,4vw,48px)/1 "Archivo",sans-serif;font-stretch:112%;font-variant-numeric:tabular-nums}
+.figs span{color:var(--mute);font-size:14px}
+.board{border-top:2px solid var(--ink)}
+.board h2,.sec h2{font:800 20px/1.3 "Noto Sans TC",sans-serif;margin:12px 0 14px}
+.row{display:grid;grid-template-columns:6.5em minmax(0,1fr) 2.4em;gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);cursor:pointer;background:none;border-left:0;border-right:0;border-top:0;width:100%;font:inherit;color:inherit;text-align:left}
+.row:hover .lab,.row[aria-pressed=true] .lab{color:var(--red)}
+.lab{font-weight:600;white-space:nowrap}
+.blocks{display:flex;gap:3px;height:26px}
+.blocks i{flex:0 0 auto;width:clamp(14px,2.4vw,26px);background:var(--grey)}
+.blocks i.p{background:var(--ink)}
+.blocks i.n{background:var(--red)}
+.cnt{font:800 18px "Archivo",sans-serif;font-variant-numeric:tabular-nums;text-align:right}
+.key{display:flex;gap:18px;flex-wrap:wrap;color:var(--mute);font-size:14px;margin-top:10px}
+.key i{display:inline-block;width:12px;height:12px;margin-right:6px;vertical-align:-1px}
+.cols{display:grid;grid-template-columns:minmax(0,7fr) minmax(0,5fr);gap:clamp(24px,4vw,56px)}
+.sec{border-top:2px solid var(--ink)}
+.trends{margin:0;padding:0;list-style:none}
+.trends li{display:grid;grid-template-columns:2.2em minmax(0,1fr);padding:10px 0;border-bottom:1px solid var(--line)}
+.trends li b{font:800 22px/1.2 "Archivo",sans-serif;color:var(--red)}
+.tick{display:grid;grid-template-columns:repeat(auto-fill,minmax(8.5em,1fr));gap:0 16px}
+.tick button{display:flex;justify-content:space-between;gap:8px;padding:8px 0;border:0;border-bottom:1px solid var(--line);background:none;font:inherit;color:inherit;cursor:pointer;min-height:40px}
+.tick button:hover{color:var(--red)}
+.tick em{font-style:normal;font-weight:800;font-variant-numeric:tabular-nums}
+.hist{display:flex;align-items:flex-end;gap:6px;height:90px;border-bottom:2px solid var(--ink);margin-top:8px}
+.hist div{flex:1 1 0;max-width:48px;display:flex;flex-direction:column-reverse;gap:1px}
+.hist s{display:block;text-decoration:none}
+.histlab{display:flex;gap:6px;font-size:13px;color:var(--mute);margin-top:4px}
+.histlab span{flex:1 1 0;max-width:48px;text-align:center;white-space:nowrap}
+.tools{display:flex;gap:10px;flex-wrap:wrap;align-items:center;margin-bottom:8px}
+.tools input{flex:1 1 260px}
+.chips{display:flex;gap:6px;flex-wrap:wrap;margin:10px 0 4px}
+.chip{border:1.5px solid var(--ink);background:var(--bg);color:var(--ink);font:inherit;font-size:14px;padding:6px 12px;min-height:36px;cursor:pointer}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.meta{color:var(--mute);font-size:14px;margin:6px 0 0}
+.list{margin:0;padding:0;list-style:none}
+.item{display:grid;grid-template-columns:5.6em minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.t{font:800 22px/1.1 "Archivo",sans-serif;font-stretch:112%;font-variant-numeric:tabular-nums}
+.t small{display:block;font:400 13px/1.4 "Noto Sans TC",sans-serif;color:var(--mute);margin-top:4px}
+.item h3{font:600 17px/1.45 "Noto Sans TC",sans-serif;margin:0 0 4px}
+.item h3 a{color:inherit;text-decoration:none}
+.item h3 a:hover{text-decoration:underline;text-decoration-color:var(--red)}
+.orig{color:var(--mute);font-size:14px;margin:0 0 6px;overflow-wrap:anywhere}
+.item p.s{margin:0 0 8px}
+.tags{display:flex;gap:6px;flex-wrap:wrap;font-size:13px}
+.tags span{border:1px solid var(--line);padding:1px 7px}
+.tags .sp{border-color:var(--ink);font-weight:600}
+.tags .sn{border-color:var(--red);color:var(--red);font-weight:600}
+.empty{padding:28px 0;color:var(--mute)}
+.foot{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
+mark{background:color-mix(in srgb,var(--red) 22%,transparent);color:inherit}
+@media(max-width:860px){.head,.cols{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:600px){.item{grid-template-columns:minmax(0,1fr);gap:4px}.t{font-size:18px}.t small{display:inline;margin-left:8px}.row{grid-template-columns:5em minmax(0,1fr) 2em}.blocks i{width:10px}}
+</style>
+
+<div class="band top"><div class="wrap head">
+  <div>
+    <h1>每日財經雷達</h1>
+    <div class="date"><label for="day">摘要日期</label><select id="day"></select><span id="srcs"></span></div>
+    <p class="finding" id="finding">載入中…</p>
+    <div class="figs">
+      <div><b id="fTotal">–</b><span>則新聞</span></div>
+      <div><b id="fPos">–</b><span>則偏正面</span></div>
+      <div><b id="fNeg">–</b><span>則偏負面</span></div>
+    </div>
+  </div>
+  <div class="board">
+    <h2>各市場消息看板</h2>
+    <div id="board"></div>
+    <div class="key"><span><i style="background:var(--ink)"></i>正面</span><span><i style="background:var(--grey)"></i>中性</span><span><i style="background:var(--red)"></i>負面</span><span>點一列可篩選下方新聞</span></div>
+  </div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap cols">
+  <div class="sec">
+    <h2>今日趨勢觀察</h2>
+    <ol class="trends" id="trends"></ol>
+    <p class="meta">新聞整理與趨勢觀察，不構成投資建議。</p>
+  </div>
+  <div class="sec">
+    <h2>最常被提到的代號</h2>
+    <div class="tick" id="tick"></div>
+    <h2 style="margin-top:26px">每日則數</h2>
+    <div class="hist" id="hist"></div>
+    <div class="histlab" id="histlab"></div>
+  </div>
+</div></div>
+
+<div class="band" style="padding-top:0"><div class="wrap sec">
+  <h2>新聞資料庫</h2>
+  <div class="tools">
+    <input id="q" type="search" placeholder="搜尋標題、摘要或代號，例如 NVDA、2330、散熱">
+    <select id="scope"><option value="day">只看所選日期</option><option value="all">搜尋全部日期</option></select>
+  </div>
+  <div class="chips" id="cats"></div>
+  <div class="chips" id="sents"></div>
+  <p class="meta" id="count"></p>
+  <ol class="list" id="list"></ol>
+</div></div>
+
+<div class="band foot"><div class="wrap">來源：MarketWatch、TradingView、鉅亨網、CoinDesk、Cointelegraph。中文摘要由 Claude 整理翻譯，請以原文為準。</div></div>
+
+<script>
+{
+const CATS=["美股","台股","半導體","AI","總經","加密貨幣"];
+const SENTS=["正面","中性","負面"];
+const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const $=id=>document.getElementById(id);
+let days=[],cur=null,cat=null,sent=null;
+const sc=s=>s==="正面"?"p":s==="負面"?"n":"";
+const fmtT=p=>{if(!p||p.length<11)return"";const d=new Date(p);if(isNaN(d))return"";return d.toLocaleTimeString("zh-TW",{hour:"2-digit",minute:"2-digit",hour12:false,timeZone:"Asia/Taipei"})};
+const fmtD=p=>{const d=new Date(p);if(isNaN(d)||!p||p.length<11)return p?p.slice(5,10).replace("-","/"):"";return d.toLocaleDateString("zh-TW",{month:"numeric",day:"numeric",timeZone:"Asia/Taipei"})};
+
+function boot(data){
+  days=data.slice().sort((a,b)=>b.digest_date.localeCompare(a.digest_date));
+  $("day").innerHTML=days.map(d=>`<option value="${esc(d.digest_date)}">${esc(d.digest_date)}</option>`).join("");
+  $("day").onchange=()=>pick($("day").value);
+  $("q").oninput=list;$("scope").onchange=list;
+  $("cats").innerHTML=["全部",...CATS].map(c=>`<button class="chip" data-c="${esc(c)}">${esc(c)}</button>`).join("");
+  $("sents").innerHTML=["全部影響",...SENTS].map(c=>`<button class="chip" data-s="${esc(c)}">${esc(c)}</button>`).join("");
+  $("cats").onclick=e=>{const b=e.target.closest("button");if(!b)return;cat=b.dataset.c==="全部"?null:b.dataset.c;list()};
+  $("sents").onclick=e=>{const b=e.target.closest("button");if(!b)return;sent=b.dataset.s==="全部影響"?null:b.dataset.s;list()};
+  hist();pick(days[0].digest_date);
+}
+function pick(d){
+  cur=days.find(x=>x.digest_date===d)||days[0];
+  $("day").value=cur.digest_date;
+  const it=cur.items;
+  $("srcs").textContent=(cur.sources||[]).join("、");
+  $("finding").textContent=(cur.trends&&cur.trends[0])||"";
+  $("fTotal").textContent=it.length;
+  $("fPos").textContent=it.filter(x=>x.sentiment==="正面").length;
+  $("fNeg").textContent=it.filter(x=>x.sentiment==="負面").length;
+  $("board").innerHTML=CATS.map(c=>{
+    const r=it.filter(x=>x.categories.includes(c)).sort((a,b)=>SENTS.indexOf(a.sentiment)-SENTS.indexOf(b.sentiment));
+    return `<button class="row" data-c="${esc(c)}" aria-pressed="false"><span class="lab">${esc(c)}</span><span class="blocks">${r.map(x=>`<i class="${sc(x.sentiment)}" title="${esc(x.title_zh)}"></i>`).join("")}</span><span class="cnt">${r.length}</span></button>`}).join("");
+  $("board").onclick=e=>{const b=e.target.closest(".row");if(!b)return;cat=cat===b.dataset.c?null:b.dataset.c;list();$("q").scrollIntoView({behavior:"smooth",block:"start"})};
+  $("trends").innerHTML=(cur.trends||[]).map((t,i)=>`<li><b>${i+1}</b><span>${esc(t)}</span></li>`).join("");
+  const tc={};it.forEach(x=>(x.tickers||[]).forEach(k=>tc[k]=(tc[k]||0)+1));
+  const top=Object.entries(tc).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,12);
+  $("tick").innerHTML=top.map(([k,n])=>`<button data-k="${esc(k)}"><span>${esc(k)}</span><em>${n}</em></button>`).join("")||'<p class="meta">今日沒有標記代號</p>';
+  $("tick").onclick=e=>{const b=e.target.closest("button");if(!b)return;$("q").value=b.dataset.k;list();$("q").scrollIntoView({behavior:"smooth",block:"start"})};
+  list();
+}
+function hist(){
+  const ds=days.slice(0,14).reverse();
+  const mx=Math.max(1,...ds.map(d=>d.items.length));
+  $("hist").innerHTML=ds.map(d=>`<div title="${esc(d.digest_date)}：${d.items.length} 則">${SENTS.slice().reverse().map(s=>{const n=d.items.filter(x=>x.sentiment===s).length;return n?`<s style="height:${n/mx*84}px;background:var(--${s==="正面"?"ink":s==="負面"?"red":"grey"})"></s>`:""}).join("")}</div>`).join("");
+  $("histlab").innerHTML=ds.map(d=>`<span>${esc(d.digest_date.slice(5).replace("-","/"))}</span>`).join("");
+}
+function list(){
+  const q=$("q").value.trim().toLowerCase();
+  const pool=$("scope").value==="all"?days.flatMap(d=>d.items):cur.items;
+  const r=pool.filter(x=>(!cat||x.categories.includes(cat))&&(!sent||x.sentiment===sent)&&(!q||[x.title_zh,x.title_orig,x.summary_zh,x.source,...(x.tickers||[]),...x.categories].join(" ").toLowerCase().includes(q)));
+  document.querySelectorAll("#cats .chip").forEach(b=>b.setAttribute("aria-pressed",String((b.dataset.c==="全部"&&!cat)||b.dataset.c===cat)));
+  document.querySelectorAll("#sents .chip").forEach(b=>b.setAttribute("aria-pressed",String((b.dataset.s==="全部影響"&&!sent)||b.dataset.s===sent)));
+  document.querySelectorAll("#board .row").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.c===cat)));
+  $("count").textContent=`共 ${r.length} 則`+(q?`，關鍵字「${$("q").value.trim()}」`:"")+(cat?`，類別：${cat}`:"")+(sent?`，影響：${sent}`:"");
+  const hl=s=>{const e=esc(s);if(!q)return e;const qq=esc(q).replace(/[.*+?^${}()|[\]\\]/g,"\\$&");return e.replace(new RegExp(qq,"gi"),m=>`<mark>${m}</mark>`)};
+  $("list").innerHTML=r.length?r.map(x=>`<li class="item"><div class="t">${esc(fmtT(x.published_at)||"––")}<small>${esc(fmtD(x.published_at))}｜${esc(x.source)}</small></div><div><h3><a href="${esc(x.url)}" target="_blank" rel="noopener">${hl(x.title_zh)}</a></h3>${x.title_orig&&x.title_orig!==x.title_zh?`<p class="orig">${hl(x.title_orig)}</p>`:""}<p class="s">${hl(x.summary_zh)}</p><div class="tags"><span class="s${sc(x.sentiment)}">${esc(x.sentiment)}</span>${x.categories.map(c=>`<span>${esc(c)}</span>`).join("")}${(x.tickers||[]).map(k=>`<span>${hl(k)}</span>`).join("")}</div></div></li>`).join(""):'<li class="empty">沒有符合條件的新聞，試試換個關鍵字或清除篩選。</li>';
+}
+fetch("news.json").then(r=>{if(!r.ok)throw 0;return r.json()}).then(boot).catch(()=>{$("finding").textContent="新聞資料載入失敗，請重新整理頁面。"});
+}
+</script>
