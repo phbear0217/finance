@@ -1,0 +1,414 @@
+{
+  "digest_date": "2026-12-01",
+  "generated_at": "2026-12-01T06:53:54+08:00",
+  "sources": [
+    "MarketWatch",
+    "CoinDesk",
+    "Cointelegraph"
+  ],
+  "trends": [
+    "加密市場 11 月以近 25% 跌幅收尾，創 2022 年 6 月以來最差單月：比特幣 ETF 連五週流出近 60 億美元、幣安保護基金轉出比特幣、WLFI 借款疑慮擴大，資金面與信心面同時承壓；美股則已自月初急跌反彈，兩者明顯脫鉤。",
+    "本週關鍵在總經與指數事件：美國就業數據、Strategy 正式退出 MSCI（可能帶來被動賣壓）、黃仁勳赴國會，皆可能牽動風險資產。",
+    "AI 交易進入「挑股」階段：大摩把晶片首選從輝達換成博通，資料中心互連（Marvell、Credo）與電力（Bloom Energy）受關注，同時也有分析警告高融資成本可能讓 AI 熱潮以信用緊縮收場。",
+    "加密產業持續往傳統金融靠攏：幣安上架逾千檔港股、XRP Ledger 開通借貸、馬來西亞推出伊斯蘭合規比特幣 ETF，礦企 Core Scientific 也借款轉型 AI 資料中心。",
+    "今日台股消息缺席：鉅亨網資料來源連兩天未更新，台股段落暫無新聞。"
+  ],
+  "items": [
+    {
+      "id": "2026-12-01-001",
+      "digest_date": "2026-12-01",
+      "source": "CoinDesk",
+      "categories": [
+        "加密貨幣",
+        "總經"
+      ],
+      "title_zh": "比特幣跌破 5.9 萬美元，11 月恐創 2022 年 6 月以來最差單月",
+      "title_orig": "Bitcoin on course to close worst month since June 2022",
+      "summary_zh": "美股自 11 月初的急跌中反彈，但比特幣仍在低檔徘徊，11 月跌幅接近 25%；利率走高與美元轉強持續壓抑加密資產，選擇權交易人轉買賣權避險。",
+      "tickers": [
+        "BTC"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.coindesk.com/markets/2026/11/30/bitcoin-set-for-november-drop-as-stocks-rebound-options-traders-turn-to-puts",
+      "published_at": "2026-11-30T11:30:00+00:00"
+    },
+    {
+      "id": "2026-12-01-002",
+      "digest_date": "2026-12-01",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "比特幣 ETF 11 月流出近 60 億美元，連五週淨流出",
+      "title_orig": "Bitcoin ETFs near $6B in outflows before November's final session",
+      "summary_zh": "美國現貨比特幣 ETF 已連續五週淨流出，11 月合計流出 57.8 億美元，淨資產降至 713.4 億美元。",
+      "tickers": [
+        "BTC"
+      ],
+      "sentiment": "負面",
+      "url": "https://cointelegraph.com/markets/btc-etf-near-6b-outflow-november-last-session",
+      "published_at": "2026-11-30T09:09:56+00:00"
+    },
+    {
+      "id": "2026-12-01-003",
+      "digest_date": "2026-12-01",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣",
+        "美股"
+      ],
+      "title_zh": "Strategy 在被剔除 MSCI 指數前加碼 1,195 枚比特幣",
+      "title_orig": "Strategy buys 1,195 Bitcoin ahead of MSCI index removal",
+      "summary_zh": "Strategy 斥資約 7,150 萬美元增持，總持幣達 852,500 枚；CoinDesk 另指出其退出 MSCI 指數可能引發被動資金賣壓，對比特幣價格形成壓力。",
+      "tickers": [
+        "MSTR",
+        "BTC"
+      ],
+      "sentiment": "中性",
+      "url": "https://cointelegraph.com/news/strategy-buy-1195-bitcoin-msci-index-removal",
+      "published_at": "2026-11-30T13:21:58+00:00"
+    },
+    {
+      "id": "2026-12-01-004",
+      "digest_date": "2026-12-01",
+      "source": "CoinDesk",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "幣安緊急保護基金比特幣已全數轉出",
+      "title_orig": "Binance's emergency fund is out of bitcoin, months after buying 15,000 BTC",
+      "summary_zh": "據報幣安週末把用戶保護基金中剩餘的 7,500 枚比特幣轉出，稱是因應未具名的監管要求，改補回 5 億美元 USDC，低於其自訂的 8 億美元下限。",
+      "tickers": [
+        "BNB",
+        "BTC"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.coindesk.com/markets/2026/11/30/binance-s-emergency-fund-is-out-of-bitcoin-nine-months-after-buying-15-000-btc",
+      "published_at": "2026-11-30T13:11:34+00:00"
+    },
+    {
+      "id": "2026-12-01-005",
+      "digest_date": "2026-12-01",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "WLFI 崩跌，World Liberty 在 Dolomite 的借款受檢視",
+      "title_orig": "WLFI crash puts World Liberty's Dolomite borrowing under scrutiny",
+      "summary_zh": "鏈上資料顯示 World Liberty 在 Dolomite 的 USD1 借貸池欠款約 3,120 萬美元，週日該池幾乎無可提領資金，川普家族相關專案的流動性疑慮擴大。",
+      "tickers": [
+        "WLFI",
+        "USD1"
+      ],
+      "sentiment": "負面",
+      "url": "https://cointelegraph.com/news/wlfi-crash-world-liberty-lending-dolomite",
+      "published_at": "2026-11-30T12:02:54+00:00"
+    },
+    {
+      "id": "2026-12-01-006",
+      "digest_date": "2026-12-01",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "幣安開放逾千檔港股與 ETF 交易",
+      "title_orig": "Binance add trading in over 1,000 Hong Kong-listed stocks and ETFs",
+      "summary_zh": "幣安計畫提供超過 1,000 檔香港上市股票與 ETF 交易，部分個股也會以代幣化的 bStocks 形式上架。",
+      "tickers": [
+        "BNB"
+      ],
+      "sentiment": "正面",
+      "url": "https://cointelegraph.com/news/binance-launch-1000-hong-kong-tokenized-stocks-etfs",
+      "published_at": "2026-11-30T13:07:10+00:00"
+    },
+    {
+      "id": "2026-12-01-007",
+      "digest_date": "2026-12-01",
+      "source": "CoinDesk",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "馬來西亞首檔現貨比特幣 ETF 上市，符合伊斯蘭教法",
+      "title_orig": "Malaysia's first spot bitcoin ETF gives retail investors a Shariah-compliant way to buy in",
+      "summary_zh": "馬來西亞推出首檔獲伊斯蘭教法認可、開放散戶投資的比特幣基金，過去同類產品僅限專業投資人。",
+      "tickers": [
+        "BTC"
+      ],
+      "sentiment": "正面",
+      "url": "https://www.coindesk.com/business/2026/11/30/malaysia-s-first-spot-bitcoin-etf-gives-retail-investors-a-shariah-compliant-way-to-buy-in",
+      "published_at": "2026-11-30T15:25:16+00:00"
+    },
+    {
+      "id": "2026-12-01-008",
+      "digest_date": "2026-12-01",
+      "source": "CoinDesk",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "Ripple 借貸機制獲足夠票數，XRP Ledger 將可支付利息",
+      "title_orig": "Ripple's lending system wins enough votes to bring interest payments to XRP Ledger",
+      "summary_zh": "XRP Ledger 升級通過後，XRP 與穩定幣持有人可放貸給經鏈下審核的企業，首批放款方據報已就位。",
+      "tickers": [
+        "XRP"
+      ],
+      "sentiment": "正面",
+      "url": "https://www.coindesk.com/tech/2026/11/30/ripple-s-lending-system-wins-enough-votes-to-bring-interest-payments-to-xrp-ledger",
+      "published_at": "2026-11-30T05:13:26+00:00"
+    },
+    {
+      "id": "2026-12-01-009",
+      "digest_date": "2026-12-01",
+      "source": "CoinDesk",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "拉美日常支付廣泛使用加密貨幣，用戶常不自知",
+      "title_orig": "Crypto powers daily payments across Latin America, frequently without users knowing",
+      "summary_zh": "穩定幣已融入拉丁美洲的儲蓄、匯款與跨境支付，很多使用者並未意識到背後是加密基礎設施。",
+      "tickers": [
+        "USDT",
+        "USDC"
+      ],
+      "sentiment": "正面",
+      "url": "https://www.coindesk.com/business/2026/11/30/crypto-powers-daily-payments-across-latin-america-frequently-without-users-knowing",
+      "published_at": "2026-11-30T15:08:11+00:00"
+    },
+    {
+      "id": "2026-12-01-010",
+      "digest_date": "2026-12-01",
+      "source": "CoinDesk",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "數位資產財庫公司（DAT）開始吸引激進投資人",
+      "title_orig": "DATs are attracting activist investors. Here's what shareholders can expect",
+      "summary_zh": "評論文章指出，股價跌破持幣淨值的加密財庫公司正成為激進投資人目標，公司可能需及早因應股東挑戰。",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://www.coindesk.com/opinion/2026/11/30/dats-are-attracting-activist-investors-here-s-what-shareholders-can-expect",
+      "published_at": "2026-11-30T15:53:47+00:00"
+    },
+    {
+      "id": "2026-12-01-011",
+      "digest_date": "2026-12-01",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "法國參議院推進 2027 預算，擬提高加密平台罰則",
+      "title_orig": "French Senate advances 2027 budget with higher proposed crypto fines",
+      "summary_zh": "提高加密平台罰款的提案仍須完成立法程序，參議院全院表決預定 12 月 9 日。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://cointelegraph.com/news/french-senate-approves-first-2027-budget-penalties-crypto-platforms",
+      "published_at": "2026-11-30T09:56:39+00:00"
+    },
+    {
+      "id": "2026-12-01-012",
+      "digest_date": "2026-12-01",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "拉美交易所 Buda 遭駭，19 萬名客戶資料外洩",
+      "title_orig": "Buda says hacker accessed 190K customers' data by guessing a password",
+      "summary_zh": "駭客靠猜中密碼取得約 19 萬名客戶資料，Buda 表示客戶資金與錢包未受影響。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://cointelegraph.com/news/buda-says-hacker-accessed-190k-customers-data-by-guessing-password",
+      "published_at": "2026-11-30T04:44:54+00:00"
+    },
+    {
+      "id": "2026-12-01-013",
+      "digest_date": "2026-12-01",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣",
+        "AI"
+      ],
+      "title_zh": "幣安前身 YZi Labs 兩年來投資機器人多於加密",
+      "title_orig": "YZi Labs invested more in robotics than crypto in 2025 and 2026",
+      "summary_zh": "前身為 Binance Labs 的 YZi Labs 兩年共投資 134 案、9.05 億美元，其中 2.42 億美元投入機器人領域，資金明顯轉向 AI 實體應用。",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://cointelegraph.com/news/yzi-labs-poured-more-capital-robotics-crypto-two-years",
+      "published_at": "2026-11-30T11:16:39+00:00"
+    },
+    {
+      "id": "2026-12-01-014",
+      "digest_date": "2026-12-01",
+      "source": "Cointelegraph",
+      "categories": [
+        "AI",
+        "美股"
+      ],
+      "title_zh": "Core Scientific 取得 11.25 億美元貸款擴建 AI 資料中心",
+      "title_orig": "Core Scientific secures $1.125B loan for AI data center expansion",
+      "summary_zh": "已動用其中 9.25 億美元用於資料中心建設，另有 2 億美元可在符合條件後提取，礦企轉型 AI 算力的趨勢持續。",
+      "tickers": [
+        "CORZ"
+      ],
+      "sentiment": "正面",
+      "url": "https://cointelegraph.com/news/core-scientific-secures-1125b-credit-ai-data-center",
+      "published_at": "2026-11-30T13:56:04+00:00"
+    },
+    {
+      "id": "2026-12-01-015",
+      "digest_date": "2026-12-01",
+      "source": "MarketWatch",
+      "categories": [
+        "半導體",
+        "美股"
+      ],
+      "title_zh": "大摩新首選晶片股換成博通，輝達遭撤下",
+      "title_orig": "This chip stock is Morgan Stanley's new top pick — after Nvidia got the boot",
+      "summary_zh": "博通今年股價表現不佳，但摩根士丹利認為仍有逾 50% 上漲空間，取代輝達成為其晶片類首選。",
+      "tickers": [
+        "AVGO",
+        "NVDA"
+      ],
+      "sentiment": "正面",
+      "url": "https://www.marketwatch.com/story/this-chip-stock-is-morgan-stanleys-new-top-pick-after-nvidia-got-the-boot-0522f036",
+      "published_at": "2026-11-30T18:05:00+00:00"
+    },
+    {
+      "id": "2026-12-01-016",
+      "digest_date": "2026-12-01",
+      "source": "MarketWatch",
+      "categories": [
+        "半導體",
+        "AI"
+      ],
+      "title_zh": "銅纜成 AI 數十億美元戰場：Marvell 與 Credo 押注不同",
+      "title_orig": "How copper cables became a multibillion-dollar battleground for the future of AI",
+      "summary_zh": "比較 Marvell 與 Credo 在資料中心晶片互連上的不同策略，連接技術已是 AI 基礎建設的關鍵競爭點。",
+      "tickers": [
+        "MRVL",
+        "CRDO"
+      ],
+      "sentiment": "中性",
+      "url": "https://www.marketwatch.com/story/how-copper-cables-became-a-multibillion-dollar-battleground-for-the-future-of-ai-81bdec7f",
+      "published_at": "2026-11-30T17:26:00+00:00"
+    },
+    {
+      "id": "2026-12-01-017",
+      "digest_date": "2026-12-01",
+      "source": "MarketWatch",
+      "categories": [
+        "AI",
+        "美股"
+      ],
+      "title_zh": "ChatGPT 推出四年來漲最多的 AI 股",
+      "title_orig": "These AI stocks have risen the most since ChatGPT's launch four years ago",
+      "summary_zh": "盤點 ChatGPT 問世以來表現最好的 AI 概念股，Palantir 漲幅遠超標普 500 指數。",
+      "tickers": [
+        "PLTR"
+      ],
+      "sentiment": "正面",
+      "url": "https://www.marketwatch.com/story/these-ai-stocks-have-risen-the-most-since-chatgpts-launch-four-years-ago-2ae0fb94",
+      "published_at": "2026-11-30T17:11:00+00:00"
+    },
+    {
+      "id": "2026-12-01-018",
+      "digest_date": "2026-12-01",
+      "source": "MarketWatch",
+      "categories": [
+        "美股"
+      ],
+      "title_zh": "11 月市場情緒劇烈擺盪，盤點表現最差個股",
+      "title_orig": "These were the worst-performing stocks during a November marked by market mood swings",
+      "summary_zh": "整理標普 500 成分股 11 月表現最差名單；漲幅榜則由 AppLovin 以 81% 居首。",
+      "tickers": [
+        "APP"
+      ],
+      "sentiment": "中性",
+      "url": "https://www.marketwatch.com/story/these-were-the-worst-performing-stocks-during-a-november-marked-by-market-mood-swings-31df505f",
+      "published_at": "2026-11-30T17:00:00+00:00"
+    },
+    {
+      "id": "2026-12-01-019",
+      "digest_date": "2026-12-01",
+      "source": "MarketWatch",
+      "categories": [
+        "AI",
+        "總經"
+      ],
+      "title_zh": "AI 熱潮可能如何慘淡收場",
+      "title_orig": "This is how the AI boom could end badly",
+      "summary_zh": "分析一種情境：風險趨避與資金成本上升壓低需求，最終引發信用緊縮，衝擊高度依賴融資的 AI 投資。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://www.marketwatch.com/story/this-is-how-the-ai-boom-could-end-badly-03e932dd",
+      "published_at": "2026-11-30T16:44:00+00:00"
+    },
+    {
+      "id": "2026-12-01-020",
+      "digest_date": "2026-12-01",
+      "source": "MarketWatch",
+      "categories": [
+        "美股"
+      ],
+      "title_zh": "瑞銀：Bloom Energy 股價還有翻倍空間",
+      "title_orig": "Bloom Energy's stock could more than double from here, this analyst says",
+      "summary_zh": "瑞銀認為加強監管對 Bloom Energy 未必是利空，看好其股價可望再上漲一倍以上。",
+      "tickers": [
+        "BE"
+      ],
+      "sentiment": "正面",
+      "url": "https://www.marketwatch.com/story/bloom-energys-stock-could-more-than-double-from-here-this-analyst-says-ee63879f",
+      "published_at": "2026-11-30T18:24:00+00:00"
+    },
+    {
+      "id": "2026-12-01-021",
+      "digest_date": "2026-12-01",
+      "source": "Cointelegraph",
+      "categories": [
+        "美股"
+      ],
+      "title_zh": "WSJ：SpaceX 與特斯拉最快年底合併",
+      "title_orig": "SpaceX, Tesla merger could come as early as year-end: WSJ",
+      "summary_zh": "據《華爾街日報》報導，兩家公司合併最快可能在年底前完成，報導提及合併後市值約 3.4 兆美元。",
+      "tickers": [
+        "TSLA"
+      ],
+      "sentiment": "中性",
+      "url": "https://cointelegraph.com/news/spacex-tesla-merger-could-come-as-early-as-year-end-wsj",
+      "published_at": "2026-11-30T03:00:46+00:00"
+    },
+    {
+      "id": "2026-12-01-022",
+      "digest_date": "2026-12-01",
+      "source": "CoinDesk",
+      "categories": [
+        "總經",
+        "加密貨幣"
+      ],
+      "title_zh": "本週焦點：美國就業數據、Strategy 退出 MSCI、那斯達克延長交易時段",
+      "title_orig": "U.S. jobs, Strategy exits MSCI, Nasdaq extends hours: Crypto Week Ahead",
+      "summary_zh": "本週市場關注美國就業報告、Strategy 退出 MSCI 指數生效，以及那斯達克延長交易時段；Cointelegraph 另提到黃仁勳本週將赴國會。",
+      "tickers": [
+        "MSTR",
+        "NDAQ",
+        "NVDA"
+      ],
+      "sentiment": "中性",
+      "url": "https://www.coindesk.com/markets/2026/11/30/u-s-jobs-strategy-exits-msci-nasdaq-extends-hours-crypto-week-ahead",
+      "published_at": "2026-11-30T09:59:46+00:00"
+    },
+    {
+      "id": "2026-12-01-023",
+      "digest_date": "2026-12-01",
+      "source": "MarketWatch",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "多數美國人預期明年財務狀況改善",
+      "title_orig": "Most Americans believe their finances will get better next year. Here's how to make that happen.",
+      "summary_zh": "調查顯示近七成美國人預期 2027 年財務好轉，但目前仍有過半數人對財務感到壓力，反映消費者信心與現況落差。",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://www.marketwatch.com/story/most-americans-believe-their-finances-will-get-better-next-year-heres-how-to-make-that-happen-d61f21d6",
+      "published_at": "2026-11-30T16:02:00+00:00"
+    }
+  ]
+}
