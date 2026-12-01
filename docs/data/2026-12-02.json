@@ -1,0 +1,462 @@
+{
+ "digest_date": "2026-12-02",
+ "generated_at": "2026-12-02T06:52:40+08:00",
+ "sources": [
+  "MarketWatch",
+  "Cointelegraph",
+  "TradingView",
+  "CoinDesk"
+ ],
+ "trends": [
+  "加密市場止跌但信心未回：比特幣在 11 月重挫約 25% 後於 12 月首日彈回 6.1 萬美元，但現貨 ETF 單月淨流出 62 億美元創紀錄、WLFI 投資人虧損 18 億美元、川普媒體以比特幣抵押借款，資金面仍偏弱；鏈上指標顯示進入底部區，但歷來築底需時數月。",
+  "AI 主題出現「安全剎車」雜音：Anthropic 暫停新模型預訓練六週並測試開發速度上限，業界放緩 AI 開發的呼聲一度壓抑亞股科技反彈；同時 Anthropic 股價續揚、Cerebras 與輝達合作大漲，市場對 AI 仍偏多但更挑股。",
+  "半導體需求面仍強：南韓年出口首破 1 兆美元、主要靠晶片，對台系記憶體與 AI 供應鏈是正面訊號；短期留意輝達 12/4 前的 10-Q 申報。",
+  "本週總經焦點在美國就業：職缺升至兩年半高點、美元守在 20 個月高位，非農數據將左右降息預期與風險資產走勢。",
+  "台股消息仍缺席：鉅亨網資料源連續第三天未更新（停在 11/29），今日無台股新聞。"
+ ],
+ "items": [
+  {
+   "id": "2026-12-02-001",
+   "digest_date": "2026-12-02",
+   "source": "MarketWatch",
+   "categories": [
+    "美股",
+    "AI"
+   ],
+   "title_zh": "Anthropic 股價續漲，分析師喊「買進領頭羊」",
+   "title_orig": "Anthropic's stock keeps rising — and this analyst says it's time to 'own the leader'",
+   "summary_zh": "華爾街對 Anthropic 前景愈趨樂觀，已重回 IPO 價之上的股價持續走高，分析師建議投資人持有 AI 實驗室中的領導者。",
+   "tickers": [
+    "ANT"
+   ],
+   "sentiment": "正面",
+   "url": "https://www.marketwatch.com/story/anthropics-stock-keeps-rising-and-this-analyst-says-its-time-to-own-the-leader-7e2c2312",
+   "published_at": "2026-12-01T17:54:00+00:00"
+  },
+  {
+   "id": "2026-12-02-002",
+   "digest_date": "2026-12-02",
+   "source": "MarketWatch",
+   "categories": [
+    "美股"
+   ],
+   "title_zh": "分析師點名：估值偏低、有望大漲的小型股",
+   "title_orig": "These small-cap stocks are relatively cheap and expected to soar, analysts say",
+   "summary_zh": "篩選出 15 檔前瞻股價營收比不到標普 500 一半的小型股，分析師一致看好其上漲空間。",
+   "tickers": [],
+   "sentiment": "正面",
+   "url": "https://www.marketwatch.com/story/these-small-cap-stocks-are-relatively-cheap-and-expected-to-soar-analysts-say-874e4e02",
+   "published_at": "2026-12-01T16:39:00+00:00"
+  },
+  {
+   "id": "2026-12-02-003",
+   "digest_date": "2026-12-02",
+   "source": "Cointelegraph",
+   "categories": [
+    "美股",
+    "加密貨幣"
+   ],
+   "title_zh": "川普媒體以比特幣抵押借款 4.5 億美元償還可轉債",
+   "title_orig": "Trump Media borrows $450M against Bitcoin to repay convertible debt",
+   "summary_zh": "川普媒體科技集團買回 8.835 億美元可轉換公司債，並暗示未來可能再出售比特幣。",
+   "tickers": [
+    "DJT",
+    "BTC"
+   ],
+   "sentiment": "負面",
+   "url": "https://cointelegraph.com/news/trump-media-borrows-450m-against-bitcoin-signals-btc-sales",
+   "published_at": "2026-12-01T08:25:07+00:00"
+  },
+  {
+   "id": "2026-12-02-004",
+   "digest_date": "2026-12-02",
+   "source": "MarketWatch",
+   "categories": [
+    "半導體",
+    "美股"
+   ],
+   "title_zh": "輝達 10-Q 申報期限 12/4 將至，投資人緊盯",
+   "title_orig": "Nvidia is coming up on a key financial filing deadline that investors are watching closely",
+   "summary_zh": "輝達須在 12 月 4 日前提交季報 10-Q，專家指出若未能如期申報，將加深市場對公司的不確定感。",
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.marketwatch.com/story/nvidia-is-coming-up-on-a-key-financial-filing-deadline-that-investors-are-watching-closely-48cb3171",
+   "published_at": "2026-12-01T15:42:00+00:00"
+  },
+  {
+   "id": "2026-12-02-005",
+   "digest_date": "2026-12-02",
+   "source": "MarketWatch",
+   "categories": [
+    "半導體",
+    "AI"
+   ],
+   "title_zh": "Cerebras 宣布與輝達合作，股價衝向上市以來最大單日漲幅",
+   "title_orig": "Cerebras's stock soars toward best day ever following Nvidia partnership",
+   "summary_zh": "AI 晶片商 Cerebras 宣布與輝達合作後股價大漲，但仍明顯低於 IPO 價。",
+   "tickers": [
+    "CBRS",
+    "NVDA"
+   ],
+   "sentiment": "正面",
+   "url": "https://www.marketwatch.com/story/cerebrass-stock-soars-toward-best-day-ever-following-nvidia-partnership-96e0d121",
+   "published_at": "2026-12-01T15:24:00+00:00"
+  },
+  {
+   "id": "2026-12-02-006",
+   "digest_date": "2026-12-02",
+   "source": "TradingView",
+   "categories": [
+    "半導體",
+    "總經"
+   ],
+   "title_zh": "晶片出貨暴增，南韓全年出口首度突破 1 兆美元",
+   "title_orig": "South Korea's Exports Top $1 Trillion for First Time as Chip Shipments Surge",
+   "summary_zh": "受半導體出貨強勁帶動，南韓年度出口額首次突破 1 兆美元，顯示 AI 記憶體需求仍旺。",
+   "tickers": [
+    "005930",
+    "000660"
+   ],
+   "sentiment": "正面",
+   "url": "https://www.tradingview.com/news/DJN_DN20261130009029:0-south-korea-s-exports-top-1-trillion-for-first-time-as-chip-shipments-surge/",
+   "published_at": "2026-12-01T09:30:00+08:00"
+  },
+  {
+   "id": "2026-12-02-007",
+   "digest_date": "2026-12-02",
+   "source": "CoinDesk",
+   "categories": [
+    "AI",
+    "加密貨幣"
+   ],
+   "title_zh": "Anthropic 的 AI 發現攻擊加密演算法新途徑，研究者稱比特幣、以太坊無虞",
+   "title_orig": "Anthropic's AI finds new way to attack encryption but poses no 'real-world' consequences",
+   "summary_zh": "Claude 參與的格密碼研究找到新的攻擊思路，Anthropic 與研究人員表示目前無法實際破解現行系統，比特幣與以太坊安全；路透社報導 Anthropic 準備公布後量子加密相關發現。",
+   "tickers": [
+    "ANT",
+    "BTC",
+    "ETH"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.coindesk.com/tech/2026/11/30/anthropic-s-ai-finds-new-way-to-attack-encryption-but-poses-no-real-world-consequences",
+   "published_at": "2026-11-30T23:29:27+00:00"
+  },
+  {
+   "id": "2026-12-02-008",
+   "digest_date": "2026-12-02",
+   "source": "Cointelegraph",
+   "categories": [
+    "AI"
+   ],
+   "title_zh": "Anthropic 對「AI 打造下一代模型」設 14 天速度上限，暫停預訓練六週",
+   "title_orig": "Anthropic tests 14-day 'speed limit' on AI models building successors",
+   "summary_zh": "Anthropic 執行長表示，基於安全考量將暫停最新模型預訓練六週，並測試限制 AI 開發後繼模型的速度。",
+   "tickers": [
+    "ANT"
+   ],
+   "sentiment": "中性",
+   "url": "https://cointelegraph.com/news/anthropic-tests-14-day-speed-limit-on-ai-models-building-successors",
+   "published_at": "2026-12-01T00:37:27+00:00"
+  },
+  {
+   "id": "2026-12-02-009",
+   "digest_date": "2026-12-02",
+   "source": "TradingView",
+   "categories": [
+    "AI",
+    "總經"
+   ],
+   "title_zh": "呼籲放緩 AI 開發，亞股科技反彈降溫",
+   "title_orig": "Asian Stocks Mixed as Call for AI Development Slowdown Cools Tech Rally",
+   "summary_zh": "業界提出放慢 AI 開發的呼聲，使亞洲科技股漲勢降溫，區域股市漲跌互見，陸港股開盤走低。",
+   "tickers": [],
+   "sentiment": "負面",
+   "url": "https://www.tradingview.com/news/DJN_DN20261130009241:0-asian-stocks-mixed-as-call-for-ai-development-slowdown-cools-tech-rally/",
+   "published_at": "2026-12-01T09:30:00+08:00"
+  },
+  {
+   "id": "2026-12-02-010",
+   "digest_date": "2026-12-02",
+   "source": "CoinDesk",
+   "categories": [
+    "AI"
+   ],
+   "title_zh": "AI 購物代理觸及半數黑五商家，但處理訂單不到 1%",
+   "title_orig": "AI shopping agents reached half of Black Friday merchants but handled under 1% of orders",
+   "summary_zh": "AI 代理購物今年黑五快速普及，但占實際訂單比例仍極低，商業化仍在早期。",
+   "tickers": [],
+   "sentiment": "中性",
+   "url": "https://www.coindesk.com/business/2026/11/30/ai-shopping-agents-reached-half-of-black-friday-merchants-but-handled-under-1-of-orders",
+   "published_at": "2026-11-30T19:09:31+00:00"
+  },
+  {
+   "id": "2026-12-02-011",
+   "digest_date": "2026-12-02",
+   "source": "TradingView",
+   "categories": [
+    "AI",
+    "加密貨幣"
+   ],
+   "title_zh": "AI 股反彈，Bitdeer、Bit Digital 等礦企股價漲近 15%",
+   "title_orig": "Bitdeer, Bit Digital stocks rally near 15% as AI stocks rebound",
+   "summary_zh": "比特幣雖仍在 6 萬美元下方，轉型 AI 算力的加密礦企隨 AI 股反彈大漲。",
+   "tickers": [
+    "BTDR",
+    "BTBT"
+   ],
+   "sentiment": "正面",
+   "url": "https://www.tradingview.com/news/cryptobriefing:eb2772136094b:0-bitdeer-bit-digital-stocks-rally-near-15-as-ai-stocks-rebound/",
+   "published_at": "2026-12-01T09:30:00+08:00"
+  },
+  {
+   "id": "2026-12-02-012",
+   "digest_date": "2026-12-02",
+   "source": "MarketWatch",
+   "categories": [
+    "總經"
+   ],
+   "title_zh": "美國職缺升至兩年半新高，招聘也在回溫？",
+   "title_orig": "Job openings hit 2½-year high. Is hiring also on the upswing?",
+   "summary_zh": "美國職缺數攀升，企業增聘速度為數年來最快，但整體勞動市場仍稱不上強勁；本週非農數據將是焦點。",
+   "tickers": [],
+   "sentiment": "正面",
+   "url": "https://www.marketwatch.com/story/job-openings-hit-2-year-high-is-hiring-also-on-the-upswing-bd25232d",
+   "published_at": "2026-12-01T15:45:00+00:00"
+  },
+  {
+   "id": "2026-12-02-013",
+   "digest_date": "2026-12-02",
+   "source": "TradingView",
+   "categories": [
+    "總經"
+   ],
+   "title_zh": "美元徘徊 20 個月高點，市場靜待美國就業數據",
+   "title_orig": "Dollar hovers near 20-month high ahead of US labour data",
+   "summary_zh": "美元指數維持在近 20 個月高位，交易員觀望本週美國勞動市場數據以判斷聯準會路徑。",
+   "tickers": [
+    "DXY"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C01I:0-dollar-hovers-near-20-month-high-ahead-of-us-labour-data/",
+   "published_at": "2026-12-01T09:30:00+08:00"
+  },
+  {
+   "id": "2026-12-02-014",
+   "digest_date": "2026-12-02",
+   "source": "TradingView",
+   "categories": [
+    "總經"
+   ],
+   "title_zh": "日、韓 11 月製造業 PMI 續擴張，日本 Q3 企業資本支出年增 5.4%",
+   "title_orig": "Japan manufacturing growth picks up in November, PMI shows",
+   "summary_zh": "日本 11 月製造業成長加速，南韓製造業連續 12 個月擴張；日本第三季企業資本支出年增 5.4%，內需穩健。",
+   "tickers": [],
+   "sentiment": "正面",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00EZDA:0-japan-manufacturing-growth-picks-up-in-november-pmi-shows/",
+   "published_at": "2026-12-01T09:30:00+08:00"
+  },
+  {
+   "id": "2026-12-02-015",
+   "digest_date": "2026-12-02",
+   "source": "Cointelegraph",
+   "categories": [
+    "總經",
+    "加密貨幣"
+   ],
+   "title_zh": "歐洲央行數位歐元計畫吸引 130 家機構參與",
+   "title_orig": "ECB digital euro initiative draws interest from 130 institutions",
+   "summary_zh": "歐洲央行執委 Cipollone 介紹數位歐元可能應用，如以 AI 協助處理火車誤點賠償，已有約 130 家銀行與金融科技業者表態參與。",
+   "tickers": [],
+   "sentiment": "中性",
+   "url": "https://cointelegraph.com/news/ecbs-digital-euro-initiative-130-banks-fintechs-cipollone",
+   "published_at": "2026-12-01T13:53:35+00:00"
+  },
+  {
+   "id": "2026-12-02-016",
+   "digest_date": "2026-12-02",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "比特幣反彈至 6.1 萬美元，走出 2022 年 6 月以來最差單月",
+   "title_orig": "Bitcoin price rebounds to $61K after worst monthly loss since June 2022",
+   "summary_zh": "比特幣 12 月首日上漲約 2.5%，交易員關注黃仁勳國會作證；11 月跌幅約 25%。",
+   "tickers": [
+    "BTC"
+   ],
+   "sentiment": "正面",
+   "url": "https://cointelegraph.com/markets/bitcoin-price-rebounds-biggest-monthly-loss-june-2022",
+   "published_at": "2026-12-01T10:40:06+00:00"
+  },
+  {
+   "id": "2026-12-02-017",
+   "digest_date": "2026-12-02",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "比特幣 ETF 11 月淨流出 62 億美元，創史上最差單月",
+   "title_orig": "Bitcoin ETFs post worst month on record with $6.2B in outflows",
+   "summary_zh": "美國現貨比特幣 ETF 11 月資金流出創紀錄，市場懷疑年底前需求能否回溫。",
+   "tickers": [
+    "BTC"
+   ],
+   "sentiment": "負面",
+   "url": "https://cointelegraph.com/markets/btc-etf-november-worst-month-6-2-billion-outflow",
+   "published_at": "2026-12-01T08:49:40+00:00"
+  },
+  {
+   "id": "2026-12-02-018",
+   "digest_date": "2026-12-02",
+   "source": "TradingView",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "Glassnode：比特幣進入底部區間，但過去兩次築底都耗時數月",
+   "title_orig": "Glassnode Flags Bitcoin Bottom Zone, but 2 Past Bottoms Lasted Months",
+   "summary_zh": "鏈上數據顯示比特幣進入歷史底部區域，處於虧損的供給比例達 55%，但過往底部盤整多持續數月。",
+   "tickers": [
+    "BTC"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.tradingview.com/news/beincrypto:a9963c583094b:0-glassnode-flags-bitcoin-bottom-zone-but-2-past-bottoms-lasted-months/",
+   "published_at": "2026-12-01T09:30:00+08:00"
+  },
+  {
+   "id": "2026-12-02-019",
+   "digest_date": "2026-12-02",
+   "source": "TradingView",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "川普家族相關代幣 WLFI 崩跌，投資人損失達 18 億美元",
+   "title_orig": "As Trump-linked crypto token plummets, investor losses hit $1.8 billion",
+   "summary_zh": "路透社統計 WLFI 暴跌造成投資人損失約 18 億美元；鏈上紀錄顯示 World Liberty 同時是借貸池大戶存款人與借款人，在池子缺錢時仍得以還債 1.12 億美元。",
+   "tickers": [
+    "WLFI"
+   ],
+   "sentiment": "負面",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47B11L:0-as-trump-linked-crypto-token-plummets-investor-losses-hit-1-8-billion/",
+   "published_at": "2026-12-01T09:30:00+08:00"
+  },
+  {
+   "id": "2026-12-02-020",
+   "digest_date": "2026-12-02",
+   "source": "CoinDesk",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "Galaxy 領投 1.03 億美元買 SKY 代幣，協助解凍 stUSDS 借貸池",
+   "title_orig": "Galaxy Digital leads $103 million deal to help unfreeze Sky's stUSDS lending pool",
+   "summary_zh": "資金主要用來償還 Sky 共同創辦人公司積欠借貸池的債務，緩解提領凍結的流動性危機。",
+   "tickers": [
+    "SKY"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.coindesk.com/business/2026/11/30/galaxy-digital-leads-usd103-million-deal-to-help-unfreeze-sky-s-stusds-lending-pool",
+   "published_at": "2026-11-30T16:47:12+00:00"
+  },
+  {
+   "id": "2026-12-02-021",
+   "digest_date": "2026-12-02",
+   "source": "CoinDesk",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "美參院委員會通過 CFTC 委員提名，送交全院表決",
+   "title_orig": "U.S. Senate committee advances CFTC nominees to final vote",
+   "summary_zh": "兩位 CFTC 委員提名人通過委員會審查，若獲確認將結束 CFTC 僅剩一名委員的狀態，有利加密監管推進。",
+   "tickers": [],
+   "sentiment": "正面",
+   "url": "https://www.coindesk.com/policy/2026/11/30/u-s-senate-committee-advances-cftc-nominees-to-final-vote",
+   "published_at": "2026-11-30T23:14:31+00:00"
+  },
+  {
+   "id": "2026-12-02-022",
+   "digest_date": "2026-12-02",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "俄羅斯最大銀行 Sberbank 推出支援 BTC、ETH、USDT 的錢包",
+   "title_orig": "Russia's biggest bank rolls out wallets with BTC, ETH and USDT support",
+   "summary_zh": "俄國朝受監管的散戶加密市場邁進，Sberbank 推出加密錢包服務。",
+   "tickers": [
+    "BTC",
+    "ETH",
+    "USDT"
+   ],
+   "sentiment": "正面",
+   "url": "https://cointelegraph.com/news/russia-sberbank-crypto-wallets-btc-eth-usdt",
+   "published_at": "2026-12-01T12:47:02+00:00"
+  },
+  {
+   "id": "2026-12-02-023",
+   "digest_date": "2026-12-02",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "法國銀行 1.33 億美元遭竊案居 11 月加密相關竊案之首",
+   "title_orig": "French bank's $133M hack tops November crypto-linked thefts: PeckShield",
+   "summary_zh": "PeckShield 統計，法國 Crédit Mutuel Arkéa 遭竊 1.33 億美元為 11 月最大宗加密相關竊案。",
+   "tickers": [],
+   "sentiment": "負面",
+   "url": "https://cointelegraph.com/news/french-banks-133m-hack-tops-crypto-theft-charts",
+   "published_at": "2026-12-01T09:49:59+00:00"
+  },
+  {
+   "id": "2026-12-02-024",
+   "digest_date": "2026-12-02",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "Blockstream 研究員預期 2027 年提出比特幣抗量子簽章提案",
+   "title_orig": "Blockstream researcher expects quantum-safe Bitcoin proposal in 2027",
+   "summary_zh": "研究員預計 SHRINCS+ 抗量子簽章提案將於 2027 年推出，AI 協助開發；近期 AI 破解密碼的傳聞使議題升溫。",
+   "tickers": [
+    "BTC"
+   ],
+   "sentiment": "中性",
+   "url": "https://cointelegraph.com/news/bitcoin-quantum-safe-proposal-2027-blockstream",
+   "published_at": "2026-12-01T11:51:15+00:00"
+  },
+  {
+   "id": "2026-12-02-025",
+   "digest_date": "2026-12-02",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "Cosmos Hub 為修補漏洞緊急停鏈 12 小時，準備重啟",
+   "title_orig": "Cosmos Hub eyes restart after 12-hour emergency shutdown",
+   "summary_zh": "驗證者為修補安全漏洞暫停出塊，距上次停鏈不到三個月。",
+   "tickers": [
+    "ATOM"
+   ],
+   "sentiment": "負面",
+   "url": "https://cointelegraph.com/news/cosmos-hub-validators-halt-blockchain-to-patch-security-flaw",
+   "published_at": "2026-11-30T23:54:05+00:00"
+  },
+  {
+   "id": "2026-12-02-026",
+   "digest_date": "2026-12-02",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "Binance 駭客案：法官支持六週內歸還被盜加密資產",
+   "title_orig": "Judge backs six-week deadline to return crypto from Binance hack",
+   "summary_zh": "Binance 律師表示資產返還協議有進展，並已透過鏈上方式對多個錢包地址送達文件。",
+   "tickers": [
+    "BNB"
+   ],
+   "sentiment": "中性",
+   "url": "https://cointelegraph.com/news/binance-explores-singapore-legal-route-recover-63b-hack",
+   "published_at": "2026-12-01T13:05:43+00:00"
+  }
+ ]
+}
