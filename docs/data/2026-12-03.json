@@ -1,0 +1,519 @@
+{
+ "digest_date": "2026-12-03",
+ "generated_at": "2026-12-03T06:53:47+08:00",
+ "sources": [
+  "MarketWatch",
+  "TradingView",
+  "CoinDesk",
+  "Cointelegraph"
+ ],
+ "trends": [
+  "巴菲特辭世是今日最大消息：波克夏股價走低，市場同時回顧其價值投資與日本商社布局，短期焦點在波克夏接班與是否拆分的揣測。",
+  "AI 主題分歧：亞股晶片股帶動日經升至近三週高點、亞馬遜推出開放權重模型 Ergo，但 OpenAI 調降估值後募資不順，且輝達對中安全疑慮延燒至國會與商務部長作證。",
+  "AI 基建帶動實體投資：資料中心撐起美國非住宅營建，眾院通過能源許可改革；貝萊德主管則認為 AI 融資需求正排擠加密資產資金。",
+  "加密市場仍偏弱：比特幣 ETF 連續流出逼近紀錄、持有人平均虧損約 25%，基差交易平倉；川普系 USD1 脫鉤遭 OCC 審查，穩定幣監管進度也可能延誤。",
+  "總經面亞太數據分化：澳洲 Q3 GDP 不如預期、南韓通膨降至 7 個月低點；中東風險推升油價，日圓弱勢逼近日本官方防線。"
+ ],
+ "items": [
+  {
+   "id": "2026-12-03-001",
+   "digest_date": "2026-12-03",
+   "source": "MarketWatch",
+   "categories": [
+    "美股"
+   ],
+   "title_zh": "巴菲特辭世，享壽 96 歲：市場正處於投機與 AI 的關鍵十字路口",
+   "title_orig": "'The casino has gotten very attractive to people': Warren Buffett has died at a pivotal moment for the stock market",
+   "summary_zh": "波克夏傳奇投資人巴菲特辭世，多位重量級投資人致敬；文章指出他離世之際，市場正被投機氣氛與 AI 這個數十年來最大投資主題的不確定性所拉扯。",
+   "tickers": [
+    "BRK.B"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.marketwatch.com/story/why-warren-buffetts-death-is-a-pivotal-moment-for-a-stock-market-caught-between-gambling-and-artificial-intelligence-44b597af",
+   "published_at": "2026-12-02T13:40:00+00:00"
+  },
+  {
+   "id": "2026-12-03-002",
+   "digest_date": "2026-12-03",
+   "source": "MarketWatch",
+   "categories": [
+    "美股"
+   ],
+   "title_zh": "波克夏股價下跌：巴菲特曾預言自己過世後股價反而會漲",
+   "title_orig": "Why Warren Buffett thought Berkshire Hathaway's stock would rise when he died",
+   "summary_zh": "巴菲特辭世後波克夏股價走低；他生前曾表示，市場會因揣測集團可能拆分而在他身後推升股價。",
+   "tickers": [
+    "BRK.B"
+   ],
+   "sentiment": "負面",
+   "url": "https://www.marketwatch.com/story/berkshire-hathaways-stock-falls-why-buffett-thought-it-would-actually-rise-after-his-passing-567864cf",
+   "published_at": "2026-12-02T17:29:00+00:00"
+  },
+  {
+   "id": "2026-12-03-003",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "美股",
+    "總經"
+   ],
+   "title_zh": "巴菲特押注日本商社，曾助日經指數展開領先全球的漲勢",
+   "title_orig": "Buffett's big bet on Japan trading companies helped launch world-beating Nikkei rally",
+   "summary_zh": "路透回顧巴菲特重押日本五大商社的布局，認為這筆投資是帶動外資重新看待日股、推升日經長期漲勢的起點之一。",
+   "tickers": [
+    "BRK.B"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D02K:0-buffett-s-big-bet-on-japan-trading-companies-helped-launch-world-beating-nikkei-rally/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-004",
+   "digest_date": "2026-12-03",
+   "source": "MarketWatch",
+   "categories": [
+    "美股"
+   ],
+   "title_zh": "運輸類股今年表現亮眼，分析師看好 11 檔個股",
+   "title_orig": "Transportation stocks are having a banner year. These 11 stocks get high marks from analysts.",
+   "summary_zh": "資金轉向成長較慢、但預期未來兩年利潤率隨經濟轉強而大幅改善的公司，運輸類股成為受惠族群。",
+   "tickers": [],
+   "sentiment": "正面",
+   "url": "https://www.marketwatch.com/story/11-highly-rated-stocks-in-a-red-hot-sector-that-often-gets-overlooked-2a2a4290",
+   "published_at": "2026-12-02T18:24:00+00:00"
+  },
+  {
+   "id": "2026-12-03-005",
+   "digest_date": "2026-12-03",
+   "source": "MarketWatch",
+   "categories": [
+    "美股",
+    "總經"
+   ],
+   "title_zh": "珠寶商 Signet：高房貸利率拖累訂婚戒指銷售",
+   "title_orig": "High mortgage rates are hurting sales of engagement rings, major jeweler says",
+   "summary_zh": "Signet 執行長表示，買房是許多情侶考慮訂婚的重要里程碑，房貸利率居高不下正壓抑婚戒需求。",
+   "tickers": [
+    "SIG"
+   ],
+   "sentiment": "負面",
+   "url": "https://www.marketwatch.com/story/high-mortgage-rates-are-hurting-sales-of-engagement-rings-major-jeweler-says-fa2a93ee",
+   "published_at": "2026-12-02T16:00:00+00:00"
+  },
+  {
+   "id": "2026-12-03-006",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "美股",
+    "總經"
+   ],
+   "title_zh": "MercadoLibre 金融科技子公司取得阿根廷銀行執照",
+   "title_orig": "MercadoLibre's fintech unit wins banking license in Argentina",
+   "summary_zh": "拉美電商龍頭 MercadoLibre 旗下 Mercado Pago 獲得阿根廷銀行執照，可望擴大存放款等金融業務。",
+   "tickers": [
+    "MELI"
+   ],
+   "sentiment": "正面",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47D011:0-mercadolibre-s-fintech-unit-wins-banking-license-in-argentina/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-007",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "美股",
+    "AI"
+   ],
+   "title_zh": "Bloom Energy 傳與 SpaceX 合作，股價創逾一個月新高",
+   "title_orig": "BE Stock Hits Over 1-Month High On SpaceX Deal Buzz — Ross Gerber Calls Bloom 'Critical To The AI Buildout'",
+   "summary_zh": "市場傳出 SpaceX 合作消息，燃料電池廠 Bloom Energy 股價創一個多月新高；投資人 Ross Gerber 稱其為 AI 基建的關鍵供電商。",
+   "tickers": [
+    "BE"
+   ],
+   "sentiment": "正面",
+   "url": "https://www.tradingview.com/news/stocktwits:228210826094b:0-be-stock-hits-over-1-month-high-on-spacex-deal-buzz-ross-gerber-calls-bloom-critical-to-the-ai-buildout/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-008",
+   "digest_date": "2026-12-03",
+   "source": "MarketWatch",
+   "categories": [
+    "半導體",
+    "美股"
+   ],
+   "title_zh": "兩黨議員不滿黃仁勳答詢閃躲，轉而質詢輝達首席律師",
+   "title_orig": "Republican and Democratic lawmakers are frustrated with Jensen Huang's evasiveness. Now they're grilling Nvidia's top lawyer",
+   "summary_zh": "眾院委員會主席指黃仁勳作證時多次以「不知道、不記得」回應；黃仁勳則表示未向疑似中國情報人員提供敏感資訊，國會調查壓力延續。",
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment": "負面",
+   "url": "https://www.marketwatch.com/story/republican-and-democratic-lawmakers-are-frustrated-with-jensen-huangs-evasiveness-now-theyre-grilling-nvidias-top-lawyer-aadf9a46",
+   "published_at": "2026-12-02T17:47:00+00:00"
+  },
+  {
+   "id": "2026-12-03-009",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "半導體",
+    "美股"
+   ],
+   "title_zh": "美商務部長盧特尼克將就輝達案赴參院作證",
+   "title_orig": "Lutnick to testify before Senate committee on Nvidia, Semafor reports",
+   "summary_zh": "據 Semafor 報導，商務部長盧特尼克將出席參議院委員會說明輝達相關問題，輝達的對中安全疑慮持續延燒至行政部門。",
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D042:0-lutnick-to-testify-before-senate-committee-on-nvidia-semafor-reports/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-010",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "半導體",
+    "總經"
+   ],
+   "title_zh": "晶片股領漲，日經指數升至近三週高點",
+   "title_orig": "Japan's Nikkei climbs to near 3-week high as AI stocks gain",
+   "summary_zh": "美股科技股隔夜走強帶動，日經指數由晶片股領軍上漲約 1.4%，亞股普遍延續 AI 樂觀情緒。",
+   "tickers": [
+    "N225"
+   ],
+   "sentiment": "正面",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47C0E6:0-japan-s-nikkei-climbs-to-near-3-week-high-as-ai-stocks-gain/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-011",
+   "digest_date": "2026-12-03",
+   "source": "CoinDesk",
+   "categories": [
+    "AI"
+   ],
+   "title_zh": "OpenAI 調降估值後，200 億美元募資仍難敲定",
+   "title_orig": "OpenAI struggles to close $20 billion round after cutting valuation",
+   "summary_zh": "OpenAI 以 1.25 兆美元估值尋求最多 200 億美元資金但進展不順，並將 IPO 計畫延至 2027 年上半年。",
+   "tickers": [],
+   "sentiment": "負面",
+   "url": "https://www.coindesk.com/markets/2026/12/01/openai-struggles-to-close-usd20-billion-round-after-cutting-valuation",
+   "published_at": "2026-12-01T12:11:49+00:00"
+  },
+  {
+   "id": "2026-12-03-012",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "AI",
+    "半導體"
+   ],
+   "title_zh": "OpenAI 考慮在 SB Energy 資料中心部署自研「Jalapeno」AI 晶片",
+   "title_orig": "OpenAI eyes SB Energy data center for 'Jalapeno' AI chips, The Information reports",
+   "summary_zh": "據 The Information，OpenAI 正評估在軟銀旗下 SB Energy 的資料中心部署代號 Jalapeno 的自研 AI 晶片，降低對外部 GPU 的依賴。",
+   "tickers": [
+    "SFTBY"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47D03C:0-openai-eyes-sb-energy-data-center-for-jalapeno-ai-chips-the-information-reports/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-013",
+   "digest_date": "2026-12-03",
+   "source": "Cointelegraph",
+   "categories": [
+    "AI",
+    "美股"
+   ],
+   "title_zh": "亞馬遜推出首個前沿級開放權重模型 Ergo",
+   "title_orig": "Amazon enters open-weight AI race with first frontier model, Ergo",
+   "summary_zh": "亞馬遜加入由中國實驗室主導的開放權重模型競賽，發表首款前沿等級模型 Ergo。",
+   "tickers": [
+    "AMZN"
+   ],
+   "sentiment": "正面",
+   "url": "https://cointelegraph.com/news/amazon-enters-open-weight-ai-race-with-first-frontier-model-ergo",
+   "published_at": "2026-12-02T01:42:59+00:00"
+  },
+  {
+   "id": "2026-12-03-014",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "AI",
+    "總經"
+   ],
+   "title_zh": "資料中心帶動美國非住宅營建支出成長",
+   "title_orig": "Data Centers Boost Nonresidential Construction Spending — Market Talk",
+   "summary_zh": "道瓊快訊指出，資料中心興建持續撐起美國非住宅營建支出，AI 基礎建設投資對實體經濟的拉動仍明顯。",
+   "tickers": [],
+   "sentiment": "正面",
+   "url": "https://www.tradingview.com/news/DJN_DN20261201008668:0-data-centers-boost-nonresidential-construction-spending-market-talk/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-015",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "總經",
+    "AI"
+   ],
+   "title_zh": "美國眾議院通過指標性能源許可改革法案",
+   "title_orig": "US House passes landmark energy permitting bill",
+   "summary_zh": "眾院通過簡化能源與輸電設施審批的法案，有助加快電廠與電網建設，對用電大增的資料中心產業屬利多。",
+   "tickers": [],
+   "sentiment": "正面",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47C132:0-us-house-passes-landmark-energy-permitting-bill/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-016",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "總經"
+   ],
+   "title_zh": "澳洲第三季 GDP 季增 0.3%，不如預期",
+   "title_orig": "Australian economy grows 0.3% in Q3, misses forecasts",
+   "summary_zh": "澳洲第三季經濟季增 0.3%、年增 1.9%，在高利率壓力下低於市場預估，澳幣與紐幣走弱。",
+   "tickers": [
+    "AUDUSD"
+   ],
+   "sentiment": "負面",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_AZN4TXZ9W:0-australian-economy-grows-0-3-in-q3-misses-forecasts/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-017",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "總經"
+   ],
+   "title_zh": "南韓 11 月通膨降至 2.7%，創 7 個月低點",
+   "title_orig": "South Korea November inflation +2.7% y/y, below forecast",
+   "summary_zh": "南韓 11 月消費者物價年增 2.7%，低於預期並為七個月新低；經常帳順差擴大也支撐韓元。",
+   "tickers": [
+    "USDKRW"
+   ],
+   "sentiment": "正面",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N46R0G0:0-south-korea-november-inflation-2-7-y-y-below-forecast/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-018",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "總經"
+   ],
+   "title_zh": "油價走高、日圓偏弱，日股期貨反彈；日圓逼近官方防線",
+   "title_orig": "Japan futures rebound as oil jumps, weaker yen provides support",
+   "summary_zh": "中東緊張推升油價、美債殖利率走高使日圓承壓；道瓊市場評論指日本當局可能把美元兌日圓 160 中段視為干預紅線。",
+   "tickers": [
+    "USDJPY"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47D05S:0-japan-futures-rebound-as-oil-jumps-weaker-yen-provides-support/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-019",
+   "digest_date": "2026-12-03",
+   "source": "Cointelegraph",
+   "categories": [
+    "總經",
+    "加密貨幣"
+   ],
+   "title_zh": "伊朗遭襲擔憂推升油價至兩週高點，比特幣卡在 6.14 萬美元",
+   "title_orig": "Bitcoin stalls at $61.4K as Iran strike fears push oil to 2-week high",
+   "summary_zh": "以色列否認尋求美方同意攻擊伊朗，但地緣風險仍讓油價升至兩週高點，比特幣在美股開盤後跌破 6.1 萬美元。",
+   "tickers": [
+    "BTC"
+   ],
+   "sentiment": "負面",
+   "url": "https://cointelegraph.com/markets/bitcoin-stalls-614k-iran-strike-fears-push-oil-2-week-high",
+   "published_at": "2026-12-01T17:09:16+00:00"
+  },
+  {
+   "id": "2026-12-03-020",
+   "digest_date": "2026-12-03",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "比特幣 ETF 連續流出逼近紀錄，持有人平均虧損約 25%",
+   "title_orig": "Bitcoin ETF outflow streak nears record as holders face 25% losses",
+   "summary_zh": "美國現貨比特幣 ETF 十個交易日累計流出 41.8 億美元；Glassnode 認為可能是避險基金撤出。",
+   "tickers": [
+    "BTC"
+   ],
+   "sentiment": "負面",
+   "url": "https://cointelegraph.com/markets/btc-etf-outflow-streak-near-record-25-losses",
+   "published_at": "2026-12-02T08:32:09+00:00"
+  },
+  {
+   "id": "2026-12-03-021",
+   "digest_date": "2026-12-03",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "CryptoQuant：11 月比特幣現貨成交量最多增 46%",
+   "title_orig": "Bitcoin spot trading volume surged up to 46% in November: CryptoQuant data",
+   "summary_zh": "比特幣 11 月一度跌至 5.5 萬美元，現貨與衍生品交易所成交量同步放大。",
+   "tickers": [
+    "BTC"
+   ],
+   "sentiment": "中性",
+   "url": "https://cointelegraph.com/markets/bitcoin-spot-trading-volume-surged-46-november-cryptoquant",
+   "published_at": "2026-12-02T11:05:55+00:00"
+  },
+  {
+   "id": "2026-12-03-022",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "基差交易平倉，槓桿基金大砍 CME 比特幣與以太幣空單",
+   "title_orig": "Leveraged funds slash CME Bitcoin and Ether shorts as the basis trade unwinds",
+   "summary_zh": "現貨 ETF 資金外流之際，對沖基金拆解「買現貨、空期貨」的基差套利部位，CME 空單明顯減少。",
+   "tickers": [
+    "BTC",
+    "ETH"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.tradingview.com/news/cryptobriefing:65746d0a1094b:0-leveraged-funds-slash-cme-bitcoin-and-ether-shorts-as-the-basis-trade-unwinds/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-023",
+   "digest_date": "2026-12-03",
+   "source": "TradingView",
+   "categories": [
+    "加密貨幣",
+    "AI"
+   ],
+   "title_zh": "貝萊德高層：AI 基建大舉借貸，拖累比特幣與以太幣表現",
+   "title_orig": "Bitcoin, ETH Lag Because of AI Buildout Borrowing, BlackRock Exec Says",
+   "summary_zh": "貝萊德主管認為 AI 基礎建設的龐大融資需求吸走資金與流動性，是加密資產近期落後的原因之一。",
+   "tickers": [
+    "BTC",
+    "ETH",
+    "BLK"
+   ],
+   "sentiment": "負面",
+   "url": "https://www.tradingview.com/news/benzinga:0e96d6503094b:0-bitcoin-eth-lag-because-of-ai-buildout-borrowing-blackrock-exec-says/",
+   "published_at": "2026-12-02"
+  },
+  {
+   "id": "2026-12-03-024",
+   "digest_date": "2026-12-03",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣",
+    "總經"
+   ],
+   "title_zh": "川普家族 World Liberty 因 USD1 脫鉤面臨 OCC 審查",
+   "title_orig": "Trump-backed World Liberty faces OCC review over USD1 depeg",
+   "summary_zh": "美國貨幣監理署將審視 USD1 穩定幣脫鉤事件，World Liberty 同時正尋求從 BitGo 接手發行；Ripple 的 RLUSD 流通量已反超 USD1。",
+   "tickers": [
+    "USD1",
+    "WLFI"
+   ],
+   "sentiment": "負面",
+   "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny",
+   "published_at": "2026-12-02T10:32:23+00:00"
+  },
+  {
+   "id": "2026-12-03-025",
+   "digest_date": "2026-12-03",
+   "source": "CoinDesk",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "World Liberty 切斷與 Dolomite 借貸池關係，WLFI 大漲",
+   "title_orig": "WLFI surges as Trump-backed World Liberty Financial cuts ties with Dolomite lending pool",
+   "summary_zh": "World Liberty 表示已清償所有以 WLFI 擔保的債務並撤出抵押品，且未出售代幣，消息帶動 WLFI 急漲約三成。",
+   "tickers": [
+    "WLFI"
+   ],
+   "sentiment": "正面",
+   "url": "https://www.coindesk.com/business/2026/12/01/wlfi-surges-as-trump-backed-world-liberty-financial-cuts-ties-with-dolomite-lending-pool",
+   "published_at": "2026-12-01T16:50:53+00:00"
+  },
+  {
+   "id": "2026-12-03-026",
+   "digest_date": "2026-12-03",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣",
+    "總經"
+   ],
+   "title_zh": "Fed 理事鮑曼警告：穩定幣規則恐趕不上 GENIUS 法案生效日",
+   "title_orig": "Fed's Bowman warns stablecoin rules may miss GENIUS Act start date",
+   "summary_zh": "Fed 正趕工制定穩定幣規範，可能無法在 1 月 18 日生效日前完成，其他三家監理機關則稱進度如期。",
+   "tickers": [],
+   "sentiment": "負面",
+   "url": "https://cointelegraph.com/news/feds-bowman-warns-stablecoin-rules-may-miss-genius-act-start-date",
+   "published_at": "2026-12-01T22:25:41+00:00"
+  },
+  {
+   "id": "2026-12-03-027",
+   "digest_date": "2026-12-03",
+   "source": "CoinDesk",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "參院銀行委員會通過川普提名的 SEC 委員人選",
+   "title_orig": "U.S. Senate committee signs off on Trump's SEC picks on way to final confirmation",
+   "summary_zh": "參院銀行委員會放行一名民主黨、一名共和黨 SEC 委員提名，將送交全院表決。",
+   "tickers": [],
+   "sentiment": "中性",
+   "url": "https://www.coindesk.com/policy/2026/12/01/u-s-senate-committee-signs-off-on-trump-s-sec-picks-on-way-to-final-confirmation",
+   "published_at": "2026-12-01T22:21:42+00:00"
+  },
+  {
+   "id": "2026-12-03-028",
+   "digest_date": "2026-12-03",
+   "source": "CoinDesk",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "紐時：幣安在 43 億美元和解後，仍有高層經手毒梟相關資金",
+   "title_orig": "Binance executive handled funds linked to drug traffickers after $4.3 billion U.S. settlement: Report",
+   "summary_zh": "報導指幣安早在開除一名拉美主管前一年多就知悉可疑交易；幣安承認處理延遲，但強調已調查、限制帳戶並配合執法。",
+   "tickers": [
+    "BNB"
+   ],
+   "sentiment": "負面",
+   "url": "https://www.coindesk.com/policy/2026/12/01/binance-executive-handled-funds-linked-to-drug-traffickers-after-usd4-3-billion-u-s-settlement",
+   "published_at": "2026-12-01T16:17:59+00:00"
+  },
+  {
+   "id": "2026-12-03-029",
+   "digest_date": "2026-12-03",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "Fireblocks 宣稱抗量子比特幣簽章運算成本降 95%",
+   "title_orig": "Fireblocks claims 95% cut in quantum-safe Bitcoin computing costs",
+   "summary_zh": "Fireblocks 的 PQB 方案可在現行比特幣規則下運作，但尚未經審計，且交易須直接送交願意配合的礦工。",
+   "tickers": [
+    "BTC"
+   ],
+   "sentiment": "正面",
+   "url": "https://cointelegraph.com/news/fireblocks-signature-cuts-quantum-safe-bitcoin-computing-costs-95",
+   "published_at": "2026-12-02T09:51:47+00:00"
+  }
+ ]
+}
