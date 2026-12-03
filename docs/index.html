@@ -13,7 +13,7 @@
    PICTURE the category × sentiment board: one row per market, red/grey/black blocks per story
    COLOUR white ground, black ink, signal red for negative, black for positive, grey for neutral
    TYPE Archivo wide 800 for numerals and titles + Noto Sans TC for Chinese text
-   LAYOUT laptop: title + figures left, board right; below, trends then the searchable list with hanging times. phone: stacked */
+   LAYOUT laptop: title + figures left, board right; below, market outlook, then trends then the searchable list with hanging times. phone: stacked */
 :root{color-scheme:light dark;--bg:light-dark(#fff,#0e0e0e);--ink:light-dark(#111,#f2f2f2);--mute:light-dark(#6b6b6b,#9a9a9a);--line:light-dark(#dcdcdc,#2c2c2c);--red:light-dark(#e4002b,#ff4d6a);--grey:light-dark(#b9b9b9,#5a5a5a);--soft:light-dark(#f4f4f4,#181818)}
 :root[data-theme=light]{color-scheme:light}
 :root[data-theme=dark]{color-scheme:dark}
@@ -79,6 +79,20 @@ select,input{font:inherit;font-size:16px;color:var(--ink);background:var(--bg);b
 .empty{padding:28px 0;color:var(--mute)}
 .foot{color:var(--mute);font-size:14px;border-top:1px solid var(--line)}
 mark{background:color-mix(in srgb,var(--red) 22%,transparent);color:inherit}
+.ol{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,8fr);gap:clamp(24px,4vw,56px)}
+.olk{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));border-top:2px solid var(--ink)}
+.olk div{padding:12px 12px 0 0}
+.olk b{display:block;font:800 clamp(26px,3vw,36px)/1.1 "Noto Sans TC",sans-serif}
+.olk b.up{color:var(--ink)}.olk b.dn{color:var(--red)}
+.olk span{color:var(--mute);font-size:14px}
+.olm{display:flex;flex-wrap:wrap;gap:6px;margin-top:14px;font-size:14px}
+.olm span{border:1px solid var(--line);padding:2px 8px}
+.olm span.up{border-color:var(--ink);font-weight:600}.olm span.dn{border-color:var(--red);color:var(--red);font-weight:600}
+.olt{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 clamp(20px,3vw,40px)}
+.olt h3{font:600 15px/1.4 "Noto Sans TC",sans-serif;color:var(--mute);margin:0 0 4px}
+.olt ul{margin:0;padding:0;list-style:none}
+.olt li{padding:8px 0;border-bottom:1px solid var(--line)}
+@media(max-width:860px){.ol,.olt{grid-template-columns:minmax(0,1fr)}.olt h3{margin-top:14px}}
 @media(max-width:860px){.head,.cols{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.item{grid-template-columns:minmax(0,1fr);gap:4px}.t{font-size:18px}.t small{display:inline;margin-left:8px}.row{grid-template-columns:5em minmax(0,1fr) 2em}.blocks i{width:10px}}
 </style>
@@ -99,6 +113,19 @@ mark{background:color-mix(in srgb,var(--red) 22%,transparent);color:inherit}
     <div id="board"></div>
     <div class="key"><span><i style="background:var(--ink)"></i>正面</span><span><i style="background:var(--grey)"></i>中性</span><span><i style="background:var(--red)"></i>負面</span><span>點一列可篩選下方新聞</span></div>
   </div>
+</div></div>
+
+<div class="band" id="outlook" style="padding-top:0" hidden><div class="wrap sec">
+  <h2>市場觀點</h2>
+  <div class="ol">
+    <div>
+      <p class="finding" id="olSum" style="font-size:17px;margin-bottom:16px"></p>
+      <div class="olk"><div><b id="olStance">–</b><span>整體方向</span></div><div><b id="olRegion">–</b><span>區域較佳</span></div></div>
+      <div class="olm" id="olMk"></div>
+    </div>
+    <div class="olt"><div><h3>理由</h3><ul id="olWhy"></ul></div><div><h3>風險</h3><ul id="olRisk"></ul></div></div>
+  </div>
+  <p class="meta">市場觀點僅依當日新聞歸納，屬一般性看法，不構成投資建議；請自行判斷並控制風險。</p>
 </div></div>
 
 <div class="band" style="padding-top:0"><div class="wrap cols">
@@ -165,6 +192,14 @@ function pick(d){
     const r=it.filter(x=>x.categories.includes(c)).sort((a,b)=>SENTS.indexOf(a.sentiment)-SENTS.indexOf(b.sentiment));
     return `<button class="row" data-c="${esc(c)}" aria-pressed="false"><span class="lab">${esc(c)}</span><span class="blocks">${r.map(x=>`<i class="${sc(x.sentiment)}" title="${esc(x.title_zh)}"></i>`).join("")}</span><span class="cnt">${r.length}</span></button>`}).join("");
   $("board").onclick=e=>{const b=e.target.closest(".row");if(!b)return;cat=cat===b.dataset.c?null:b.dataset.c;list();$("q").scrollIntoView({behavior:"smooth",block:"start"})};
+  const ol=cur.outlook;$("outlook").hidden=!ol;
+  if(ol){const tone=v=>/多|佳/.test(v||"")?"up":/空|弱/.test(v||"")?"dn":"";
+    $("olSum").textContent=ol.summary||"";
+    $("olStance").textContent=ol.stance||"–";$("olStance").className=tone(ol.stance);
+    $("olRegion").textContent=ol.region||"–";
+    $("olMk").innerHTML=Object.entries(ol.markets||{}).map(([k,v])=>`<span class="${tone(v)}">${esc(k)}：${esc(v)}</span>`).join("");
+    $("olWhy").innerHTML=(ol.reasons||[]).map(t=>`<li>${esc(t)}</li>`).join("");
+    $("olRisk").innerHTML=(ol.risks||[]).map(t=>`<li>${esc(t)}</li>`).join("");}
   $("trends").innerHTML=(cur.trends||[]).map((t,i)=>`<li><b>${i+1}</b><span>${esc(t)}</span></li>`).join("");
   const tc={};it.forEach(x=>(x.tickers||[]).forEach(k=>tc[k]=(tc[k]||0)+1));
   const top=Object.entries(tc).sort((a,b)=>b[1]-a[1]||a[0].localeCompare(b[0])).slice(0,12);
