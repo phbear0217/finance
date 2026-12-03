@@ -1,0 +1,530 @@
+{
+  "digest_date": "2026-12-04",
+  "generated_at": "2026-12-04T06:52:52+08:00",
+  "sources": [
+    "CoinDesk",
+    "Cointelegraph",
+    "MarketWatch",
+    "TradingView"
+  ],
+  "trends": [
+    "AI 破解加密的疑慮成為當日主軸：NSA 呼籲立即改用抗量子加密、八家科技巨頭表態支持，比特幣單日重挫逾一成、跌到約 5.2 萬美元的 28 個月低點，資安股與 Anthropic 則逆勢走強。",
+    "美國經濟仍熱、升息疑慮升溫：11 月服務業擴張創九個月最快但通膨壓力高，美元走強、債市承壓，標普期貨在連漲三日後回落。",
+    "輝達監管風險未解：國會聽證第二天各方說法衝突，一筆輝達擔保的 31 億美元晶片貸款募集受阻，AI 基建融資轉趨謹慎。",
+    "亞洲表現分歧：外資連四週賣超日股、日本服務業 PMI 降至半年低點、港股翻黑；南韓與越南的科技出口則持續強勁。",
+    "加密市場利空集中：ApeCoin 遭駭重挫、Sky 流動性危機、幣安駭案後續，僅南韓延後加密稅屬少數利多。"
+  ],
+  "outlook": {
+    "stance": "中性",
+    "region": "均衡",
+    "summary": "股市中性、加密貨幣偏空；亞洲與歐美大致均衡，亞洲內部分歧（日港偏弱、韓越科技出口強）。",
+    "markets": {
+      "美股": "中性",
+      "亞股": "中性",
+      "歐股": "資料不足",
+      "加密貨幣": "偏空"
+    },
+    "reasons": [
+      "美股多空並存：服務業擴張創九個月最快、花旗喊明年標普 8,000 點，但升息疑慮使標普期貨連漲三日後回落、債市仍緊張。",
+      "亞洲由昨日的偏多降為中性：外資連四週賣超日股、日本服務業 PMI 降至六個月低、恆指翻黑；南韓 2027 年成長展望與越南出口年增 66% 則支撐科技供應鏈。",
+      "加密貨幣明顯偏空：AI／量子破解加密疑慮使比特幣跌至約 5.2 萬美元、28 個月新低，ApeCoin 遭駭與 Sky 流動性危機加重賣壓。",
+      "歐股：今日來源幾乎沒有歐洲市場新聞，暫不給方向；台股今天 Yahoo股市頁面抓取失敗，缺少台股盤勢資料。"
+    ],
+    "risks": [
+      "美國 11 月非農就業（台灣時間今晚公布）與 Fed 下週利率決策；就業若過熱，升息預期升溫會再壓科技股評價。",
+      "輝達對中晶片調查與 AI 融資收緊，可能牽動台韓半導體供應鏈。",
+      "抗量子加密議題若持續發酵，加密貨幣可能再出現連環爆倉；日圓匯率與日美財長可能的溝通也是亞洲風險。"
+    ]
+  },
+  "items": [
+    {
+      "id": "2026-12-04-001",
+      "digest_date": "2026-12-04",
+      "source": "MarketWatch",
+      "categories": [
+        "美股",
+        "總經"
+      ],
+      "title_zh": "股市反彈，但債市仍為 AI 交易緊張",
+      "title_orig": "Stocks are bouncing — but bonds are still stressed out about the AI trade",
+      "summary_zh": "美股已擺脫 11 月的 AI 恐慌回升，但債市仍顯壓力；策略師提醒信用市場必須保持平穩，否則 Fed 可能成為年底行情的「掃興者」。",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://www.marketwatch.com/story/stocks-are-shrugging-off-novembers-ai-scare-but-bonds-are-still-stressed-out-6cd81fb3",
+      "published_at": "2026-12-03T17:48:00+00:00"
+    },
+    {
+      "id": "2026-12-04-002",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "美股"
+      ],
+      "title_zh": "標普期貨連漲三日後走低，Fed 升息疑慮再起",
+      "title_orig": "ES: S&P 500 Futures Slip After Three-Day Rally as Fed Rate Hike Fears Resurface",
+      "summary_zh": "標普 500 期貨在連續三天上漲後回落，市場重新擔心 Fed 會再度升息。",
+      "tickers": [
+        "ES"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/tradingview:8148f17e8094b:0-es-s-p-500-futures-slip-after-three-day-rally-as-fed-rate-hike-fears-resurface/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "2026-12-04-003",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "美股"
+      ],
+      "title_zh": "花旗加入多頭陣營，喊標普 500 明年上看 8,000 點",
+      "title_orig": "Can The S&P 500 Cross 8,000 In 2027? Citigroup Joins Wall Street Bulls With A 12% Upside Forecast",
+      "summary_zh": "花旗預估標普 500 指數 2027 年仍有約 12% 上漲空間，加入華爾街看多陣營。",
+      "tickers": [
+        "SPX",
+        "C"
+      ],
+      "sentiment": "正面",
+      "url": "https://www.tradingview.com/news/stocktwits:8ab5b4fb4094b:0-can-the-s-p-500-cross-8-000-in-2027-citigroup-joins-wall-street-bulls-with-a-12-upside-forecast/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-004",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "美股",
+        "AI"
+      ],
+      "title_zh": "Snowflake 上調產品營收預估並擴大 Azure 合作，股價走高",
+      "title_orig": "SNOW Stock Pops On Higher Product Revenue Forecast, Expanded Azure Deal — What's The Nebius Connection?",
+      "summary_zh": "Snowflake 提高產品營收財測，並擴大與微軟 Azure 的合作，盤後股價跳升。",
+      "tickers": [
+        "SNOW",
+        "MSFT"
+      ],
+      "sentiment": "正面",
+      "url": "https://www.tradingview.com/news/stocktwits:50e9f231d094b:0-snow-stock-pops-on-higher-product-revenue-forecast-expanded-azure-deal-what-s-the-nebius-connection/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-005",
+      "digest_date": "2026-12-04",
+      "source": "MarketWatch",
+      "categories": [
+        "美股",
+        "AI"
+      ],
+      "title_zh": "資安疑慮升溫，Anthropic 股價創新高",
+      "title_orig": "Anthropic shares reach a new high as cybersecurity fears spike",
+      "summary_zh": "AI 破解加密的疑慮引爆資安話題，Anthropic 表示資安是其近期最重要的商機之一，股價創上市以來新高。",
+      "tickers": [
+        "ANT"
+      ],
+      "sentiment": "正面",
+      "url": "https://www.marketwatch.com/story/anthropic-shares-reach-a-new-high-as-cybersecurity-fears-spike-6f632de1",
+      "published_at": "2026-12-03T18:01:00+00:00"
+    },
+    {
+      "id": "2026-12-04-006",
+      "digest_date": "2026-12-04",
+      "source": "MarketWatch",
+      "categories": [
+        "美股",
+        "AI"
+      ],
+      "title_zh": "網路加密面臨危機，資安股可能成最大贏家",
+      "title_orig": "The internet has an encryption problem. These cybersecurity stocks could be the biggest winners.",
+      "summary_zh": "NSA 與科技巨頭發出加密安全警告，可能帶動一波大規模資安支出，資安類股被視為受惠者。",
+      "tickers": [],
+      "sentiment": "正面",
+      "url": "https://www.marketwatch.com/story/the-internet-has-an-encryption-problem-these-cybersecurity-stocks-could-be-the-biggest-winners-73731ea5",
+      "published_at": "2026-12-03T17:52:00+00:00"
+    },
+    {
+      "id": "2026-12-04-007",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "半導體",
+        "AI"
+      ],
+      "title_zh": "輝達與 Cerebras 合作並把 AI 帶上太空，股價走揚",
+      "title_orig": "NVDA: Nvidia Rises as Chip Giant Teams Up With Rival Cerebras and Takes AI Into Space",
+      "summary_zh": "輝達宣布與對手 Cerebras 合作並推出太空 AI 應用，股價上漲。",
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": "正面",
+      "url": "https://www.tradingview.com/news/tradingview:e89832b2c094b:0-nvda-nvidia-rises-as-chip-giant-teams-up-with-rival-cerebras-and-takes-ai-into-space/",
+      "published_at": "2026-12-02"
+    },
+    {
+      "id": "2026-12-04-008",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "半導體"
+      ],
+      "title_zh": "輝達國會作證第二天：各方說法衝突重點整理",
+      "title_orig": "Takeaways From Day Two of Clashing Nvidia Testimonies on Capitol Hill — WSJ",
+      "summary_zh": "WSJ 整理輝達相關國會聽證第二天的重點，各方對晶片流向中國的說法分歧，監管風險仍在延燒。",
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202009487:0-takeaways-from-day-two-of-clashing-nvidia-testimonies-on-capitol-hill-wsj/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-009",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "半導體",
+        "AI"
+      ],
+      "title_zh": "輝達擔保的 31 億美元晶片貸款募集受阻",
+      "title_orig": "A $3.1 Billion Chip Loan Backed By Nvidia Has Run Into Roadblocks While Being Marketed To Lenders- Bloomberg News",
+      "summary_zh": "據彭博報導，一筆由輝達擔保的 31 億美元晶片融資在向銀行募集時遇到阻礙，反映 AI 基建融資轉趨謹慎。",
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47D1W8:0-a-3-1-billion-chip-loan-backed-by-nvidia-has-run-into-roadblocks-while-being-marketed-to-lenders-bloomberg-news/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-010",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "半導體"
+      ],
+      "title_zh": "特斯拉傳因記憶體問題取消車用晶片，考慮改找英特爾",
+      "title_orig": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium",
+      "summary_zh": "報導指特斯拉因記憶體供應問題放棄一款車用晶片，並考慮由英特爾作為備案。",
+      "tickers": [
+        "TSLA",
+        "INTC"
+      ],
+      "sentiment": "中性",
+      "url": "https://www.tradingview.com/news/stocktwits:be7afe456094b:0-tesla-reportedly-axes-car-chip-over-memory-snag-and-eyes-intel-backup-bofa-sees-20-spacex-deal-premium/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-011",
+      "digest_date": "2026-12-04",
+      "source": "Cointelegraph",
+      "categories": [
+        "AI",
+        "總經"
+      ],
+      "title_zh": "NSA 呼籲在 AI 突破後立即轉向抗量子加密",
+      "title_orig": "NSA urges immediate shift to quantum-resistant security after AI breakthroughs",
+      "summary_zh": "美國國安局表示，AI 公司的新發現可能讓現行加密技術面臨風險，呼籲立即升級為抗量子安全標準。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://cointelegraph.com/news/nsa-shift-quantum-resistant-security-ai-breakthroughs",
+      "published_at": "2026-12-02T21:46:10+00:00"
+    },
+    {
+      "id": "2026-12-04-012",
+      "digest_date": "2026-12-04",
+      "source": "Cointelegraph",
+      "categories": [
+        "AI"
+      ],
+      "title_zh": "Anthropic、Google、微軟等八家科技公司力挺加速推動後量子密碼",
+      "title_orig": "Anthropic, Google, Microsoft join US push for post-quantum cryptography",
+      "summary_zh": "八家科技公司支持加快導入美國後量子密碼標準，因聯邦機構指出 AI 的發現已影響部分現行系統。",
+      "tickers": [
+        "GOOGL",
+        "MSFT",
+        "ANT"
+      ],
+      "sentiment": "中性",
+      "url": "https://cointelegraph.com/news/anthropic-google-microsoft-back-quantum-resistant-cryptography",
+      "published_at": "2026-12-03T09:13:18+00:00"
+    },
+    {
+      "id": "2026-12-04-013",
+      "digest_date": "2026-12-04",
+      "source": "MarketWatch",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "美國服務業 11 月擴張創九個月最快，但高通膨仍是罩門",
+      "title_orig": "The economy is growing rapidly as the year comes to an end, but high inflation is an Achilles heel",
+      "summary_zh": "美國服務業 11 月在新訂單激增下以九個月來最快速度成長，但供應成本高漲與短缺拖累成長與招聘。",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://www.marketwatch.com/story/the-economy-is-growing-rapidly-as-the-year-comes-to-an-end-but-high-inflation-is-an-achilles-heel-61a173bc",
+      "published_at": "2026-12-03T16:54:00+00:00"
+    },
+    {
+      "id": "2026-12-04-014",
+      "digest_date": "2026-12-04",
+      "source": "MarketWatch",
+      "categories": [
+        "總經",
+        "美股"
+      ],
+      "title_zh": "嘉信 Sonders：Fed 升息步調將左右 2027 年股市報酬",
+      "title_orig": "Why Schwab’s Liz Ann Sonders says the pace of Fed rate hikes could shape stock returns in 2027",
+      "summary_zh": "Sonders 指出若 AI 支出放緩經濟將變得脆弱，且標普 500 指數掩蓋了一般個股更深的跌幅。",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://www.marketwatch.com/story/why-schwabs-liz-ann-sonders-says-the-pace-of-fed-rate-hikes-could-shape-stock-returns-in-2027-b9fcad6f",
+      "published_at": "2026-12-03T17:36:00+00:00"
+    },
+    {
+      "id": "2026-12-04-015",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "交易員押注美國成長與升息，美元走強",
+      "title_orig": "Dollar climbs as traders bet on US growth, interest rate hikes",
+      "summary_zh": "市場押注美國經濟持續成長與 Fed 升息，美元兌主要貨幣上揚。",
+      "tickers": [
+        "DXY"
+      ],
+      "sentiment": "中性",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47E007:0-dollar-climbs-as-traders-bet-on-us-growth-interest-rate-hikes/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-016",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "外資連四週賣超日股，AI 疑慮未散",
+      "title_orig": "Foreigners selloff Japanese stocks for fourth straight week on AI jitters",
+      "summary_zh": "外資因 AI 題材的不確定性，已連續第四週淨賣出日本股票。",
+      "tickers": [
+        "NI225"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47E074:0-foreigners-selloff-japanese-stocks-for-fourth-straight-week-on-ai-jitters/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-017",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "日本服務業 PMI 降至六個月低點",
+      "title_orig": "Japan's services expansion slows to six-month low in November, PMI shows",
+      "summary_zh": "日本 11 月服務業擴張速度放緩至六個月最低。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00EZF4:0-japan-s-services-expansion-slows-to-six-month-low-in-november-pmi-shows/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-018",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "中國服務業活動加速擴張，但就業下滑",
+      "title_orig": "China's services activity growth quickens, but employment falls, private PMI shows",
+      "summary_zh": "民間調查的中國 11 月服務業 PMI 成長加快，不過就業分項轉弱。",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_ZRN00EZFB:0-china-s-services-activity-growth-quickens-but-employment-falls-private-pmi-shows/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-019",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "恆生指數盤中翻黑，美團、理想汽車領跌",
+      "title_orig": "Hang Seng Index Reverses Gains; Last 0.9% Lower at 22449.49",
+      "summary_zh": "港股早盤漲幅回吐，恆指跌約 0.9% 至 22,449 點，科技指數也跌逾 1%。",
+      "tickers": [
+        "HSI"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202009474_20261202009474:0-hang-seng-index-reverses-gains-last-0-9-lower-at-22449-49/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-020",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "總經",
+        "半導體"
+      ],
+      "title_zh": "科技帶動，南韓 2027 年經濟成長可望加速",
+      "title_orig": "South Korea's 2027 Growth Could Accelerate on Tech-Led Windfall — Market Talk",
+      "summary_zh": "分析指出晶片等科技出口強勁，南韓明年經濟成長可能進一步加速。",
+      "tickers": [],
+      "sentiment": "正面",
+      "url": "https://www.tradingview.com/news/DJN_DN20261202009508:0-south-korea-s-2027-growth-could-accelerate-on-tech-led-windfall-market-talk/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-021",
+      "digest_date": "2026-12-04",
+      "source": "TradingView",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "越南 11 月出口年增 66.1%",
+      "title_orig": "Vietnam November exports up 66.1% y/y - statistics office",
+      "summary_zh": "越南 11 月出口大幅年增 66.1%，工業生產也成長 18.6%，反映電子供應鏈訂單強勁。",
+      "tickers": [],
+      "sentiment": "正面",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N3YL02A:0-vietnam-november-exports-up-66-1-y-y-statistics-office/",
+      "published_at": "2026-12-03"
+    },
+    {
+      "id": "2026-12-04-022",
+      "digest_date": "2026-12-04",
+      "source": "MarketWatch",
+      "categories": [
+        "加密貨幣",
+        "AI"
+      ],
+      "title_zh": "科技巨頭的加密警告讓比特幣重挫逾 10%",
+      "title_orig": "Why Big Tech’s encryption warning sent bitcoin down over 10%",
+      "summary_zh": "AI 業者警告技術快速進步可能讓比特幣面臨被竊風險，比特幣週四大跌逾一成。",
+      "tickers": [
+        "BTC"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.marketwatch.com/story/why-big-techs-encryption-warning-sent-bitcoin-down-over-10-77ba7697",
+      "published_at": "2026-12-03T16:40:00+00:00"
+    },
+    {
+      "id": "2026-12-04-023",
+      "digest_date": "2026-12-04",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "量子與 AI 安全疑慮，比特幣跌至 28 個月低點 5.2 萬美元",
+      "title_orig": "Bitcoin falls to 28-month low of $52K on quantum, AI security fears",
+      "summary_zh": "比特幣單日跌幅擴大至 12.7%，觸及約 5.2 萬美元、28 個月新低；稍早四小時內爆倉約 5.8 億美元。",
+      "tickers": [
+        "BTC"
+      ],
+      "sentiment": "負面",
+      "url": "https://cointelegraph.com/markets/bitcoin-crashes-28-month-low-52-crypto-diverges-security-risk",
+      "published_at": "2026-12-03T12:02:13+00:00"
+    },
+    {
+      "id": "2026-12-04-024",
+      "digest_date": "2026-12-04",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "NSA 警告後，各鏈加速訂出抗量子升級時程",
+      "title_orig": "Crypto teams set timelines for quantum defenses after NSA warning",
+      "summary_zh": "Solana 目標 2027 年 3 月推出抗量子復原金鑰，Injective 計畫採用 NIST 標準的格密碼。",
+      "tickers": [
+        "SOL",
+        "INJ"
+      ],
+      "sentiment": "中性",
+      "url": "https://cointelegraph.com/news/crypto-protocols-accelerate-post-quantum-upgrades-nsa-warning",
+      "published_at": "2026-12-03T13:46:01+00:00"
+    },
+    {
+      "id": "2026-12-04-025",
+      "digest_date": "2026-12-04",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "沉睡近 17 年的 800 枚比特幣移動，量子疑慮升溫",
+      "title_orig": "Quantum fears flare as 800 BTC moves after nearly 17 years of dormancy",
+      "summary_zh": "16 個各持 50 BTC 的古早地址出現轉帳，分析認為部分可能是為防範量子攻擊而預先搬移。",
+      "tickers": [
+        "BTC"
+      ],
+      "sentiment": "負面",
+      "url": "https://cointelegraph.com/news/bitcoin-miner-moves-300-btc-17-years-of-dormancy-cryptographic-concerns",
+      "published_at": "2026-12-03T11:23:21+00:00"
+    },
+    {
+      "id": "2026-12-04-026",
+      "digest_date": "2026-12-04",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "Sky 共同創辦人因流動性危機辭去基金會董事",
+      "title_orig": "Sky co-founder resigns as foundation director after liquidity crunch",
+      "summary_zh": "Rune Christensen 承認其借貸行為加劇存戶提款困難，轉任顧問；Galaxy 等投資人已買入 1.03 億美元 SKY 協助紓困。",
+      "tickers": [
+        "SKY"
+      ],
+      "sentiment": "負面",
+      "url": "https://cointelegraph.com/news/sky-co-founder-steps-down-foundation-director-liquidity-crisis",
+      "published_at": "2026-12-03T14:19:39+00:00"
+    },
+    {
+      "id": "2026-12-04-027",
+      "digest_date": "2026-12-04",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "ApeCoin 遭駭客漏洞攻擊，幣價重挫 18%",
+      "title_orig": "ApeCoin drops 18% after exploiter turns 1 APE into $9.9M",
+      "summary_zh": "攻擊者利用漏洞增發並拋售 1.38 億枚 APE，流通量超過上限；ApeChain 暫停運作，Kraken 暫停 APE 入金。",
+      "tickers": [
+        "APE"
+      ],
+      "sentiment": "負面",
+      "url": "https://cointelegraph.com/news/apecoin-drops-18-after-exploiter-turns-1-ape-into-99m",
+      "published_at": "2026-12-02T23:19:29+00:00"
+    },
+    {
+      "id": "2026-12-04-028",
+      "digest_date": "2026-12-04",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "南韓國會通過加密稅延至 2029 年",
+      "title_orig": "South Korean parliament passes bill delaying crypto tax until 2029",
+      "summary_zh": "這是南韓 22% 加密貨幣稅第四度延後，並新增三年虧損遞延扣抵。",
+      "tickers": [],
+      "sentiment": "正面",
+      "url": "https://cointelegraph.com/news/south-korean-parliament-passes-bill-delaying-crypto-tax-until-2029",
+      "published_at": "2026-12-02T19:13:27+00:00"
+    },
+    {
+      "id": "2026-12-04-029",
+      "digest_date": "2026-12-04",
+      "source": "CoinDesk",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "幣安執行長為 63 億美元北韓駭案致歉，SAFU 補足時程未定",
+      "title_orig": "Binance CEO Teng apologizes for $6.3 billion North Korea hack, leaves safety fund timeline open",
+      "summary_zh": "幣安表示已補回被盜資產並恢復提領，但 SAFU 緊急基金仍低於 10 億美元目標。",
+      "tickers": [
+        "BNB"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.coindesk.com/business/2026/12/02/binance-ceo-teng-apologizes-for-usd6-3-billion-north-korea-hack-leaves-safety-fund-timeline-open",
+      "published_at": "2026-12-02T16:54:36+00:00"
+    }
+  ]
+}
