@@ -3099,5 +3099,526 @@
         "published_at": "2026-12-02T16:54:36+00:00"
       }
     ]
+  },
+  {
+    "digest_date": "2026-12-05",
+    "generated_at": "2026-12-05T07:05:00+08:00",
+    "sources": [
+      "MarketWatch",
+      "TradingView",
+      "Cointelegraph"
+    ],
+    "trends": [
+      "AI 泡沫疑慮與疲弱就業同時襲來，科技股重挫：OpenAI 營收不如內部目標、11 月非農意外減少約 6,000 人（預期增 9 萬），週五美股收盤科技領跌，那指 100 ETF 約 -2.6%、輝達與 AMD 各跌逾 7%（收盤數據為網路搜尋補充）。",
+      "Fed 下週仍被普遍預期升息，但疲弱非農讓市場下修明年續升息押注，美債殖利率走低、美元與黃金偏強。",
+      "輝達監管風暴延續：黃仁勳承認晶片遭走私到中國、法務長證詞與其說法矛盾；SK 海力士放棄紐約 450 億美元 NAND 廠，半導體投資擴張轉趨保守。",
+      "比特幣量子恐慌進入投降階段：一度觸及 5 萬美元、ETF 單日流出 7.16 億美元，Metaplanet 考慮賣幣；開發者承諾 1 月提出抗量子方案、馬斯克喊「無立即風險」為少數穩定力量。",
+      "資金輪動：AI 股失血時，道瓊此前連漲七日、歐股週五小漲、健康照護類股逆勢走強，市場偏向防禦。"
+    ],
+    "outlook": {
+      "stance": "中性偏空",
+      "region": "均衡",
+      "summary": "股市中性偏空、加密貨幣偏空；歐股相對抗跌，但美股與亞洲科技股同受 AI 賣壓，區域上大致均衡。",
+      "markets": {
+        "美股": "中性偏空",
+        "亞股": "中性偏空",
+        "歐股": "中性",
+        "加密貨幣": "偏空"
+      },
+      "reasons": [
+        "美股由中性轉為中性偏空：OpenAI 營收落後目標重燃 AI 支出疑慮，週五科技股大跌、輝達跌逾 7%，非農意外轉負又顯示景氣降溫，Fed 卻仍可能下週升息。",
+        "亞股中性偏空：台韓半導體與美國 AI 股連動高，輝達監管風險與 SK 海力士取消美國廠均不利情緒，印度央行大幅升息；今天抓不到台股盤勢新聞，判斷主要來自外部連動。",
+        "歐股中性：週五歐股小漲、歐元區零售銷售回升，但 H&M 等零售股財報有轉弱風險，資料仍偏少。",
+        "加密貨幣偏空：比特幣跌到 5 萬美元附近、ETF 大量流出、Metaplanet 與 Mark Cuban 減持，量子安全疑慮短期難以消除。"
+      ],
+      "risks": [
+        "下週 Fed 利率決策：若升息幅度或後續指引比預期鷹派，科技股壓力加大；若因非農轉弱而釋出暫停訊號，可能出現反彈。",
+        "輝達財報申報與國會調查後續，以及 OpenAI 等 AI 公司募資狀況，將左右 AI 與台韓半導體走勢。",
+        "比特幣開發者 1 月抗量子提案進度；若 5 萬美元支撐失守，加密市場可能再現連環爆倉，並波及持幣上市公司。"
+      ]
+    },
+    "items": [
+      {
+        "id": "2026-12-05-001",
+        "digest_date": "2026-12-05",
+        "source": "MarketWatch",
+        "categories": [
+          "總經",
+          "美股"
+        ],
+        "title_zh": "美債殖利率週五走低，但與疲弱就業報告無關",
+        "title_orig": "Treasury yields are falling Friday, but don’t blame the ugly jobs report",
+        "summary_zh": "11 月非農就業意外減少約 6,000 人、遠低於預期，但美債殖利率走低；基金經理人認為近期股市賣壓已替 Fed 做了部分緊縮，疲弱非農本身並非主因。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.marketwatch.com/story/treasury-yields-are-falling-friday-but-dont-blame-the-ugly-jobs-report-c0a06f11?mod=mw_rss_topstories",
+        "published_at": "2026-12-04T18:33:00Z"
+      },
+      {
+        "id": "2026-12-05-002",
+        "digest_date": "2026-12-05",
+        "source": "MarketWatch",
+        "categories": [
+          "美股"
+        ],
+        "title_zh": "股市最知名的估值指標為何失靈？",
+        "title_orig": "Why has the stock market’s most famous predictor failed?",
+        "summary_zh": "文章檢視知名估值預測指標近年的失準，認為市場可能沒有原先以為的那麼高估，但也點出仍有隱憂。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.marketwatch.com/story/why-has-the-stock-markets-most-famous-predictor-failed-3c45cd0e?mod=mw_rss_topstories",
+        "published_at": "2026-12-04T18:35:00Z"
+      },
+      {
+        "id": "2026-12-05-003",
+        "digest_date": "2026-12-05",
+        "source": "MarketWatch",
+        "categories": [
+          "美股"
+        ],
+        "title_zh": "哈薩克億萬富豪遭 SEC 控詐欺，Freedom Holding 股價重挫約三成",
+        "title_orig": "Kazakh billionaire and chess chief hit with SEC fraud charges. His company’s Nasdaq-listed stock is plunging.",
+        "summary_zh": "SEC 指控 Freedom Holding 及其執行長詐欺，股價下跌約 30%，市值蒸發逾 30 億美元。",
+        "tickers": [
+          "FRHC"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.marketwatch.com/story/kazakh-billionaire-and-chess-chief-hit-with-sec-fraud-charges-his-companys-nasdaq-listed-stock-is-plunging-2b8c2589?mod=mw_rss_topstories",
+        "published_at": "2026-12-04T18:19:00Z"
+      },
+      {
+        "id": "2026-12-05-004",
+        "digest_date": "2026-12-05",
+        "source": "MarketWatch",
+        "categories": [
+          "美股"
+        ],
+        "title_zh": "標普 500 成分股即將調整，熱門候選名單出爐",
+        "title_orig": "S&P 500 changes are coming. These companies are top picks to join the index.",
+        "summary_zh": "標普 500 季度調整在即，Cheniere Energy、Astera Labs、Atlassian 等大型公司被視為有望納入的熱門人選。",
+        "tickers": [
+          "LNG",
+          "ALAB",
+          "TEAM"
+        ],
+        "sentiment": "正面",
+        "url": "https://www.marketwatch.com/story/s-p-500-changes-are-coming-these-companies-are-top-picks-to-join-the-index-249c9678?mod=mw_rss_topstories",
+        "published_at": "2026-12-04T17:01:00Z"
+      },
+      {
+        "id": "2026-12-05-005",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "美股",
+          "AI"
+        ],
+        "title_zh": "OpenAI 營收不如內部目標、AI 安全疑慮撞上非農日，標普期貨受壓",
+        "title_orig": "ES: S&P 500 Futures in Focus as OpenAI Miss, AI Security Fears Collide With Jobs Day",
+        "summary_zh": "週四標普 500 小漲 0.1% 至 7,406 點；週五盤前標普期貨跌逾 1%、那指 100 期貨跌約 2%，市場原本預期 11 月非農新增約 9 萬人。",
+        "tickers": [
+          "SPX",
+          "NDX"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/tradingview:d538548ef094b:0-es-s-p-500-futures-in-focus-as-openai-miss-ai-security-fears-collide-with-jobs-day/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-006",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "AI",
+          "美股"
+        ],
+        "title_zh": "OpenAI 營收未達內部目標，再燃 AI 支出泡沫疑慮",
+        "title_orig": "OpenAI Misses Internal Revenue Targets, Reigniting Fears Over AI Spending Boom",
+        "summary_zh": "據 WSJ 報導，OpenAI 11 月年化營收約 500 億美元、較 9 月持平，比第四季內部目標低近兩成，並已下修募資與估值目標；其至 2030 年約 7,500 億美元的算力承諾引發擔憂，輝達、Anthropic 股價承壓。",
+        "tickers": [
+          "NVDA",
+          "ANT"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/tradingview:f86839e8b094b:0-openai-misses-internal-revenue-targets-reigniting-fears-over-ai-spending-boom/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-007",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "半導體",
+          "美股"
+        ],
+        "title_zh": "輝達法務長國會證詞與黃仁勳說法矛盾，股價下跌",
+        "title_orig": "NVDA: Nvidia Stock Drops After Top Lawyer Contradicts Jensen Huang's Chips & China Story",
+        "summary_zh": "輝達法務長在國會閉門作證的說法與執行長黃仁勳對晶片流向中國的陳述不一致，監管疑慮拖累股價。",
+        "tickers": [
+          "NVDA"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/tradingview:75a74ae81094b:0-nvda-nvidia-stock-drops-after-top-lawyer-contradicts-jensen-huang-s-chips-china-story/",
+        "published_at": "2026-12-03"
+      },
+      {
+        "id": "2026-12-05-008",
+        "digest_date": "2026-12-05",
+        "source": "Cointelegraph",
+        "categories": [
+          "半導體",
+          "AI"
+        ],
+        "title_zh": "黃仁勳向參議院表示，相信輝達晶片遭走私到中國",
+        "title_orig": "Nvidia CEO tells Senate he believes company's chips are being smuggled to China",
+        "summary_zh": "黃仁勳為公司出口管制合規辯護，但承認存在走私情形；有參議員要求傳喚輝達董事會成員。",
+        "tickers": [
+          "NVDA"
+        ],
+        "sentiment": "負面",
+        "url": "https://cointelegraph.com/news/nvidia-ceo-tells-senate-companys-chips-smuggled-china",
+        "published_at": "2026-12-03T20:19:09Z"
+      },
+      {
+        "id": "2026-12-05-009",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "半導體"
+        ],
+        "title_zh": "SK 海力士放棄在紐約州興建 450 億美元 NAND 廠",
+        "title_orig": "SK Hynix drops $45 billion NAND factory plan in upstate New York, sources say",
+        "summary_zh": "知情人士指出，SK 海力士美國子公司 Solidigm 取消在紐約州北部興建 NAND 快閃記憶體廠的計畫，紐約州長辦公室已證實。",
+        "tickers": [
+          "000660"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47F0DH:0-sk-hynix-drops-45-billion-nand-factory-plan-in-upstate-new-york-sources-say/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-010",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "AI"
+        ],
+        "title_zh": "Google 為 Anthropic 租約作保，資料中心合作夥伴募資 50 億美元",
+        "title_orig": "Google guarantees Anthropic rent as its data center partner raises $5B: report",
+        "summary_zh": "報導指出 Google 為 Anthropic 的資料中心租金提供擔保，協助該資料中心業者完成 50 億美元募資，顯示 AI 基建融資仍需大廠信用撐腰。",
+        "tickers": [
+          "GOOGL",
+          "ANT"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/seekingalpha:01eae670a094b:0-google-guarantees-anthropic-rent-as-its-data-center-partner-raises-5b-report/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-011",
+        "digest_date": "2026-12-05",
+        "source": "Cointelegraph",
+        "categories": [
+          "AI",
+          "總經"
+        ],
+        "title_zh": "川普簽署法案，資料中心須自行負擔電網成本",
+        "title_orig": "Trump signs law making data centers pay their own grid costs",
+        "summary_zh": "新法適用於 AI 資料中心與加密挖礦場，延續科技大廠今年 3 月承諾自行吸收用電成本的方向，長期可能墊高 AI 基建成本。",
+        "tickers": [
+          "MSFT",
+          "GOOGL",
+          "AMZN"
+        ],
+        "sentiment": "中性",
+        "url": "https://cointelegraph.com/news/trump-signs-law-making-data-centers-pay-their-own-grid-costs",
+        "published_at": "2026-12-04T00:37:19Z"
+      },
+      {
+        "id": "2026-12-05-012",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "AI"
+        ],
+        "title_zh": "比爾蓋茲呼籲國會把 AI 列為最優先議題",
+        "title_orig": "Bill Gates urges Congress to make AI its highest priority",
+        "summary_zh": "微軟共同創辦人蓋茲呼籲美國國會將 AI 政策列為首要工作。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/seekingalpha:94367cd00094b:0-bill-gates-urges-congress-to-make-ai-its-highest-priority/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-013",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "美股"
+        ],
+        "title_zh": "YouTube 考慮向 Yahoo 等外部公司開放廣告銷售",
+        "title_orig": "YouTube Discusses Opening Ad Sales To Outside Firms Such As Yahoo - The Information",
+        "summary_zh": "據 The Information 報導，YouTube 正討論讓 Yahoo 等外部業者代銷其廣告版位，可望擴大廣告營收管道。",
+        "tickers": [
+          "GOOGL"
+        ],
+        "sentiment": "正面",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47F11D:0-youtube-discusses-opening-ad-sales-to-outside-firms-such-as-yahoo-the-information/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-014",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "黃金在 3,700 美元附近震盪，比特幣安全疑慮帶動避險需求",
+        "title_orig": "XAUUSD: Gold Seesaws Near $3,700 as Bitcoin Security Scare Revives Safe-Haven Demand",
+        "summary_zh": "金價週四一度大漲 3% 突破每盎司 3,750 美元、為 11 月 18 日以來高點，週五早盤回落至約 3,650 美元；白銀漲 4.1% 至 46.4 美元。",
+        "tickers": [
+          "XAUUSD"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/tradingview:af4555051094b:0-xauusd-gold-seesaws-near-3-700-as-bitcoin-security-scare-revives-safe-haven-demand/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-015",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "美國經濟數據強勁，美元走升",
+        "title_orig": "U.S. Dollar Rises On Strong Economic Data",
+        "summary_zh": "美國經濟數據偏強（週四初領失業金人數降至 1969 年以來最低的 18.1 萬人），支撐美元走勢。",
+        "tickers": [
+          "DXY"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/dpa_afx:124c39a9b1234:0-u-s-dollar-rises-on-strong-economic-data/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-016",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "黑石私募信貸基金第四季贖回申請達 9%",
+        "title_orig": "Blackstone private credit fund redemption requests hit 9% in fourth quarter",
+        "summary_zh": "黑石旗下私募信貸基金第四季贖回申請比例約 9%，私募信貸市場的資金壓力受到關注。",
+        "tickers": [
+          "BX"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47F0VC:0-blackstone-private-credit-fund-redemption-requests-hit-9-in-fourth-quarter/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-017",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "歐元區零售銷售回升",
+        "title_orig": "Eurozone Retail Sales Recover",
+        "summary_zh": "歐元區零售銷售回升，儘管生活成本壓力仍在，分析指可支配所得增加有利後續消費。",
+        "tickers": [],
+        "sentiment": "正面",
+        "url": "https://www.tradingview.com/news/dpa_afx:58e638dfa001a:0-eurozone-retail-sales-recover/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-018",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "印度央行大幅升息，印度債市持穩",
+        "title_orig": "India bonds steady, shrug off outsized RBI rate hike",
+        "summary_zh": "印度央行以超出預期的幅度升息對抗通膨，印度公債市場反應平穩，股市房地產與銀行股成焦點。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47F0NX:0-india-bonds-steady-shrug-off-outsized-rbi-rate-hike/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-019",
+        "digest_date": "2026-12-05",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "比特幣觸及 5 萬美元，開發者承諾 1 月提出抗量子方案",
+        "title_orig": "Bitcoin price tags $50K as developers pledge January quantum 'proposals'",
+        "summary_zh": "比特幣自 2024 年 8 月以來首度跌至 5 萬美元，鏈上已實現虧損創新高；Bitcoin Core 開發者表示將在 1 月底前提出抗量子簽章方案。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "負面",
+        "url": "https://cointelegraph.com/markets/bitcoin-price-developers-pledge-january-quantum-proposals",
+        "published_at": "2026-12-04T10:54:21Z"
+      },
+      {
+        "id": "2026-12-05-020",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "「史上最大投降日」比特幣 ETF 淨流出 7.16 億美元",
+        "title_orig": "Bitcoin ETFs shed $716 million as volume spikes amid 'largest capitulation day ever'",
+        "summary_zh": "恐慌賣壓下比特幣現貨 ETF 單日流出約 7.16 億美元、成交量暴增。",
+        "tickers": [
+          "BTC",
+          "IBIT"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/the_block:d787c9296094b:0-bitcoin-etfs-shed-716-million-as-volume-spikes-amid-largest-capitulation-day-ever/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-021",
+        "digest_date": "2026-12-05",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "Metaplanet 撤回 10 萬枚比特幣目標，可能賣出約 15% 持幣",
+        "title_orig": "Metaplanet drops 100K Bitcoin target, may sell about 15% of holdings",
+        "summary_zh": "日本 Metaplanet 保留 21 萬枚長期目標但取消 2027 年期限，並可能出售約 15% 持幣用於買回庫藏股，加重市場賣壓疑慮。",
+        "tickers": [
+          "3350",
+          "BTC"
+        ],
+        "sentiment": "負面",
+        "url": "https://cointelegraph.com/news/metaplanet-withdraws-bitcoin-accumulation-target-btc-sales",
+        "published_at": "2026-12-04T07:52:32Z"
+      },
+      {
+        "id": "2026-12-05-022",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "馬斯克：AI 對加密貨幣「沒有立即風險」，看好比特幣前景",
+        "title_orig": "Elon Musk says bitcoin's future is 'good,' sees 'no immediate risk' to crypto from AI",
+        "summary_zh": "馬斯克表示比特幣前景良好、AI 與量子運算對加密貨幣沒有立即威脅；Saylor 則批評這波警告是替 Anthropic、Cloudflare 行銷。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "正面",
+        "url": "https://www.tradingview.com/news/the_block:4a98c164c094b:0-elon-musk-says-bitcoin-s-future-is-good-sees-no-immediate-risk-to-crypto-from-ai/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-023",
+        "digest_date": "2026-12-05",
+        "source": "TradingView",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "Mark Cuban 認為加密產業迷失方向，減持比特幣",
+        "title_orig": "Mark Cuban says crypto has lost its way, reduces Bitcoin holdings",
+        "summary_zh": "知名投資人 Mark Cuban 表示對加密產業失望並已減少比特幣持倉。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/cryptobriefing:d19209675094b:0-mark-cuban-says-crypto-has-lost-its-way-reduces-bitcoin-holdings/",
+        "published_at": "2026-12-04"
+      },
+      {
+        "id": "2026-12-05-024",
+        "digest_date": "2026-12-05",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "中本聰時代比特幣甦醒量達 2,900 枚，市場進入「密碼戰模式」",
+        "title_orig": "Satoshi-era Bitcoin awakenings hit 2.9K BTC amid 'cryptographic war mode'",
+        "summary_zh": "Chainalysis 指出，2011 年前的古早比特幣近期移動量為至少兩年來最大，被解讀為持有人搶先轉移以防量子攻擊。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "負面",
+        "url": "https://cointelegraph.com/news/satoshi-era-bitcoin-awakenings-hit-23k-btc-cryptographic-war-mode",
+        "published_at": "2026-12-04T04:52:59Z"
+      },
+      {
+        "id": "2026-12-05-025",
+        "digest_date": "2026-12-05",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "Coinbase 啟動「紅色警戒」，加速抗量子安全升級",
+        "title_orig": "Coinbase declares 'Code Red' as quantum fears could reshape crypto investing",
+        "summary_zh": "Coinbase 加速推動抗量子安全升級，高層警告量子風險可能改變機構加密借貸的做法。",
+        "tickers": [
+          "COIN"
+        ],
+        "sentiment": "中性",
+        "url": "https://cointelegraph.com/news/coinbase-declares-code-red-speed-up-quantum-security-upgrades",
+        "published_at": "2026-12-03T21:09:19Z"
+      },
+      {
+        "id": "2026-12-05-026",
+        "digest_date": "2026-12-05",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "Gemini 因 Cloudflare 執行長的加密警告，考慮改用亞馬遜雲端",
+        "title_orig": "Gemini eyes switch to Amazon after Cloudflare CEO's crypto warning",
+        "summary_zh": "Gemini 共同創辦人 Cameron Winklevoss 質疑 Cloudflare 執行長對錢包簽章加密的警告，並考慮將服務轉移至亞馬遜。",
+        "tickers": [
+          "NET",
+          "AMZN"
+        ],
+        "sentiment": "中性",
+        "url": "https://cointelegraph.com/news/gemini-weighs-shift-cloudflare-quantum-security-controversy",
+        "published_at": "2026-12-04T12:38:40Z"
+      },
+      {
+        "id": "2026-12-05-027",
+        "digest_date": "2026-12-05",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "貝萊德：L2 手續費分潤可提升以太幣價值捕獲",
+        "title_orig": "BlackRock says L2 fee sharing may improve Ether value accrual",
+        "summary_zh": "貝萊德認為將部分 Layer 2 手續費回饋給 ETH 持有人可強化其價值，且擴大 blob 容量不必然推高主網費用。",
+        "tickers": [
+          "ETH",
+          "BLK"
+        ],
+        "sentiment": "正面",
+        "url": "https://cointelegraph.com/news/blackrock-l2-fee-sharing-improve-ether-value-accrual",
+        "published_at": "2026-12-04T13:01:00Z"
+      },
+      {
+        "id": "2026-12-05-028",
+        "digest_date": "2026-12-05",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "Upbit 母公司共同創辦人因監管阻礙請辭",
+        "title_orig": "Upbit parent co-founder tenders resignation over regulatory hurdles",
+        "summary_zh": "南韓 Dunamu 共同創辦人金亨年以監管過度與合併計畫延宕為由請辭。",
+        "tickers": [],
+        "sentiment": "負面",
+        "url": "https://cointelegraph.com/news/upbit-parent-cofounder-tenders-resignation-regulatory-hurdles",
+        "published_at": "2026-12-03T22:10:02Z"
+      }
+    ]
   }
 ]
