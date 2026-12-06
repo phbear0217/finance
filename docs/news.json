@@ -4187,5 +4187,528 @@
         "published_at": "2026-12-04T23:10:31+08:00"
       }
     ]
+  },
+  {
+    "digest_date": "2026-12-07",
+    "generated_at": "2026-12-07T07:15:00+08:00",
+    "sources": [
+      "Yahoo股市",
+      "MarketWatch",
+      "TradingView",
+      "CoinDesk",
+      "Cointelegraph"
+    ],
+    "trends": [
+      "輝達風波週末持續發酵：美國兩黨議員要求調查輝達中國業務並質疑商務部監管，台灣傳出輝達清查伺服器代工出貨流向（華碩、仁寶澄清營運正常），台股媒體普遍預期週一面臨補跌與 4 萬點保衛戰。",
+      "外資撤離台股規模創紀錄：11 月外資匯出逾新台幣 1 兆元；但部分觀點認為基本面與年終作帳仍有支撐，週一美股期指也隨 AI 股反彈走高。",
+      "本週為全球央行超級週：Fed（台北 12/10 凌晨）升息 1 碼機率約 96%，加拿大、紐西蘭料升息，ECB 官員也暗示本月升息，台灣央行同週開會；川普公開喊「大幅降息」，與市場預期明顯背離。",
+      "區域分化：上週美股小跌，歐股 STOXX 600 漲逾 1.5%、富時 100 首觸 11,000 點，日經漲 2.1%，資金從美國 AI 股轉向其他市場。",
+      "比特幣恐慌指數創新高後反彈至約 4.6 萬美元：OpenAI、Anthropic 淡化加密破解威脅，Saylor 暗示再買幣，但渣打下修目標、礦工算力收益創新低，市場仍脆弱。"
+    ],
+    "outlook": {
+      "stance": "中性偏空",
+      "region": "均衡",
+      "summary": "股市中性偏空、加密貨幣中性偏空；美股與台股仍受輝達與升息壓力，歐股相對強勢，區域上大致均衡。",
+      "markets": {
+        "美股": "中性偏空",
+        "亞股": "中性偏空",
+        "歐股": "中性偏多",
+        "加密貨幣": "中性偏空"
+      },
+      "reasons": [
+        "美股中性偏空：Fed 本週升息機率約 96%、週四另有 CPI，國會擴大追查輝達中國業務；但週一期指隨 AI 股反彈走高，跌勢暫緩。",
+        "亞股中性偏空：11 月外資匯出逾 1 兆元創紀錄、輝達清查台廠出貨，台股恐回測 4 萬點；日經上週漲 2.1%、華碩仁寶澄清營運正常，提供部分抵銷。",
+        "歐股中性偏多：上週 STOXX 600 漲逾 1.5%、富時 100 首度觸及 11,000 點，資金輪動受惠；ECB 官員暗示本月升息但稱幅度審慎。",
+        "加密貨幣中性偏空：恐慌指數超越 FTX 崩盤時高點、渣打下修目標、礦工收益創新低；不過 AI 公司淡化量子威脅後比特幣已從 4.1 萬反彈至約 4.65 萬美元。"
+      ],
+      "risks": [
+        "台北 12/10 凌晨 Fed 決策與點陣圖：若暗示明年續升息，股市與加密貨幣可能再跌；若釋出暫停訊號則可能反彈。",
+        "輝達出口合規調查與國會聽證進度，若確認台廠出貨遞延，台灣 AI 伺服器供應鏈單季營收恐受影響 30–40 億美元。",
+        "台灣央行本週利率決策、台積電 12/9 除息最後買進日，以及外資是否持續匯出。",
+        "美國政府 12/11（週五）預算期限，若停擺將增加避險情緒。"
+      ]
+    },
+    "items": [
+      {
+        "id": "2026-12-07-001",
+        "digest_date": "2026-12-07",
+        "source": "MarketWatch",
+        "categories": [
+          "美股",
+          "總經"
+        ],
+        "title_zh": "美股今起 23 小時交易，散戶夜間也能下單",
+        "title_orig": "Don't sleep on the stock market today. Trading will go on for 23 hours.",
+        "summary_zh": "美股自 12/7（美東週日晚間）起延長為每日 23 小時交易，亞洲白天時段也能直接買賣；MarketWatch 實地檢視散戶目前在夜間時段交易的實際狀況。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.marketwatch.com/story/dont-sleep-on-the-stock-market-today-trading-will-go-on-for-23-hours-635fd7a9",
+        "published_at": "2026-12-07T01:32:00+08:00"
+      },
+      {
+        "id": "2026-12-07-002",
+        "digest_date": "2026-12-07",
+        "source": "Yahoo股市",
+        "categories": [
+          "美股",
+          "AI"
+        ],
+        "title_zh": "美股期指週一走升，AI 概念股領軍反彈",
+        "title_orig": "美股期指週一走升 AI概念股領軍反彈",
+        "summary_zh": "週一亞洲時段美股期貨走高，上週重挫的 AI 概念股帶頭反彈，市場暫時消化輝達與 OpenAI 利空。",
+        "tickers": [
+          "NVDA"
+        ],
+        "sentiment": "正面",
+        "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E6%9C%9F%E6%8C%87%E9%80%B1-%E8%B5%B0%E5%8D%87-ai%E6%A6%82%E5%BF%B5%E8%82%A1%E9%A0%98%E8%BB%8D%E5%8F%8D%E5%BD%88-223639683.html",
+        "published_at": "2026-12-07T06:36:39+08:00"
+      },
+      {
+        "id": "2026-12-07-003",
+        "digest_date": "2026-12-07",
+        "source": "MarketWatch",
+        "categories": [
+          "美股",
+          "AI",
+          "總經"
+        ],
+        "title_zh": "美股兩大頭痛：AI 疑慮再起與 Fed 利率決策",
+        "title_orig": "Stocks face two big headaches: fresh AI doubts and the Fed's next decision on interest rates",
+        "summary_zh": "MarketWatch 指出，AI 在股市與經濟中占比極高，使其對就業、通膨與利率都有重大影響；本週股市同時面對 AI 投資回報的疑慮與 Fed 是否再升息。",
+        "tickers": [
+          "NVDA"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.marketwatch.com/story/stocks-face-two-big-headaches-fresh-ai-doubts-and-the-feds-next-decision-on-interest-rates-2a3b6a5c?mod=mw_rss_topstories",
+        "published_at": "2026-12-06T22:00:00+08:00"
+      },
+      {
+        "id": "2026-12-07-004",
+        "digest_date": "2026-12-07",
+        "source": "TradingView",
+        "categories": [
+          "美股",
+          "總經"
+        ],
+        "title_zh": "全球股市週報：美股走弱、歐股與日股上漲",
+        "title_orig": "Global markets weekly: U.S. weakness contrasts with global gains",
+        "summary_zh": "上週標普 500 跌 0.5%、那指跌 0.3%、道瓊跌 154 點；歐洲 STOXX 600 漲逾 1.5%，富時 100 漲 2.6% 並首度觸及 11,000 點，日經漲 2.1%、上證漲 0.3%。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/seekingalpha:27fc1cd89094b:0-global-markets-weekly-u-s-weakness-contrasts-with-global-gains/",
+        "published_at": "2026-12-06"
+      },
+      {
+        "id": "2026-12-07-005",
+        "digest_date": "2026-12-07",
+        "source": "Yahoo股市",
+        "categories": [
+          "台股"
+        ],
+        "title_zh": "六大利空來襲，台股恐迎補跌壓力",
+        "title_orig": "哭到沒眼淚？ 「6大」利空來襲　台股恐迎補跌壓力",
+        "summary_zh": "媒體整理週末六項利空，認為台股週一開盤恐面臨補跌壓力（內文因抓取限流未能讀取，僅依標題）。",
+        "tickers": [],
+        "sentiment": "負面",
+        "url": "https://tw.news.yahoo.com/%E5%93%AD%E5%88%B0%E6%B2%92%E7%9C%BC%E6%B7%9A-6%E5%A4%A7-%E5%88%A9%E7%A9%BA%E4%BE%86%E8%A5%B2-%E5%8F%B0%E8%82%A1%E6%81%90%E8%BF%8E%E8%A3%9C%E8%B7%8C%E5%A3%93%E5%8A%9B-220500946.html",
+        "published_at": "2026-12-07T06:05:00+08:00"
+      },
+      {
+        "id": "2026-12-07-006",
+        "digest_date": "2026-12-07",
+        "source": "Yahoo股市",
+        "categories": [
+          "台股",
+          "總經"
+        ],
+        "title_zh": "11 月外資匯出逾 1 兆元創紀錄，0050 換股新增台塑、刪京元電",
+        "title_orig": "〈台股盤前要聞〉11月外資匯出逾1兆元創紀錄、0050換股新增台塑刪京元電",
+        "summary_zh": "鉅亨網盤前要聞：11 月外資淨匯出超過新台幣 1 兆元，創單月紀錄；0050 成分股調整納入台塑、剔除京元電。",
+        "tickers": [
+          "0050",
+          "1301",
+          "2449"
+        ],
+        "sentiment": "負面",
+        "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D%E8%A6%81%E8%81%9E-11%E6%9C%88%E5%A4%96%E8%B3%87%E5%8C%AF%E5%87%BA%E9%80%BE1%E5%85%86%E5%85%83%E5%89%B5%E7%B4%80%E9%8C%84-0050%E6%8F%9B%E8%82%A1%E6%96%B0%E5%A2%9E%E5%8F%B0%E5%A1%91%E5%88%AA%E4%BA%AC%E5%85%83%E9%9B%BB-211005818.html",
+        "published_at": "2026-12-07T05:10:05+08:00"
+      },
+      {
+        "id": "2026-12-07-007",
+        "digest_date": "2026-12-07",
+        "source": "Yahoo股市",
+        "categories": [
+          "台股"
+        ],
+        "title_zh": "空襲警報未解，台股恐回測 4 萬點",
+        "title_orig": "空襲警報未解 台股恐回測4萬點",
+        "summary_zh": "中時報導，上週台股跌破 4 萬 1 千點後利空未散，市場擔心本週回測 4 萬點整數關卡。",
+        "tickers": [],
+        "sentiment": "負面",
+        "url": "https://tw.news.yahoo.com/%E7%A9%BA%E8%A5%B2%E8%AD%A6%E5%A0%B1%E6%9C%AA%E8%A7%A3-%E5%8F%B0%E8%82%A1%E6%81%90%E5%9B%9E%E6%B8%AC4%E8%90%AC%E9%BB%9E-201000212.html",
+        "published_at": "2026-12-07T04:10:00+08:00"
+      },
+      {
+        "id": "2026-12-07-008",
+        "digest_date": "2026-12-07",
+        "source": "Yahoo股市",
+        "categories": [
+          "台股"
+        ],
+        "title_zh": "基本面與籌碼面撐腰，台股有望迎年終作帳行情",
+        "title_orig": "台股基本面、籌碼面撐腰力抗亂流 有望點燃集團與法人年終作帳行情",
+        "summary_zh": "聯合報觀點：台股企業獲利與籌碼面仍有支撐，年底集團與法人作帳可能帶動部分個股表現。",
+        "tickers": [],
+        "sentiment": "正面",
+        "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%9F%BA%E6%9C%AC%E9%9D%A2-%E7%B1%8C%E7%A2%BC%E9%9D%A2%E6%92%90%E8%85%B0%E5%8A%9B%E6%8A%97%E4%BA%82%E6%B5%81-%E6%9C%89%E6%9C%9B%E9%BB%9E%E7%87%83%E9%9B%86%E5%9C%98%E8%88%87%E6%B3%95%E4%BA%BA%E5%B9%B4%E7%B5%82%E4%BD%9C%E5%B8%B3%E8%A1%8C%E6%83%85-213858611.html",
+        "published_at": "2026-12-07T05:38:58+08:00"
+      },
+      {
+        "id": "2026-12-07-009",
+        "digest_date": "2026-12-07",
+        "source": "Yahoo股市",
+        "categories": [
+          "台股"
+        ],
+        "title_zh": "台股零股交易新制今上路，不必再多等 10 分鐘",
+        "title_orig": "零股族告別次等公民！台股歷史性變革今登場　兩大新制同步上路",
+        "summary_zh": "12/7 起台股盤中零股交易新制上路，撮合不必再多等 10 分鐘，另一項新制同步實施，提升小額投資人交易效率。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://tw.news.yahoo.com/%E9%9B%B6%E8%82%A1%E6%97%8F%E5%91%8A%E5%88%A5%E6%AC%A1%E7%AD%89%E5%85%AC%E6%B0%91-%E5%8F%B0%E8%82%A1%E6%AD%B7%E5%8F%B2%E6%80%A7%E8%AE%8A%E9%9D%A9%E4%BB%8A%E7%99%BB%E5%A0%B4-%E5%85%A9%E5%A4%A7%E6%96%B0%E5%88%B6%E5%90%8C%E6%AD%A5%E4%B8%8A%E8%B7%AF-210500864.html",
+        "published_at": "2026-12-07T05:05:00+08:00"
+      },
+      {
+        "id": "2026-12-07-010",
+        "digest_date": "2026-12-07",
+        "source": "Yahoo股市",
+        "categories": [
+          "台股",
+          "總經"
+        ],
+        "title_zh": "台股週報：急跌急彈，本週聚焦美國利率與台積電",
+        "title_orig": "台股週報》急跌急彈間速變　聚焦美利率台積電",
+        "summary_zh": "台股上週在急跌與反彈間快速切換，週報點出本週焦點為美國利率決策與台積電。",
+        "tickers": [
+          "2330"
+        ],
+        "sentiment": "中性",
+        "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%80%B1%E5%A0%B1-%E6%80%A5%E8%B7%8C%E6%80%A5%E5%BD%88%E9%96%93%E9%80%9F%E8%AE%8A-%E8%81%9A%E7%84%A6%E7%BE%8E%E5%88%A9%E7%8E%87%E5%8F%B0%E7%A9%8D%E9%9B%BB-182233288.html",
+        "published_at": "2026-12-07T02:22:33+08:00"
+      },
+      {
+        "id": "2026-12-07-011",
+        "digest_date": "2026-12-07",
+        "source": "Yahoo股市",
+        "categories": [
+          "台股",
+          "AI"
+        ],
+        "title_zh": "輝達台灣總部工程金額上看數百億，潤弘、大陸工程傳參與投標",
+        "title_orig": "輝達台灣總部工程 建造金額上看數百億 潤弘、大陸工程傳已參與投標",
+        "summary_zh": "輝達台灣總部建案進入招標，工程金額估達數百億元，潤弘與大陸工程傳已投標。",
+        "tickers": [
+          "2597",
+          "2526",
+          "NVDA"
+        ],
+        "sentiment": "正面",
+        "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E5%8F%B0%E7%81%A3%E7%B8%BD%E9%83%A8%E5%B7%A5%E7%A8%8B-%E5%BB%BA%E9%80%A0%E9%87%91%E9%A1%8D%E4%B8%8A%E7%9C%8B%E6%95%B8%E7%99%BE%E5%84%84-%E6%BD%A4%E5%BC%98-%E5%A4%A7%E9%99%B8%E5%B7%A5%E7%A8%8B%E5%82%B3%E5%B7%B2%E5%8F%83%E8%88%87%E6%8A%95%E6%A8%99-214743040.html",
+        "published_at": "2026-12-07T05:47:43+08:00"
+      },
+      {
+        "id": "2026-12-07-012",
+        "digest_date": "2026-12-07",
+        "source": "Yahoo股市",
+        "categories": [
+          "半導體",
+          "台股"
+        ],
+        "title_zh": "輝達傳清查台廠出貨鏈，ODM 面臨壓力測試",
+        "title_orig": "輝達傳查台廠出貨鏈、ODM壓力測試來了! 台股恐臨四萬點保衛戰",
+        "summary_zh": "輝達加強出口合規審查、清查台灣伺服器代工廠出貨流向，市場擔心 ODM 出貨遞延，台股恐面臨 4 萬點保衛戰。",
+        "tickers": [
+          "NVDA"
+        ],
+        "sentiment": "負面",
+        "url": "https://tw.news.yahoo.com/%E8%BC%9D%E9%81%94%E5%82%B3%E6%9F%A5%E5%8F%B0%E5%BB%A0%E5%87%BA%E8%B2%A8%E9%8F%88-odm%E5%A3%93%E5%8A%9B%E6%B8%AC%E8%A9%A6%E4%BE%86%E4%BA%86-%E5%8F%B0%E8%82%A1%E6%81%90%E8%87%A8%E5%9B%9B%E8%90%AC%E9%BB%9E%E4%BF%9D%E8%A1%9B%E6%88%B0-163000250.html",
+        "published_at": "2026-12-07T00:30:00+08:00"
+      },
+      {
+        "id": "2026-12-07-013",
+        "digest_date": "2026-12-07",
+        "source": "Yahoo股市",
+        "categories": [
+          "半導體",
+          "台股",
+          "AI"
+        ],
+        "title_zh": "傳輝達要求暫停 AI 伺服器出貨，華碩、仁寶重訊澄清營運正常",
+        "title_orig": "傳輝達要求暫停AI伺服器出貨！華碩、仁寶重訊澄清：營運正常",
+        "summary_zh": "外電稱輝達因出口管制要求台廠暫停出貨先進 AI 伺服器，華碩、仁寶 12/6 發重訊否認，表示營運正常且符合規範；報導估若出貨遞延，台灣供應鏈單季營收恐受影響 30 至 40 億美元。",
+        "tickers": [
+          "2357",
+          "2324",
+          "NVDA"
+        ],
+        "sentiment": "中性",
+        "url": "https://tw.stock.yahoo.com/news/%E5%82%B3%E8%BC%9D%E9%81%94%E8%A6%81%E6%B1%82%E6%9A%AB%E5%81%9Cai%E4%BC%BA%E6%9C%8D%E5%99%A8%E5%87%BA%E8%B2%A8%EF%BC%81%E8%8F%AF%E7%A2%A9%E3%80%81%E4%BB%81%E5%AF%B6%E9%87%8D%E8%A8%8A%E6%BE%84%E6%B8%85%EF%BC%9A%E7%87%9F%E9%81%8B%E6%AD%A3%E5%B8%B8-072914542.html",
+        "published_at": "2026-12-06T15:29:14+08:00"
+      },
+      {
+        "id": "2026-12-07-014",
+        "digest_date": "2026-12-07",
+        "source": "TradingView",
+        "categories": [
+          "半導體",
+          "美股"
+        ],
+        "title_zh": "美國兩黨議員質疑商務部長盧特尼克對輝達出口的監管",
+        "title_orig": "US lawmakers question Lutnick's oversight amid Nvidia scandal",
+        "summary_zh": "路透：美國共和、民主兩黨議員週日表示國會應深入調查輝達的中國業務，並質疑商務部長盧特尼克的出口管制監督。",
+        "tickers": [
+          "NVDA"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47H068:0-us-lawmakers-question-lutnick-s-oversight-amid-nvidia-scandal/",
+        "published_at": "2026-12-06"
+      },
+      {
+        "id": "2026-12-07-015",
+        "digest_date": "2026-12-07",
+        "source": "Yahoo股市",
+        "categories": [
+          "半導體",
+          "台股"
+        ],
+        "title_zh": "蘋果進軍光通訊有望帶動 CPO 崛起，鴻海被看好受惠",
+        "title_orig": "蘋果攻光通訊有望帶動CPO快速崛起 鴻海將成大贏家",
+        "summary_zh": "報導指蘋果布局光通訊，可能加速共同封裝光學（CPO）普及，鴻海被視為主要受惠者。",
+        "tickers": [
+          "AAPL",
+          "2317"
+        ],
+        "sentiment": "正面",
+        "url": "https://tw.news.yahoo.com/%E8%98%8B%E6%9E%9C%E6%94%BB%E5%85%89%E9%80%9A%E8%A8%8A%E6%9C%89%E6%9C%9B%E5%B8%B6%E5%8B%95cpo%E5%BF%AB%E9%80%9F%E5%B4%9B%E8%B5%B7-%E9%B4%BB%E6%B5%B7%E5%B0%87%E6%88%90%E5%A4%A7%E8%B4%8F%E5%AE%B6-214743664.html",
+        "published_at": "2026-12-07T05:47:43+08:00"
+      },
+      {
+        "id": "2026-12-07-016",
+        "digest_date": "2026-12-07",
+        "source": "Yahoo股市",
+        "categories": [
+          "AI",
+          "半導體"
+        ],
+        "title_zh": "OpenAI 加速自研推論晶片 Jalapeño，效能功耗比優於 GB200",
+        "title_orig": "輝達該擔心嗎？最大客戶OpenAI開始自研晶片 推理效能高出GB200近一倍",
+        "summary_zh": "據 The Information，OpenAI 將在德州資料中心部署自研推論晶片 Jalapeño，同吞吐量下功耗比 GB200 低約 47%；但單機櫃成本較高（約 503 萬 vs 413 萬美元），大量出貨要到 2027 年底，且需仰賴融資與博通支持。",
+        "tickers": [
+          "NVDA",
+          "AVGO"
+        ],
+        "sentiment": "中性",
+        "url": "https://tw.stock.yahoo.com/news/%E8%BC%9D%E9%81%94%E8%A9%B2%E6%93%94%E5%BF%83%E5%97%8E-%E6%9C%80%E5%A4%A7%E5%AE%A2%E6%88%B6openai%E9%96%8B%E5%A7%8B%E8%87%AA%E7%A0%94%E6%99%B6%E7%89%87-%E6%8E%A8%E7%90%86%E6%95%88%E8%83%BD%E9%AB%98%E5%87%BAgb200%E8%BF%91-%E5%80%8D-215004012.html",
+        "published_at": "2026-12-07T05:50:04+08:00"
+      },
+      {
+        "id": "2026-12-07-017",
+        "digest_date": "2026-12-07",
+        "source": "TradingView",
+        "categories": [
+          "總經",
+          "美股"
+        ],
+        "title_zh": "川普呼籲 Fed 本週「大幅降息」，期貨仍押注升息 96%",
+        "title_orig": "Trump calls for a 'giant' Fed rate cut this week",
+        "summary_zh": "川普週日在 Truth Social 呼籲 Fed 大幅降息，稱美國面臨的是通縮、房市已「死」；但聯邦基金期貨仍反映本週升息 1 碼機率約 96%，3 月前再升 2 碼的機率約五成。",
+        "tickers": [],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/seekingalpha:a9755f524094b:0-trump-calls-for-a-giant-fed-rate-cut-this-week/",
+        "published_at": "2026-12-06"
+      },
+      {
+        "id": "2026-12-07-018",
+        "digest_date": "2026-12-07",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "本週央行超級週：Fed、加拿大、紐西蘭料升息，台灣央行也開會",
+        "title_orig": "Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions",
+        "summary_zh": "Fed（週三）料升息 1 碼並公布新經濟預測，加拿大央行升息機率 94%、紐西蘭料升至 3%，瑞士央行料按兵不動，澳洲料維持但偏鷹；台灣央行年度最後一次理監事會，市場對是否升息看法分歧。另有週四美國 CPI、週五美國政府預算期限。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/DJN_DN20261206000607:0-week-ahead-for-fx-bonds-fed-to-lead-busy-week-of-central-bank-decisions/",
+        "published_at": "2026-12-06"
+      },
+      {
+        "id": "2026-12-07-019",
+        "digest_date": "2026-12-07",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "歐洲央行管委 Moulin：本月可能需要再升息",
+        "title_orig": "ECB will likely need to hike rates at upcoming meeting, says Moulin",
+        "summary_zh": "歐洲央行管委 Moulin 週日表示 ECB 本月大概率需要升息，但幅度會「審慎」，且通膨有快速降溫的跡象。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47H076:0-ecb-will-likely-need-to-hike-rates-at-upcoming-meeting-says-moulin/",
+        "published_at": "2026-12-06"
+      },
+      {
+        "id": "2026-12-07-020",
+        "digest_date": "2026-12-07",
+        "source": "CoinDesk",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "比特幣恐慌指數飆破 FTX 崩盤時高點",
+        "title_orig": "Peak fear: Bitcoin VIX surged way past its peak during the FTX collapse",
+        "summary_zh": "量子安全疑慮引發拋售，比特幣隱含波動率指標本週創歷史新高，超過 2022 年 FTX 倒閉時的峰值。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.coindesk.com/markets/2026/12/06/peak-fear-bitcoin-vix-surged-way-past-its-peak-during-the-ftx-collapse-this-week",
+        "published_at": "2026-12-07T00:31:23+08:00"
+      },
+      {
+        "id": "2026-12-07-021",
+        "digest_date": "2026-12-07",
+        "source": "TradingView",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "Saylor：比特幣仍能抵禦量子威脅，暗示 Strategy 將再買幣",
+        "title_orig": "Saylor says Bitcoin remains secure against quantum threats, hints at Strategy BTC purchase",
+        "summary_zh": "比特幣週末跌至 4.1 萬美元後回升至約 4.65 萬美元；Saylor 稱現有密碼學仍安全、目前無需修改協議，並收回凍結未遷移幣的說法。Strategy 持幣 85.25 萬顆，帳面虧損約 230 億美元，股價一週跌近兩成。",
+        "tickers": [
+          "BTC",
+          "MSTR"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/the_block:400d20e94094b:0-saylor-says-bitcoin-remains-secure-against-quantum-threats-hints-at-strategy-btc-purchase/",
+        "published_at": "2026-12-06"
+      },
+      {
+        "id": "2026-12-07-022",
+        "digest_date": "2026-12-07",
+        "source": "TradingView",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "Arkham 誤指中本聰動幣後撤回，渣打下修比特幣目標",
+        "title_orig": "Key facts: ETF Outflows Hit BTC; Arkham Claim Retracted; Forecast Cut",
+        "summary_zh": "Arkham 誤把一個 2009 年錢包轉出 50 BTC 連結到中本聰，比特幣一度從 4.47 萬跌到 4.2 萬美元，撤回後回到約 4.48 萬；渣打將 2026 年底預測下修至 6 萬美元、2027 年 10 萬美元。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/tradingview:0c8c63ca3e2cc:0-key-facts-etf-outflows-hit-btc-arkham-claim-retracted-forecast-cut/",
+        "published_at": "2026-12-06"
+      },
+      {
+        "id": "2026-12-07-023",
+        "digest_date": "2026-12-07",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣",
+          "AI"
+        ],
+        "title_zh": "OpenAI、Anthropic：密碼學弱點早已存在，並非迫在眉睫的威脅",
+        "title_orig": "OpenAI, Anthropic say cryptography has weaknesses but faces no immediate threat",
+        "summary_zh": "兩家 AI 公司表示相關密碼學弱點是長期已知問題，沒有立即危險，但支持加速轉向抗量子密碼學，緩解了市場恐慌。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "正面",
+        "url": "https://cointelegraph.com/news/openai-anthropic-say-cryptography-has-weaknesses-but-faces-no-immediate-threat",
+        "published_at": "2026-12-06T15:40:00+08:00"
+      },
+      {
+        "id": "2026-12-07-024",
+        "digest_date": "2026-12-07",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "Kraken 母公司 Payward 獲 OCC 有條件核准設立全國信託銀行",
+        "title_orig": "Payward wins conditional OCC approval for US national trust bank",
+        "summary_zh": "Payward 取得美國貨幣監理署有條件核准，朝向在聯邦監管下提供銀行等級加密資產託管服務邁進。",
+        "tickers": [],
+        "sentiment": "正面",
+        "url": "https://cointelegraph.com/news/payward-wins-conditional-occ-approval-for-us-national-trust-bank",
+        "published_at": "2026-12-06T22:08:00+08:00"
+      },
+      {
+        "id": "2026-12-07-025",
+        "digest_date": "2026-12-07",
+        "source": "TradingView",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "2009 年礦工錢包移動價值 4.4 億美元比特幣",
+        "title_orig": "2009 Bitcoin Miner Behind Famous Craig Wright Message Moves $440 Million in BTC",
+        "summary_zh": "沉睡近 17 年的早期礦工錢包移動約 4.4 億美元比特幣，Galaxy Research 認為與批評 Craig Wright 的訊息有關，也反映早期持有者對量子風險的防禦性轉移。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/u_today:06e1a59eb094b:0-2009-bitcoin-miner-behind-famous-craig-wright-message-moves-440-million-in-btc/",
+        "published_at": "2026-12-06"
+      },
+      {
+        "id": "2026-12-07-026",
+        "digest_date": "2026-12-07",
+        "source": "TradingView",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "比特幣礦工承壓，算力價格跌破 20 美元創紀錄",
+        "title_orig": "Bitcoin Miners Face Record Pressure With Hashprice Below $20",
+        "summary_zh": "幣價重挫使每單位算力收益跌破 20 美元的紀錄低點，礦工獲利空間被大幅壓縮。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/newsbtc:9d3a418be094b:0-bitcoin-miners-face-record-pressure-with-hashprice-below-20/",
+        "published_at": "2026-12-06"
+      },
+      {
+        "id": "2026-12-07-027",
+        "digest_date": "2026-12-07",
+        "source": "TradingView",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "XRP 重挫，儘管 ETF 仍有資金流入",
+        "title_orig": "XRP price is crashing despite ETF inflows and steady RLUSD growth",
+        "summary_zh": "XRP 價格大跌並引發多單連環清算，即便現貨 ETF 仍有流入、RLUSD 穩定幣持續成長。",
+        "tickers": [
+          "XRP"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/invezz:69dcffbfa094b:0-xrp-price-is-crashing-despite-etf-inflows-and-steady-rlusd-growth/",
+        "published_at": "2026-12-06"
+      },
+      {
+        "id": "2026-12-07-028",
+        "digest_date": "2026-12-07",
+        "source": "TradingView",
+        "categories": [
+          "加密貨幣",
+          "總經"
+        ],
+        "title_zh": "GENIUS 法案信用合作社穩定幣規則送交白宮",
+        "title_orig": "GENIUS Act Stablecoin Rules for Credit Unions Reach White House",
+        "summary_zh": "針對信用合作社發行穩定幣的 GENIUS 法案施行細則已送交白宮審查，美國穩定幣監管框架持續推進。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/newsbtc:4782dd65f094b:0-genius-act-stablecoin-rules-for-credit-unions-reach-white-house/",
+        "published_at": "2026-12-06"
+      }
+    ]
   }
 ]
