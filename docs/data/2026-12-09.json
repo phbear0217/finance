@@ -1,0 +1,570 @@
+{
+  "digest_date": "2026-12-09",
+  "generated_at": "2026-12-09T07:05:00+08:00",
+  "sources": [
+    "MarketWatch",
+    "TradingView",
+    "Yahoo股市",
+    "Cointelegraph"
+  ],
+  "trends": [
+    "Fed 升息前夕美股止跌反彈：道瓊漲 318 點終結三連跌、微軟領漲，但費半與輝達仍走弱，市場預期本週升息 1 碼已大致反映，焦點轉向 2027 年利率路徑。",
+    "AI 與半導體的監管風險延續：美司法部起訴走私輝達晶片、美超微高層遭追加起訴，Anthropic 執行長呼籲全球暫停 AI 開發後股價跌 8%。",
+    "台股暫止跌但量能急凍：加權指數開低走高終止連二跌，外資連四天減碼台積電，11 月 CPI 連 7 個月高於警戒線；勞退委外約 500 億元資金與記憶體、台塑四寶營收亮眼提供支撐。",
+    "總經訊號分歧：GDPNow 將美國第四季成長預估從 3.1% 砍到 1.6%，Pimco 則認為通膨已見頂；眾議院週三表決臨時預算，停擺風險有望化解。",
+    "加密貨幣法規利多集中：勞工部定案 401(k) 加密規則、SEC 提案券商改革、比特幣 ETF 週一轉為淨流入，但比特幣仍在 4.7 萬美元附近盤整，量子安全議題持續發酵。"
+  ],
+  "outlook": {
+    "stance": "中性",
+    "region": "歐美",
+    "summary": "股市中性、加密貨幣中性偏空；美股止跌但基礎脆弱，台股量縮觀望，區域上歐美略優於亞洲。",
+    "markets": {
+      "美股": "中性",
+      "亞股": "中性偏空",
+      "歐股": "資料不足",
+      "加密貨幣": "中性偏空"
+    },
+    "reasons": [
+      "美股中性：三大指數 12/8 全面收紅、道瓊終結三連跌，Fed 升息 1 碼已被充分預期；但 MarketWatch 指出市場廣度偏弱、費半仍跌 0.65%，反彈基礎不穩。",
+      "亞股中性偏空：台股雖終止連二跌，但量能急凍、外資連四天減碼台積電、台指夜盤再跌 101 點；台灣 11 月 CPI 連 7 個月高於警戒線也限制政策寬鬆空間。勞退 500 億元資金與威剛、台塑四寶營收強勁是支撐。",
+      "歐股資料不足：今日來源僅見富時 100 收低（金融與建商股走弱），缺乏歐陸主要指數消息，暫不給方向。",
+      "加密貨幣中性偏空：比特幣在 4.7 萬美元附近盤整、流動性偏薄；401(k) 規則與 SEC 提案屬中長期利多、ETF 單日轉為淨流入，但量子安全疑慮（抗量子升級恐需時至 2027 年中）仍壓抑風險偏好。"
+    ],
+    "risks": [
+      "Fed 決策（台北 12/10 凌晨 3 點）與 2027 年利率預測：若暗示升息告一段落，科技股與加密貨幣可望反彈；若偏鷹則壓力加重。",
+      "美國 11 月 CPI（台北 12/10 晚間）：若如 Pimco 所言通膨見頂，有利風險資產；若高於預期將翻轉判斷。",
+      "輝達相關出口管制與法律風險、Anthropic 12/15 約 350 億美元限售股解禁，以及下週美光財報對 AI 供應鏈的影響。",
+      "台灣央行本週利率決策與外資是否持續賣超台積電；美國眾議院臨時預算表決若失敗，週五恐出現政府停擺。"
+    ]
+  },
+  "items": [
+    {
+      "id": "2026-12-09-001",
+      "digest_date": "2026-12-09",
+      "source": "Yahoo股市",
+      "categories": [
+        "美股",
+        "半導體"
+      ],
+      "title_zh": "科技股反彈助攻，道瓊漲 318 點終結三連跌；費半逆勢跌 0.65%",
+      "title_orig": "〈美股盤後〉科技股反彈助攻 道瓊漲300點終結連三跌 市場等待Fed決策",
+      "summary_zh": "美股 12/8 收紅：道瓊 +0.63% 至 50,738.80、標普 +0.48%、那指 +0.84%，微軟大漲近 4%；但費半跌 0.65%，輝達再跌約 0.7%、AMD 與美光走弱，台積電 ADR 跌 0.93%。",
+      "tickers": [
+        "DJI",
+        "SPX",
+        "IXIC",
+        "SOX",
+        "MSFT",
+        "NVDA",
+        "AMD",
+        "MU",
+        "TSM"
+      ],
+      "sentiment": "中性",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E7%9B%A4%E5%BE%8C-%E7%A7%91%E6%8A%80%E8%82%A1%E5%8F%8D%E5%BD%88%E5%8A%A9%E6%94%BB-%E9%81%93%E7%93%8A%E6%BC%B2300%E9%BB%9E%E7%B5%82%E7%B5%90%E9%80%A3%E4%B8%89%E8%B7%8C-%E5%B8%82%E5%A0%B4%E7%AD%89%E5%BE%85fed%E6%B1%BA%E7%AD%96-213528967.html",
+      "published_at": "2026-12-08T21:35:28Z"
+    },
+    {
+      "id": "2026-12-09-002",
+      "digest_date": "2026-12-09",
+      "source": "MarketWatch",
+      "categories": [
+        "美股",
+        "AI"
+      ],
+      "title_zh": "扣掉輝達與科技股，標普 500 本季其實表現不差",
+      "title_orig": "Strip out Nvidia and struggling tech stocks, and the S&P 500 actually looks fine this quarter",
+      "summary_zh": "科技類股因輝達爭議與 AI 交易疑慮拖累指數，但排除科技後，標普 500 其他類股本季表現相對穩健，顯示賣壓集中在 AI 主題。",
+      "tickers": [
+        "SPX",
+        "NVDA"
+      ],
+      "sentiment": "中性",
+      "url": "https://www.marketwatch.com/story/aside-from-tech-u-s-stocks-are-actually-holding-up-this-quarter-a54b7bf5",
+      "published_at": "2026-12-08T22:16:00Z"
+    },
+    {
+      "id": "2026-12-09-003",
+      "digest_date": "2026-12-09",
+      "source": "MarketWatch",
+      "categories": [
+        "美股",
+        "總經"
+      ],
+      "title_zh": "Fed 決策前投資人焦慮，圖表顯示反彈基礎脆弱",
+      "title_orig": "Investors are anxious ahead of the Federal Reserve's interest-rate decision. These charts show why.",
+      "summary_zh": "美股週二雖上漲，但市場廣度等內部數據顯示這波反彈並不穩固，投資人在 Fed 升息決策前仍偏謹慎。",
+      "tickers": [
+        "SPX"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.marketwatch.com/story/investors-are-anxious-ahead-of-the-federal-reserves-interest-rate-decision-these-charts-show-why-825efae6",
+      "published_at": "2026-12-08T22:06:00Z"
+    },
+    {
+      "id": "2026-12-09-004",
+      "digest_date": "2026-12-09",
+      "source": "MarketWatch",
+      "categories": [
+        "美股"
+      ],
+      "title_zh": "新一批 SpaceX 股票解禁上市，賣壓有多大？",
+      "title_orig": "A new batch of SpaceX shares will soon hit the market. Here's what to know about the next lockup expiration.",
+      "summary_zh": "一大批 SpaceX 股票週二起可自由交易；有分析師認為股價先前已下跌，可能抑制持股人拋售意願。",
+      "tickers": [
+        "SPACEX"
+      ],
+      "sentiment": "中性",
+      "url": "https://www.marketwatch.com/story/a-new-batch-of-spacex-shares-will-soon-hit-the-market-heres-what-to-know-about-the-next-lockup-expiration-bd17bc7d",
+      "published_at": "2026-12-08T22:24:00Z"
+    },
+    {
+      "id": "2026-12-09-005",
+      "digest_date": "2026-12-09",
+      "source": "MarketWatch",
+      "categories": [
+        "美股"
+      ],
+      "title_zh": "Lululemon 假期開局不佳，下修全年財測並退出鞋類",
+      "title_orig": "Lululemon has gotten off to a tough start this holiday season",
+      "summary_zh": "Lululemon 因假期銷售疲弱下修全年展望，執行長同時宣布退出鞋類業務，凸顯非必需消費壓力。",
+      "tickers": [
+        "LULU"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.marketwatch.com/story/lululemon-has-gotten-off-to-a-tough-start-this-holiday-season-3b2fee56",
+      "published_at": "2026-12-08T22:00:00Z"
+    },
+    {
+      "id": "2026-12-09-006",
+      "digest_date": "2026-12-09",
+      "source": "TradingView",
+      "categories": [
+        "AI",
+        "美股"
+      ],
+      "title_zh": "Anthropic 執行長呼籲全球暫停 AI 開發，股價重挫 8%",
+      "title_orig": "Anthropic stock slides 8% as CEO calls for global pause in AI development",
+      "summary_zh": "Anthropic（ANT）週一下跌約 8%、終結七連漲，起因是執行長支持包含中國在內、可驗證的國際 AI 開發暫停；約 3 億股、價值約 350 億美元的限售股將於 12/15 解禁。",
+      "tickers": [
+        "ANT"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/tradingview:5349f698c094b:0-ant-anthropic-stock-slides-8-as-ceo-calls-for-global-pause-in-ai-development/",
+      "published_at": "2026-12-07"
+    },
+    {
+      "id": "2026-12-09-007",
+      "digest_date": "2026-12-09",
+      "source": "TradingView",
+      "categories": [
+        "AI",
+        "美股"
+      ],
+      "title_zh": "美超微高層遭追加列入非法對中貿易起訴，股價下跌",
+      "title_orig": "Super Micro shares fall after executive added to illegal China trade charges",
+      "summary_zh": "美超微一名高層被追加列入涉及非法對中國貿易的起訴案，股價應聲走低，AI 伺服器供應鏈的出口合規風險再受關注。",
+      "tickers": [
+        "SMCI"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/DJN_DN20261208006206:0-super-micro-shares-fall-after-executive-added-to-illegal-china-trade-charges/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-09-008",
+      "digest_date": "2026-12-09",
+      "source": "MarketWatch",
+      "categories": [
+        "半導體",
+        "AI"
+      ],
+      "title_zh": "美司法部起訴 3 人走私輝達晶片至中國，均非輝達員工",
+      "title_orig": "DOJ charges 3 people with smuggling Nvidia chips into China. None of them work for the company.",
+      "summary_zh": "檢方指控 3 人代表 Megaspeed 轉運受管制的輝達晶片至中國，出口管制執法持續升溫，但涉案者皆非輝達內部人員。",
+      "tickers": [
+        "NVDA"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.marketwatch.com/story/doj-charges-chinese-executive-working-on-megaspeeds-behalf-of-diverting-nvidia-chips-with-two-others-also-accused-1608f700",
+      "published_at": "2026-12-08T22:20:00Z"
+    },
+    {
+      "id": "2026-12-09-009",
+      "digest_date": "2026-12-09",
+      "source": "MarketWatch",
+      "categories": [
+        "半導體",
+        "美股"
+      ],
+      "title_zh": "分析師：美光正準備史上級規模庫藏股，「但沒人相信」",
+      "title_orig": "Micron is gearing up for a historic stock-buyback push, 'but nobody believes it,' analyst says",
+      "summary_zh": "有分析師認為美光將大舉回購股票，且估值兩年內有大幅上修空間，但市場仍持懷疑態度；美光下週財報是 AI 記憶體需求的關鍵檢驗。",
+      "tickers": [
+        "MU"
+      ],
+      "sentiment": "正面",
+      "url": "https://www.marketwatch.com/story/micron-is-gearing-up-for-a-historic-stock-buyback-push-but-nobody-believes-it-analyst-says-fd4fc8bf",
+      "published_at": "2026-12-08T22:26:00Z"
+    },
+    {
+      "id": "2026-12-09-010",
+      "digest_date": "2026-12-09",
+      "source": "TradingView",
+      "categories": [
+        "總經",
+        "美股"
+      ],
+      "title_zh": "FOMC 前瞻：升息 1 碼已反映，大摩認為這可能是一段時間內最後一次",
+      "title_orig": "FOMC preview: a 25 bp rate hike is baked in, but how many more will follow?",
+      "summary_zh": "市場普遍預期 Fed 本週（台北 12/10 凌晨）升息 1 碼，焦點轉向 2027 年利率預測；摩根士丹利財富管理認為這次可能是短期內最後一次升息。",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://www.tradingview.com/news/seekingalpha:2c59da464094b:0-fomc-preview-a-25-bp-rate-hike-is-baked-in-but-how-many-more-will-follow/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-09-011",
+      "digest_date": "2026-12-09",
+      "source": "MarketWatch",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "通膨見頂了嗎？債券巨頭 Pimco 認為是",
+      "title_orig": "Has inflation peaked? This bond giant says yes.",
+      "summary_zh": "Pimco 持逆勢觀點，認為美國通膨已經見頂，並列出投資人需要留意的理由；週四 CPI 將是驗證點。",
+      "tickers": [],
+      "sentiment": "正面",
+      "url": "https://www.marketwatch.com/story/4-reasons-why-inflation-may-have-peaked-c5096eee",
+      "published_at": "2026-12-08T21:56:00Z"
+    },
+    {
+      "id": "2026-12-09-012",
+      "digest_date": "2026-12-09",
+      "source": "TradingView",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "亞特蘭大 Fed GDPNow 將第四季成長預估從 3.1% 大降至 1.6%",
+      "title_orig": "US Atlanta Fed GDPNow model sees US Q4 GDP growth rate at 1.6%, down from 3.1% previously",
+      "summary_zh": "最新經濟數據公布後，GDPNow 模型將美國第四季 GDP 年化成長預估下修至 1.6%，顯示升息環境下經濟動能放緩。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/macenews:90c53da97094b:0-us-atlanta-fed-gdpnow-model-sees-us-q4-gdp-growth-rate-at-1-6-down-from-3-1-previously-after-latest-economic-data-reports/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-09-013",
+      "digest_date": "2026-12-09",
+      "source": "TradingView",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "美眾議院週三表決臨時預算至 3/19，避免政府停擺",
+      "title_orig": "US House to vote Wednesday on stopgap funding measure through March 19",
+      "summary_zh": "眾議院排定週三表決延長政府經費至明年 3 月 19 日的臨時法案，若通過可化解本週五的停擺風險。",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S0N47E02T:0-us-house-to-vote-wednesday-on-stopgap-funding-measure-through-march-19/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-09-014",
+      "digest_date": "2026-12-09",
+      "source": "TradingView",
+      "categories": [
+        "AI",
+        "總經"
+      ],
+      "title_zh": "EIA：AI 用電推升，美國電力需求 2026、2027 年將連創新高",
+      "title_orig": "US power demand to beat record highs in 2026 and 2027 as AI use surges, EIA says",
+      "summary_zh": "美國能源資訊署預估 AI 與資料中心用電帶動全美電力需求連兩年創新高，天然氣產量與需求也將創紀錄。",
+      "tickers": [],
+      "sentiment": "正面",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47J13D:0-us-power-demand-to-beat-record-highs-in-2026-and-2027-as-ai-use-surges-eia-says/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-09-015",
+      "digest_date": "2026-12-09",
+      "source": "TradingView",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "英國富時 100 收低，金融與建商股走弱",
+      "title_orig": "FTSE 100 closes down as financials and homebuilders fall ahead of Fed decision",
+      "summary_zh": "Fed 決策前，倫敦股市金融與建商類股走低拖累富時 100 收黑，歐股觀望氣氛濃。",
+      "tickers": [
+        "UKX"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47J0WA:0-ftse-100-closes-down-as-financials-and-homebuilders-fall-ahead-of-fed-decision/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-09-016",
+      "digest_date": "2026-12-09",
+      "source": "Yahoo股市",
+      "categories": [
+        "台股"
+      ],
+      "title_zh": "台股開低走高終止連二跌，但量能急凍，後市看三風向",
+      "title_orig": "台股開低走高終止連二跌！量能急凍 後市要看三風向",
+      "summary_zh": "加權指數 12/8 開低走高收紅，結束兩天連跌，但成交量明顯萎縮，市場觀望 Fed 決策等變數。（內文頁限流未能讀取，依標題整理）",
+      "tickers": [
+        "TAIEX"
+      ],
+      "sentiment": "中性",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%96%8B%E4%BD%8E%E8%B5%B0%E9%AB%98%E7%B5%82%E6%AD%A2%E9%80%A3%E4%BA%8C%E8%B7%8C-%E9%87%8F%E8%83%BD%E6%80%A5%E5%87%8D-%E5%BE%8C%E5%B8%82%E8%A6%81%E7%9C%8B%E4%B8%89%E9%A2%A8%E5%90%91-221728731.html",
+      "published_at": "2026-12-08T22:17:28Z"
+    },
+    {
+      "id": "2026-12-09-017",
+      "digest_date": "2026-12-09",
+      "source": "Yahoo股市",
+      "categories": [
+        "台股",
+        "總經"
+      ],
+      "title_zh": "台灣 11 月 CPI 連 7 個月突破通膨警戒線；外資連四天減碼台積電",
+      "title_orig": "〈台股盤前要聞〉11月CPI連7月突破通膨警戒、外資連四天減碼台積電",
+      "summary_zh": "主計總處公布 11 月 CPI 年增率連續第七個月高於 2% 警戒線，通膨壓力未退；外資則連續四個交易日調節台積電。（依標題整理）",
+      "tickers": [
+        "2330",
+        "TAIEX"
+      ],
+      "sentiment": "負面",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E7%9B%A4%E5%89%8D%E8%A6%81%E8%81%9E-11%E6%9C%88cpi%E9%80%A37%E6%9C%88%E7%AA%81%E7%A0%B4%E9%80%9A%E8%86%A8%E8%AD%A6%E6%88%92-%E5%A4%96%E8%B3%87%E9%80%A3%E5%9B%9B%E5%A4%A9%E6%B8%9B%E7%A2%BC%E5%8F%B0%E7%A9%8D%E9%9B%BB-211004385.html",
+      "published_at": "2026-12-08T21:10:04Z"
+    },
+    {
+      "id": "2026-12-09-018",
+      "digest_date": "2026-12-09",
+      "source": "Yahoo股市",
+      "categories": [
+        "台股"
+      ],
+      "title_zh": "【盤前】美股反彈靜待 Fed 升息，台指夜盤跌 101 點，台股拚重返 3 萬 9",
+      "title_orig": "【盤前】美股反彈靜待Fed升息決策！台指夜盤下跌101點 台股拚重返3萬9",
+      "summary_zh": "美股小幅反彈但費半與台積電 ADR 走弱，台指期夜盤下跌 101 點，今日台股挑戰重返 39,000 點。（依標題整理）",
+      "tickers": [
+        "TAIEX",
+        "TSM"
+      ],
+      "sentiment": "中性",
+      "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E7%BE%8E%E8%82%A1%E5%8F%8D%E5%BD%88%E9%9D%9C%E5%BE%85fed%E5%8D%87%E6%81%AF%E6%B1%BA%E7%AD%96-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E4%B8%8B%E8%B7%8C101%E9%BB%9E-%E5%8F%B0%E8%82%A1%E6%8B%9A%E9%87%8D%E8%BF%943%E8%90%AC9-222000950.html",
+      "published_at": "2026-12-08T22:20:00Z"
+    },
+    {
+      "id": "2026-12-09-019",
+      "digest_date": "2026-12-09",
+      "source": "Yahoo股市",
+      "categories": [
+        "台股"
+      ],
+      "title_zh": "勞退基金委外代操，台股可望迎來 500 億元活水",
+      "title_orig": "勞退委外 台股迎500億活水",
+      "summary_zh": "勞退基金新一批委外代操資金預計投入台股約 500 億元，被視為近期政策性資金支撐。（依標題整理）",
+      "tickers": [
+        "TAIEX"
+      ],
+      "sentiment": "正面",
+      "url": "https://tw.news.yahoo.com/%E5%8B%9E%E9%80%80%E5%A7%94%E5%A4%96-%E5%8F%B0%E8%82%A1%E8%BF%8E500%E5%84%84%E6%B4%BB%E6%B0%B4-221728959.html",
+      "published_at": "2026-12-08T22:17:28Z"
+    },
+    {
+      "id": "2026-12-09-020",
+      "digest_date": "2026-12-09",
+      "source": "Yahoo股市",
+      "categories": [
+        "AI",
+        "台股"
+      ],
+      "title_zh": "鴻海董座劉揚偉：今年經濟高速成長，但 AI 競爭空前強勁",
+      "title_orig": "今年經濟高速成長 鴻海董座劉揚偉示警：AI競爭…空前強勁",
+      "summary_zh": "鴻海董事長劉揚偉肯定今年 AI 帶動的高成長，同時提醒 AI 產業競爭激烈程度空前，供應鏈需審慎應對。（依標題整理）",
+      "tickers": [
+        "2317"
+      ],
+      "sentiment": "中性",
+      "url": "https://tw.news.yahoo.com/%E4%BB%8A%E5%B9%B4%E7%B6%93%E6%BF%9F%E9%AB%98%E9%80%9F%E6%88%90%E9%95%B7-%E9%B4%BB%E6%B5%B7%E8%91%A3%E5%BA%A7%E5%8A%89%E6%8F%9A%E5%81%89%E7%A4%BA%E8%AD%A6-ai%E7%AB%B6%E7%88%AD-%E7%A9%BA%E5%89%8D%E5%BC%B7%E5%8B%81-223543893.html",
+      "published_at": "2026-12-08T22:35:43Z"
+    },
+    {
+      "id": "2026-12-09-021",
+      "digest_date": "2026-12-09",
+      "source": "Yahoo股市",
+      "categories": [
+        "半導體",
+        "台股"
+      ],
+      "title_zh": "威剛前 11 月營收破 1,500 億元，DRAM 占逾六成；董座預告 2027 年供需仍緊",
+      "title_orig": "威剛前11月營收破1500億元、DRAM貢獻占逾6成　董座預告2027年供需仍緊俏",
+      "summary_zh": "記憶體模組廠威剛前 11 月累計營收突破 1,500 億元，DRAM 貢獻超過六成，董事長預期 2027 年記憶體供需仍偏緊。（依標題整理）",
+      "tickers": [
+        "3260"
+      ],
+      "sentiment": "正面",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A8%81%E5%89%9B%E5%89%8D11%E6%9C%88%E7%87%9F%E6%94%B6%E7%A0%B41500%E5%84%84%E5%85%83-dram%E8%B2%A2%E7%8D%BB%E5%8D%A0%E9%80%BE6%E6%88%90-%E8%91%A3%E5%BA%A7%E9%A0%90%E5%91%8A2027%E5%B9%B4%E4%BE%9B%E9%9C%80%E4%BB%8D%E7%B7%8A%E4%BF%8F-222000233.html",
+      "published_at": "2026-12-08T22:20:00Z"
+    },
+    {
+      "id": "2026-12-09-022",
+      "digest_date": "2026-12-09",
+      "source": "Yahoo股市",
+      "categories": [
+        "台股"
+      ],
+      "title_zh": "台塑四寶 11 月營收衝上 1,585 億元，年增 55%",
+      "title_orig": "衝上1,585億！台塑四寶11月營收兩位數跳增 年成長55%",
+      "summary_zh": "台塑、南亞、台化、台塑化四家公司 11 月合計營收約 1,585 億元，月增兩位數、年增 55%，傳產龍頭營運回溫。（依標題整理）",
+      "tickers": [
+        "1301",
+        "1303",
+        "1326",
+        "6505"
+      ],
+      "sentiment": "正面",
+      "url": "https://tw.stock.yahoo.com/news/%E8%A1%9D%E4%B8%8A1-585%E5%84%84-%E5%8F%B0%E5%A1%91%E5%9B%9B%E5%AF%B611%E6%9C%88%E7%87%9F%E6%94%B6%E5%85%A9%E4%BD%8D%E6%95%B8%E8%B7%B3%E5%A2%9E-%E5%B9%B4%E6%88%90%E9%95%B755-221728787.html",
+      "published_at": "2026-12-08T22:17:28Z"
+    },
+    {
+      "id": "2026-12-09-023",
+      "digest_date": "2026-12-09",
+      "source": "Yahoo股市",
+      "categories": [
+        "AI"
+      ],
+      "title_zh": "美國 AI 資料中心建置遇亂流，富達：未必是壞事",
+      "title_orig": "美國AI資料中心建置遇亂流 富達看淡：未必是壞事",
+      "summary_zh": "美國 AI 資料中心擴建出現延宕與波折，富達認為短期降溫反而有助於產業更健康發展。（依標題整理）",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E5%9C%8Bai%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83%E5%BB%BA%E7%BD%AE%E9%81%87%E4%BA%82%E6%B5%81-%E5%AF%8C%E9%81%94%E7%9C%8B%E6%B7%A1%EF%BC%9A%E6%9C%AA%E5%BF%85%E6%98%AF%E5%A3%9E%E4%BA%8B-122822428.html",
+      "published_at": "2026-12-08T12:28:22Z"
+    },
+    {
+      "id": "2026-12-09-024",
+      "digest_date": "2026-12-09",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣",
+        "總經"
+      ],
+      "title_zh": "比特幣在 4.7 萬美元附近盤整，交易員等待 Fed 利率訊號",
+      "title_orig": "Bitcoin consolidates near $47K as traders await Fed's tone on rates",
+      "summary_zh": "比特幣在約 4.7 萬美元附近整理，Talos 指出市場流動性偏薄，Fed 決策前後波動可能放大。",
+      "tickers": [
+        "BTC"
+      ],
+      "sentiment": "中性",
+      "url": "https://cointelegraph.com/markets/bitcoin-consolidates-47k-traders-feds-tone-rates",
+      "published_at": "2026-12-08T17:01:59Z"
+    },
+    {
+      "id": "2026-12-09-025",
+      "digest_date": "2026-12-09",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "美國勞工部定案：401(k) 可納入加密資產的新規則",
+      "title_orig": "Crypto in 401(k)s gets new ground rules from US Labor Department",
+      "summary_zh": "勞工部發布最終規則，說明退休計畫受託人評估數位資產的原則，但不強制雇主提供加密選項；同日也放行私募資產納入 401(k)。",
+      "tickers": [
+        "BTC"
+      ],
+      "sentiment": "正面",
+      "url": "https://cointelegraph.com/news/us-labor-department-finalizes-rule-crypto-401ks",
+      "published_at": "2026-12-08T18:14:25Z"
+    },
+    {
+      "id": "2026-12-09-026",
+      "digest_date": "2026-12-09",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "SEC 提案改革券商規則，讓加密資產與證券可在同一平台",
+      "title_orig": "SEC proposes broker-dealer overhaul to bring crypto, securities under one roof",
+      "summary_zh": "SEC 提出券商新規，涵蓋非證券類加密資產與代幣化證券，傳統金融機構提供加密服務的門檻可望降低。",
+      "tickers": [],
+      "sentiment": "正面",
+      "url": "https://cointelegraph.com/news/sec-proposes-new-rules-broker-dealers-crypto-tokenized-securities",
+      "published_at": "2026-12-08T16:18:59Z"
+    },
+    {
+      "id": "2026-12-09-027",
+      "digest_date": "2026-12-09",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "富達流入 3.4 億美元，比特幣 ETF 週一轉為淨流入",
+      "title_orig": "Fidelity's $340M haul drags Bitcoin ETFs out of slump",
+      "summary_zh": "美國比特幣現貨 ETF 週一合計淨流入約 2.14 億美元，富達大幅流入抵銷貝萊德 IBIT 的流出，止住先前的連續失血。",
+      "tickers": [
+        "BTC",
+        "FBTC",
+        "IBIT"
+      ],
+      "sentiment": "正面",
+      "url": "https://cointelegraph.com/markets/fidelitys-340m-haul-bitcoin-etfs-out-slump",
+      "published_at": "2026-12-08T08:31:57Z"
+    },
+    {
+      "id": "2026-12-09-028",
+      "digest_date": "2026-12-09",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "Tether 計畫入股 Ethena Labs，擴大 DeFi 版圖",
+      "title_orig": "Tether plans stake in Ethena Labs to widen its DeFi reach",
+      "summary_zh": "Tether 將投資 Ethena，雙方規劃 2027 年初推出 USDT 借貸業務，並擴大以 Tether 黃金代幣支撐 USDe。",
+      "tickers": [
+        "USDT",
+        "ENA"
+      ],
+      "sentiment": "正面",
+      "url": "https://cointelegraph.com/news/tether-invest-ethena-labs-widen-defi-stablecoin",
+      "published_at": "2026-12-08T19:36:24Z"
+    },
+    {
+      "id": "2026-12-09-029",
+      "digest_date": "2026-12-09",
+      "source": "TradingView",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "Strategy：比特幣抗量子升級可能要到 2027 年中，沉睡幣是難題",
+      "title_orig": "Strategy says Bitcoin quantum upgrade could take until mid-2027 as dormant coins pose challenge: Mizuho",
+      "summary_zh": "據瑞穗報告，Strategy 認為比特幣完成抗量子簽章升級可能需時至 2027 年中，長期未移動的舊幣如何處理仍是爭議焦點。",
+      "tickers": [
+        "BTC",
+        "MSTR"
+      ],
+      "sentiment": "中性",
+      "url": "https://www.tradingview.com/news/the_block:70378e80e094b:0-strategy-says-bitcoin-quantum-upgrade-could-take-until-mid-2027-as-dormant-coins-pose-challenge-mizuho/",
+      "published_at": "2026-12-08"
+    },
+    {
+      "id": "2026-12-09-030",
+      "digest_date": "2026-12-09",
+      "source": "TradingView",
+      "categories": [
+        "AI",
+        "加密貨幣"
+      ],
+      "title_zh": "Anthropic 禁止使用 Claude 開發破解密碼學的新方法",
+      "title_orig": "Anthropic bans use of Claude to develop new ways to break cryptography",
+      "summary_zh": "在 AI 可能找出密碼學弱點的疑慮下，Anthropic 更新使用政策，禁止用 Claude 研發新的密碼破解手法，回應加密圈與安全界的擔憂。",
+      "tickers": [
+        "ANT"
+      ],
+      "sentiment": "中性",
+      "url": "https://www.tradingview.com/news/the_block:caf91500b094b:0-anthropic-bans-use-of-claude-to-develop-new-ways-to-break-cryptography/",
+      "published_at": "2026-12-08"
+    }
+  ]
+}
