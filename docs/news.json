@@ -5829,5 +5829,509 @@
         "published_at": "2026-12-08"
       }
     ]
+  },
+  {
+    "digest_date": "2026-12-10",
+    "generated_at": "2026-12-10T07:00:00+08:00",
+    "sources": [
+      "MarketWatch",
+      "TradingView",
+      "Cointelegraph"
+    ],
+    "trends": [
+      "Fed 第二度升息 1 碼至 4.00%–4.25%，點陣圖預告 2027 年底升到 4.6%，但美股尾盤翻紅、殖利率下滑，市場已大致消化鷹派訊息。",
+      "AI 硬體與軟體分歧：博通 AI 晶片營收年增 245%、輝達補交財報後盤後漲，微軟創 6 月以來最大跌幅、Adobe 盤後跌 8%。",
+      "監管與政治摩擦升溫：川普痛批 Fed 升息，輝達揭露台灣出口管制案可能遭重大罰款，參院國防法案也擬限制預測市場與數位美元。",
+      "全球緊縮同步：日銀被預期 12 月升息並在明年升到 2%，美國大銀行基本放款利率調高至 7.25%。",
+      "加密貨幣跌深反彈但量子安全疑慮未解：比特幣站回 5 萬美元、ETF 轉為淨流入，80 多家業者聯合承諾抗量子，以太坊基金會進入「戰爭模式」。"
+    ],
+    "outlook": {
+      "stance": "中性",
+      "region": "均衡",
+      "summary": "股市中性、加密貨幣中性偏空；Fed 鷹派升息後美股持平，亞洲與歐美均衡。",
+      "markets": {
+        "美股": "中性",
+        "亞股": "中性",
+        "歐股": "資料不足",
+        "加密貨幣": "中性偏空"
+      },
+      "reasons": [
+        "美股中性：Fed 升息 1 碼至 4.00%–4.25% 並預告 2027 年再升，但標普 500 尾盤翻紅、美債殖利率下滑，顯示升息已被消化；博通 AI 晶片營收年增 245% 帶動半導體，微軟、Adobe 則拖累軟體股。",
+        "亞股中性：博通與輝達補交財報後盤後上漲有利亞洲 AI 供應鏈，但輝達揭露台灣出口管制案可能遭重大罰款，日銀也預期 12 月升息，亞洲資金面同樣趨緊；今日缺乏台股盤勢新聞。",
+        "歐股資料不足：今日來源僅有歐元匯率與拉加德談數位歐元，沒有歐洲主要指數消息。",
+        "加密貨幣中性偏空：比特幣從 4.08 萬美元反彈站回 5 萬美元、ETF 連兩日淨流入，但升息後漲幅回吐、虧損籌碼比例創 2015 年來新高，大摩也認為底部未確認；GameStop 出清持幣增添賣壓疑慮。"
+      ],
+      "risks": [
+        "Fed 點陣圖暗示 2027 年底利率 4.6%，若後續通膨數據偏高，升息預期再上修將壓抑科技股與加密資產。",
+        "日銀 12 月升息幅度與日圓走勢，可能引發亞洲資金與套利交易調整。",
+        "輝達台灣出口管制案的罰款規模與後續調查，以及 Anthropic 12/15 限售股解禁對 AI 類股情緒的影響。",
+        "台灣央行本週利率決策與外資對台積電的買賣方向（今日未取得台股盤勢資料）。"
+      ]
+    },
+    "items": [
+      {
+        "id": "2026-12-10-001",
+        "digest_date": "2026-12-10",
+        "source": "MarketWatch",
+        "categories": [
+          "美股"
+        ],
+        "title_zh": "Fed 警告還會再升息，美股尾盤仍拉回翻紅",
+        "title_orig": "Why stocks staged a late comeback, even after the Fed warned of more rate hikes",
+        "summary_zh": "Fed 宣布升息並暗示可能再升數次後，美股一度震盪，標普 500 尾盤反彈小幅收高，市場對鷹派訊息的反應比預期溫和。",
+        "tickers": [
+          "SPX"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.marketwatch.com/story/why-stocks-staged-a-late-comeback-even-after-the-fed-warned-of-more-rate-hikes-b440006d",
+        "published_at": "2026-12-09T22:10:00Z"
+      },
+      {
+        "id": "2026-12-10-002",
+        "digest_date": "2026-12-10",
+        "source": "TradingView",
+        "categories": [
+          "美股",
+          "總經"
+        ],
+        "title_zh": "路透：Fed 升息後美股收平、美債殖利率下滑，輝達盤後走高",
+        "title_orig": "US stocks end flat, yields fall after Fed hikes; Nvidia up after hours",
+        "summary_zh": "美股三大指數收盤變動不大，美債殖利率與美元指數同步走低，顯示市場已消化升息 1 碼；輝達補交財報後盤後上漲。",
+        "tickers": [
+          "SPX",
+          "NVDA"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47K1C1:0-us-stocks-end-flat-yields-fall-after-fed-hikes-nvidia-up-after-hours/",
+        "published_at": "2026-12-09T22:42:00Z"
+      },
+      {
+        "id": "2026-12-10-003",
+        "digest_date": "2026-12-10",
+        "source": "MarketWatch",
+        "categories": [
+          "美股",
+          "AI"
+        ],
+        "title_zh": "微軟股價寫下 6 月以來最差單日表現",
+        "title_orig": "Microsoft's stock just had its worst day since June. Here's why.",
+        "summary_zh": "分析師指出，資安疑慮與歐洲新的雲端法規是微軟大跌主因，軟體股情緒持續偏弱。",
+        "tickers": [
+          "MSFT"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.marketwatch.com/story/microsofts-stock-is-having-its-worst-day-since-february-heres-why-41bf5b16",
+        "published_at": "2026-12-09T22:38:00Z"
+      },
+      {
+        "id": "2026-12-10-004",
+        "digest_date": "2026-12-10",
+        "source": "MarketWatch",
+        "categories": [
+          "美股",
+          "AI"
+        ],
+        "title_zh": "Adobe 財測疲弱，盤後重挫約 8%，軟體股陰霾加深",
+        "title_orig": "Adobe's stock falls as weak outlook adds to the software sector's gloom",
+        "summary_zh": "Adobe 營收展望與成長率不如預期，盤後跌約 8%；市場擔心 AI 新對手侵蝕其客戶，執行長則強調客戶想要兩者兼得。",
+        "tickers": [
+          "ADBE"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.marketwatch.com/story/adobes-stock-falls-as-weak-outlook-adds-to-the-software-sectors-gloom-601a0774",
+        "published_at": "2026-12-09T21:55:00Z"
+      },
+      {
+        "id": "2026-12-10-005",
+        "digest_date": "2026-12-10",
+        "source": "MarketWatch",
+        "categories": [
+          "美股"
+        ],
+        "title_zh": "23/5 交易時段不會終結「隔夜報酬」策略",
+        "title_orig": "Why 23/5 trading won't kill the stock market's most profitable day-trading strategy",
+        "summary_zh": "歷史上標普 500 超過 100% 的報酬來自隔夜時段；文章認為即使延長為 23/5 交易，這個現象也不會消失。",
+        "tickers": [
+          "SPX"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.marketwatch.com/story/why-23-5-trading-wont-kill-the-stock-markets-most-profitable-day-trading-strategy-3bf84483",
+        "published_at": "2026-12-09T22:27:00Z"
+      },
+      {
+        "id": "2026-12-10-006",
+        "digest_date": "2026-12-10",
+        "source": "MarketWatch",
+        "categories": [
+          "半導體",
+          "AI"
+        ],
+        "title_zh": "博通預期營收翻倍，AI 晶片營收年增 245%，股價走高",
+        "title_orig": "Broadcom's stock rises as the chip maker expects revenue to double",
+        "summary_zh": "博通上季 AI 晶片營收成長 245%，並給出營收將翻倍的樂觀展望，股價上漲，為 AI 供應鏈提供支撐。",
+        "tickers": [
+          "AVGO"
+        ],
+        "sentiment": "正面",
+        "url": "https://www.marketwatch.com/story/broadcoms-stock-rises-as-the-chip-maker-expects-revenue-to-double-253d77cb",
+        "published_at": "2026-12-09T21:48:00Z"
+      },
+      {
+        "id": "2026-12-10-007",
+        "digest_date": "2026-12-10",
+        "source": "MarketWatch",
+        "categories": [
+          "半導體",
+          "美股"
+        ],
+        "title_zh": "輝達趕在延長期限前補交 10-Q，盤後最多漲 3%，並削減黃仁勳薪酬",
+        "title_orig": "Nvidia warns of stock volatility and investor lawsuits as it finally files its 10-Q",
+        "summary_zh": "輝達因財報內控重大缺失延後五天後終於遞交季報，警告股價波動與投資人訴訟風險，同時宣布調降執行長黃仁勳薪酬；盤後股價最多漲 3%。",
+        "tickers": [
+          "NVDA"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.marketwatch.com/story/nvidia-warns-of-stock-volatility-and-investor-lawsuits-as-it-finally-files-its-10-q-470f8667",
+        "published_at": "2026-12-09T22:24:00Z"
+      },
+      {
+        "id": "2026-12-10-008",
+        "digest_date": "2026-12-10",
+        "source": "TradingView",
+        "categories": [
+          "半導體",
+          "台股"
+        ],
+        "title_zh": "輝達：台灣出口管制合規案可能遭罰，金額恐具重大性",
+        "title_orig": "Nvidia says potential fines & penalties related to Taiwan export control compliance matter are possible and could be material",
+        "summary_zh": "輝達在季報中揭露，與台灣出口管制合規相關的事項可能導致罰款，且影響可能重大，為 AI 晶片供應鏈增添監管變數。",
+        "tickers": [
+          "NVDA"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47K1NN:0-nvidia-says-potential-fines-penalties-related-to-taiwan-export-control-compliance-matter-are-possible-and-could-be-material/",
+        "published_at": "2026-12-09T22:27:00Z"
+      },
+      {
+        "id": "2026-12-10-009",
+        "digest_date": "2026-12-10",
+        "source": "MarketWatch",
+        "categories": [
+          "AI",
+          "美股"
+        ],
+        "title_zh": "微軟資安長：前沿 AI 實驗室贏不了資安戰",
+        "title_orig": "Microsoft security chief says frontier AI labs won't win the cybersecurity battle",
+        "summary_zh": "微軟內部以約 100 萬個 AI 代理對應 20 萬名員工；資安長認為前沿 AI 實驗室缺乏保護企業網路的完整能力，資安仍需專業廠商。",
+        "tickers": [
+          "MSFT"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.marketwatch.com/story/microsoft-runs-1-million-ai-agents-against-200-000-employees-its-security-chief-says-frontier-ai-labs-wont-win-the-cybersecurity-battle-026aaa4e",
+        "published_at": "2026-12-09T21:41:00Z"
+      },
+      {
+        "id": "2026-12-10-010",
+        "digest_date": "2026-12-10",
+        "source": "MarketWatch",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "Fed 四個月內第二度升息，可能還要再升 3 次才能壓住通膨",
+        "title_orig": "The Fed just raised rates for the second time in four months. Why it may take 3 more hikes to tame inflation.",
+        "summary_zh": "Fed 表示會視需要持續升息以壓抑頑固通膨，市場評估後續可能還需要多達 3 次升息。",
+        "tickers": [],
+        "sentiment": "負面",
+        "url": "https://www.marketwatch.com/story/the-fed-brings-a-knife-to-the-inflation-fight-it-sees-as-many-as-three-rate-hikes-next-year-28d1ed87",
+        "published_at": "2026-12-09T22:27:00Z"
+      },
+      {
+        "id": "2026-12-10-011",
+        "digest_date": "2026-12-10",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "FOMC 升息 1 碼至 4.00%–4.25%，點陣圖預估 2027 年底 4.6%",
+        "title_orig": "FOMC Hikes Funds Rate 25 BP to 4.0-4.25% Target Range, Projects More",
+        "summary_zh": "本年最後一次會議升息 1 碼，無人主張升 2 碼；官員預估利率 2027 年底達 4.6%、2028 年底 4.1%，PCE 通膨要到 2029 年才回到 2%。",
+        "tickers": [],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/macenews:4724de055094b:0-fomc-hikes-funds-rate-25-bp-to-4-0-4-25-target-range-projects-more/",
+        "published_at": "2026-12-09T22:25:00Z"
+      },
+      {
+        "id": "2026-12-10-012",
+        "digest_date": "2026-12-10",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "Fed 預期 2027 年再升息兩次，加深停滯性通膨疑慮",
+        "title_orig": "Fed's expectation for two more rate hikes in 2027 adds to stagflationary fears, says SA analyst",
+        "summary_zh": "Seeking Alpha 分析師指出，Fed 一邊上調利率路徑、一邊面對成長放緩，市場對停滯性通膨的擔憂升高。",
+        "tickers": [],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/seekingalpha:f2d2a5e36094b:0-fed-s-expectation-for-two-more-rate-hikes-in-2027-adds-to-stagflationary-fears-says-sa-analyst/",
+        "published_at": "2026-12-09T21:45:00Z"
+      },
+      {
+        "id": "2026-12-10-013",
+        "digest_date": "2026-12-10",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "川普痛批 Fed 升息",
+        "title_orig": "Trump Slams Fed for Raising Rates -- WSJ",
+        "summary_zh": "川普公開批評 Fed 不顧其降息要求再度升息，白宮與央行之間的政策摩擦升溫。",
+        "tickers": [],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/DJN_DN20261209009403:0-trump-slams-fed-for-raising-rates-wsj/",
+        "published_at": "2026-12-09T21:45:00Z"
+      },
+      {
+        "id": "2026-12-10-014",
+        "digest_date": "2026-12-10",
+        "source": "Cointelegraph",
+        "categories": [
+          "總經",
+          "加密貨幣"
+        ],
+        "title_zh": "Fed 主席華許維持鷹派，但稱通膨前景出現緩解跡象",
+        "title_orig": "Fed's Warsh holds hawkish line as inflation outlook shows signs of relief",
+        "summary_zh": "華許指出大宗商品價格走低與美元走強有助通膨降溫，比特幣在記者會後收復部分跌幅。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "中性",
+        "url": "https://cointelegraph.com/news/feds-warsh-signals-changes-to-interest-rate-forecasts-in-2027",
+        "published_at": "2026-12-09T22:23:37Z"
+      },
+      {
+        "id": "2026-12-10-015",
+        "digest_date": "2026-12-10",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "富國、U.S. Bank 跟進將基本放款利率調高至 7.25%",
+        "title_orig": "Wells Fargo Bank increases prime rate to 7.25 percent",
+        "summary_zh": "Fed 升息後美國大型銀行隨即上調基本放款利率至 7.25%，企業與消費貸款成本同步上升。",
+        "tickers": [
+          "WFC",
+          "USB"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_TUA3C36C6:0-wells-fargo-bank-increases-prime-rate-to-7-25-percent/",
+        "published_at": "2026-12-09T21:45:00Z"
+      },
+      {
+        "id": "2026-12-10-016",
+        "digest_date": "2026-12-10",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "路透調查：日銀 12 月將升息，明年再升兩次至 2%",
+        "title_orig": "BOJ to raise rates in December and twice more to reach 2% next year",
+        "summary_zh": "路透 12/1–9 調查的 70 位經濟學家全數預期日銀本月升息 1 碼，3 月底前與 2027 年內各再升一次，理由是通膨持續高於目標。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47I0MG:0-boj-to-raise-rates-in-december-and-twice-more-to-reach-2-next-year/",
+        "published_at": "2026-12-09T21:45:00Z"
+      },
+      {
+        "id": "2026-12-10-017",
+        "digest_date": "2026-12-10",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "Fed 決策前歐元兌美元逼近 1.0860 長線支撐",
+        "title_orig": "EUR/USD: Euro Near $1.0860 Ahead of Fed Decision",
+        "summary_zh": "美元近期因升息預期走強，歐元兌美元在 Fed 決策前測試重要長線支撐；決策後美元指數回落。",
+        "tickers": [
+          "EURUSD"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/tradingview:5ea07e25d094b:0-eurusd-euro-near-1-0860-ahead-of-fed-decision-major-long-term-support-into-view/",
+        "published_at": "2026-12-09T07:45:00Z"
+      },
+      {
+        "id": "2026-12-10-018",
+        "digest_date": "2026-12-10",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "比特幣 Fed 決策前站回 5 萬美元，自週末低點反彈約 1 萬美元",
+        "title_orig": "Bitcoin reclaims $50K as markets await Fed rate decision",
+        "summary_zh": "比特幣從週末約 4.08 萬美元低點反彈近 1 萬美元，買盤試圖重回 51,570 美元的實現價格之上。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "正面",
+        "url": "https://cointelegraph.com/markets/bitcoin-passes-50k-btc-price-gains-near-8-fed-rates-decision",
+        "published_at": "2026-12-09T16:27:50Z"
+      },
+      {
+        "id": "2026-12-10-019",
+        "digest_date": "2026-12-10",
+        "source": "TradingView",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "Fed 升息後比特幣、以太幣漲幅回吐",
+        "title_orig": "Bitcoin, ether walk back gains as Fed raises rates despite Trump demands for cuts",
+        "summary_zh": "Fed 不顧川普降息要求仍升息，比特幣與以太幣回吐盤中漲幅，黃金同步走低。",
+        "tickers": [
+          "BTC",
+          "ETH"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/the_block:18fada899094b:0-bitcoin-ether-walk-back-gains-as-fed-raises-rates-despite-trump-demands-for-cuts/",
+        "published_at": "2026-12-09T20:45:00Z"
+      },
+      {
+        "id": "2026-12-10-020",
+        "digest_date": "2026-12-10",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "比特幣 ETF 連兩日淨流入 6.32 億美元，結束六週 78 億美元流出",
+        "title_orig": "Bitcoin ETFs draw $632M after six weeks of $7.8B in outflows",
+        "summary_zh": "美國現貨比特幣 ETF 在富達帶領下連兩天淨流入，此前六週累計流出 78 億美元，資金面出現回穩訊號。",
+        "tickers": [
+          "BTC",
+          "FBTC"
+        ],
+        "sentiment": "正面",
+        "url": "https://cointelegraph.com/markets/bitcoin-etfs-632-million-inflow-six-week-selling",
+        "published_at": "2026-12-09T08:20:00Z"
+      },
+      {
+        "id": "2026-12-10-021",
+        "digest_date": "2026-12-10",
+        "source": "TradingView",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "大摩：比特幣「受傷但沒崩」，底部仍未確認；虧損籌碼比例創 2015 年來新高",
+        "title_orig": "Morgan Stanley: Bitcoin Is 'Bruised, Not Broken' but Bottom Isn't Confirmed Yet",
+        "summary_zh": "摩根士丹利認為比特幣結構未壞但尚未確認落底；鏈上數據顯示處於虧損的比特幣供給比例升至 2015 年 8 月以來最高。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/benzinga:d6b726ce3094b:0-morgan-stanley-bitcoin-is-bruised-not-broken-but-bottom-isn-t-confirmed-yet/",
+        "published_at": "2026-12-09T19:45:00Z"
+      },
+      {
+        "id": "2026-12-10-022",
+        "digest_date": "2026-12-10",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣",
+          "美股"
+        ],
+        "title_zh": "GameStop 出清比特幣，Metaplanet 也開放出售持幣",
+        "title_orig": "GameStop empties Bitcoin holdings less than 18 months after first buy",
+        "summary_zh": "GameStop 首次買進不到 18 個月便賣光比特幣，Smarter Web 也有賣出，企業財庫持幣的賣壓疑慮升高。",
+        "tickers": [
+          "GME",
+          "BTC"
+        ],
+        "sentiment": "負面",
+        "url": "https://cointelegraph.com/news/gamestop-empties-bitcoin-holdings-less-than-18-months-after-first-buy",
+        "published_at": "2026-12-08T23:35:03Z"
+      },
+      {
+        "id": "2026-12-10-023",
+        "digest_date": "2026-12-10",
+        "source": "TradingView",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "Coinbase、Ripple 等 80 多家加密業者聯合承諾開發抗量子安全",
+        "title_orig": "More than 80 crypto firms jointly commit to developing post-quantum security measures",
+        "summary_zh": "區塊鏈協會帶領 83 家業者發表聯合聲明，承諾推動抗量子安全措施；另有研究指出約 35% 比特幣供給的公鑰已曝光。",
+        "tickers": [
+          "BTC",
+          "COIN",
+          "XRP"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47K0QA:0-more-than-80-crypto-firms-jointly-commit-to-developing-post-quantum-security-measures/",
+        "published_at": "2026-12-09T19:45:00Z"
+      },
+      {
+        "id": "2026-12-10-024",
+        "digest_date": "2026-12-10",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "以太坊基金會宣布進入「戰爭模式」，加速抗量子升級",
+        "title_orig": "Ethereum Foundation declares 'war mode' to fast-track quantum security",
+        "summary_zh": "以太坊基金會目標在 2027 年第一季的 Hegotá 升級中保護執行層免受量子與 AI 威脅，抗量子測試網已穩定運行。",
+        "tickers": [
+          "ETH"
+        ],
+        "sentiment": "中性",
+        "url": "https://cointelegraph.com/news/ethereum-foundation-declares-post-quantum-war-mode",
+        "published_at": "2026-12-09T08:56:39Z"
+      },
+      {
+        "id": "2026-12-10-025",
+        "digest_date": "2026-12-10",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "Cboe 與 Ondo 合作研究美國代幣化股票交易平台",
+        "title_orig": "Cboe taps Ondo to explore US trading venue for tokenized stocks",
+        "summary_zh": "Cboe 與 Ondo 簽署合作備忘錄，研究為合格海外投資人提供美股與 ETF 的鏈上交易場所。",
+        "tickers": [
+          "CBOE",
+          "ONDO"
+        ],
+        "sentiment": "正面",
+        "url": "https://cointelegraph.com/news/cboe-ondo-mou-explore-us-tokenized-securities-venue",
+        "published_at": "2026-12-09T10:01:29Z"
+      },
+      {
+        "id": "2026-12-10-026",
+        "digest_date": "2026-12-10",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣",
+          "總經"
+        ],
+        "title_zh": "拉加德：數位歐元比穩定幣「好得多」，歐盟協商推進中",
+        "title_orig": "Lagarde calls digital euro 'much better' than stablecoins as EU talks advance",
+        "summary_zh": "歐洲央行總裁拉加德表示數位歐元能提升歐洲金融自主，歐盟議員正處理剩餘爭議。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://cointelegraph.com/news/lagarde-digital-euro-much-better-stablecoins-eu-cbdc",
+        "published_at": "2026-12-09T18:50:41Z"
+      },
+      {
+        "id": "2026-12-10-027",
+        "digest_date": "2026-12-10",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "參院國防法案擬限制預測市場、CBDC 禁令延至 2031 年",
+        "title_orig": "Prediction markets, digital dollar face new curbs in Senate defense bill",
+        "summary_zh": "法案將限制軍方與情報人員在預測市場的內線交易、把數位美元禁令延長至 2031 年，並訂下量子安全期限。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://cointelegraph.com/news/prediction-markets-digital-dollar-cbdc-curbs-senate-defense-bill",
+        "published_at": "2026-12-09T18:21:30Z"
+      }
+    ]
   }
 ]
