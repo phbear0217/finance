@@ -1,0 +1,551 @@
+{
+  "digest_date": "2026-12-13",
+  "generated_at": "2026-12-13T07:10:00+08:00",
+  "sources": [
+    "Yahoo股市",
+    "MarketWatch",
+    "TradingView",
+    "Cointelegraph"
+  ],
+  "trends": [
+    "台股本週跌 4,149 點（約 -10%）收 36,814 點，外資單週賣超近 1,300 億元，連 0050 都遭大賣；台灣央行 17 日可能升息半碼至 2.125%，股、匯、利率三重壓力未解，週一能否跟隨美股週五晶片股反彈是短線關鍵。",
+    "下週美股進入考驗週：甲骨文（14 日）、美光（17 日）財報檢驗 AI 需求與融資疑慮，16 日零售銷售、17 日盧特尼克出口管制聽證；標普距 10 月高點已跌 9.6%。",
+    "總經偏鷹：WSJ 指 Fed 願持續升息使衰退風險上升，伊朗戰爭推高家庭通膨成本；正面消息是美國政府避免關門、川普將在 G20 後宴請習近平，油價回落至 70 多美元。",
+    "加密貨幣跌深反彈但基礎薄弱：比特幣週漲約 13.6% 至 4.78 萬美元、現貨 ETF 結束六週淨流出；但 5 萬美元以上現貨轉賣、Strategy 帳面虧 37%、礦工收益創新低。",
+    "避險資產同步弱勢：黃金自高點跌近 35%、恐創 13 年最差年度；歐洲方面比利時政府因預算垮台，歐洲財政風險再起。"
+  ],
+  "outlook": {
+    "stance": "中性偏空",
+    "region": "歐美",
+    "summary": "股市中性偏空、加密貨幣中性偏空；週末無新交易，美股週五晶片股已止穩，台股仍受外資賣壓與央行升息預期壓制，歐美略優於亞洲。",
+    "markets": {
+      "美股": "中性",
+      "亞股": "中性偏空",
+      "歐股": "資料不足",
+      "加密貨幣": "中性偏空"
+    },
+    "reasons": [
+      "美股中性：週五費半大漲後止穩，政府關門風險解除、川習 G20 晚宴有助緩和貿易緊張；但 WSJ 指出 Fed 續升息推升衰退風險，下週甲骨文、美光財報將檢驗 AI 需求，方向未明。",
+      "亞股中性偏空：台股單週跌約 10%、外資賣超近 1,300 億元，台灣央行預料 17 日升息半碼且明年可能再升，新台幣與資金外流壓力未解；蘋果春季新機拉貨與庫藏股是少數支撐。",
+      "歐股資料不足：今日來源僅有比利時政府因預算僵局垮台等政治新聞，缺乏歐洲指數與歐洲央行政策資訊。",
+      "加密貨幣由偏空上修為中性偏空：比特幣週漲約 13.6%、現貨 ETF 終結六週淨流出；但 Glassnode 顯示 5 萬美元以上現貨轉為淨賣、持有人未實現虧損創紀錄，反彈仍屬脆弱。"
+    ],
+    "risks": [
+      "台股週一若跟隨費半與台積電 ADR 反彈、外資轉為回補，亞股判斷可上修；若跌破前低則恐續探底。",
+      "17 日美光財報與台灣央行利率決策同一天，記憶體需求不如預期或升息幅度超預期，將衝擊亞洲科技股。",
+      "Fed 官員若持續暗示再升息、美元走強，資金撤出亞洲與加密市場的壓力會延續。",
+      "G20 川習會若在晶片出口管制或聯網汽車問題上出現摩擦，將不利半導體供應鏈。"
+    ]
+  },
+  "items": [
+    {
+      "id": "2026-12-13-001",
+      "digest_date": "2026-12-13",
+      "source": "Yahoo股市",
+      "categories": [
+        "美股",
+        "半導體"
+      ],
+      "title_zh": "美股年底行情告急，下週迎甲骨文、美光財報等三大考驗",
+      "title_orig": "美股年底行情告急？下週迎3大關鍵考驗",
+      "summary_zh": "下週美股關鍵：14 日甲骨文、17 日美光財報（看 AI 雲端與記憶體需求）、16 日零售銷售等數據，以及 17 日商務部長盧特尼克出口管制聽證；標普 500 距 10/6 高點已跌 9.6%，今年漲幅縮至 3.2%。",
+      "tickers": [
+        "ORCL",
+        "MU",
+        "NVDA"
+      ],
+      "sentiment": "中性",
+      "url": "https://tw.stock.yahoo.com/news/%E7%BE%8E%E8%82%A1%E5%B9%B4%E5%BA%95%E8%A1%8C%E6%83%85%E5%91%8A%E6%80%A5-%E4%B8%8B%E9%80%B1%E8%BF%8E3%E5%A4%A7%E9%97%9C%E9%8D%B5%E8%80%83%E9%A9%97-222625536.html",
+      "published_at": "2026-12-12T22:26:25Z"
+    },
+    {
+      "id": "2026-12-13-002",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "美股"
+      ],
+      "title_zh": "百事董事會評估更換執行長 Laguarta（WSJ 報導）",
+      "title_orig": "PepsiCo board considers replacements for CEO Laguarta, WSJ reports",
+      "summary_zh": "據華爾街日報報導，百事可樂董事會正評估接替執行長 Laguarta 的人選，管理層可能異動，下週開盤股價反應值得留意。",
+      "tickers": [
+        "PEP"
+      ],
+      "sentiment": "中性",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47N070:0-pepsico-board-considers-replacements-for-ceo-laguarta-wsj-reports/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-003",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "美股",
+        "總經"
+      ],
+      "title_zh": "《大賣空》艾斯曼示警：廉價資金時代結束，投資環境將大轉變",
+      "title_orig": "'Big Short' Investor Steve Eisman Warns Of A Massive Investment Regime Change — 'The Era of Cheap Money Is Over'",
+      "summary_zh": "艾斯曼認為利率將長期維持高檔，過去靠低利推升估值的投資模式不再適用，投資人須調整策略。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/stocktwits:b5c7a96e1094b:0-big-short-investor-steve-eisman-warns-of-a-massive-investment-regime-change-the-era-of-cheap-money-is-over/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-004",
+      "digest_date": "2026-12-13",
+      "source": "Yahoo股市",
+      "categories": [
+        "台股"
+      ],
+      "title_zh": "台股本週狂瀉 4,149 點、跌幅 10%，外資單週賣超近 1,300 億元",
+      "title_orig": "台股本週狂殺逾4100點退守36K！外資放血0050捲239億 再脫手「瑤池金母師兄弟」47萬張",
+      "summary_zh": "12/7 至 12/11 加權指數跌 4,149 點（約 -10.13%）收 36,814 點，外資單週賣超約 1,298.7 億元，連 0050（約 239 億元）與多檔主動式 ETF 都大量賣出。",
+      "tickers": [
+        "0050",
+        "00981A",
+        "00403A"
+      ],
+      "sentiment": "負面",
+      "url": "https://tw.stock.yahoo.com/news/%E5%8F%B0%E8%82%A1%E6%9C%AC%E9%80%B1%E7%8B%82%E6%AE%BA%E9%80%BE4100%E9%BB%9E%E9%80%80%E5%AE%8836k-%E5%A4%96%E8%B3%87%E6%94%BE%E8%A1%800050%E6%8D%B2239%E5%84%84-%E5%86%8D%E8%84%AB%E6%89%8B-%E7%91%A4%E6%B1%A0%E9%87%91%E6%AF%8D%E5%B8%AB%E5%85%84%E5%BC%9F-47%E8%90%AC%E5%BC%B5-103500665.html",
+      "published_at": "2026-12-12T10:35:00Z"
+    },
+    {
+      "id": "2026-12-13-005",
+      "digest_date": "2026-12-13",
+      "source": "Yahoo股市",
+      "categories": [
+        "台股",
+        "半導體"
+      ],
+      "title_zh": "外資賣超金融股，台新金淪賣超王；台積電遇缺電疑慮、11 月營收月減 4.3%",
+      "title_orig": "外資提款破千億玩大逃殺！「這檔金融」遭砍近5萬張淪賣超王 台積電再遇缺電議題、營收月減陷2千元保衛戰",
+      "summary_zh": "台新金單週遭外資賣超約 4.99 萬張居冠、第一金次之；台積電 11 月營收約 5,620 億元，月減 4.3%、年增 63.5%，股價收 2,010 元逼近 2,000 元關卡，缺電議題再起。",
+      "tickers": [
+        "2887",
+        "2892",
+        "2330"
+      ],
+      "sentiment": "負面",
+      "url": "https://tw.stock.yahoo.com/news/%E5%A4%96%E8%B3%87%E6%8F%90%E6%AC%BE%E7%A0%B4%E5%8D%83%E5%84%84%E7%8E%A9%E5%A4%A7%E9%80%83%E6%AE%BA-%E9%80%99%E6%AA%94%E9%87%91%E8%9E%8D-%E9%81%AD%E7%A0%8D%E8%BF%915%E8%90%AC%E5%BC%B5%E6%B7%AA%E8%B3%A3%E8%B6%85%E7%8E%8B-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%86%8D%E9%81%87%E7%BC%BA%E9%9B%BB%E8%AD%B0%E9%A1%8C-%E7%87%9F%E6%94%B6%E6%9C%88%E6%B8%9B%E9%99%B72%E5%8D%83%E5%85%83%E4%BF%9D%E8%A1%9B%E6%88%B0-113500542.html",
+      "published_at": "2026-12-12T11:35:00Z"
+    },
+    {
+      "id": "2026-12-13-006",
+      "digest_date": "2026-12-13",
+      "source": "Yahoo股市",
+      "categories": [
+        "台股",
+        "總經"
+      ],
+      "title_zh": "台股量縮，證交稅恐短收 2,333 億元，明年舉債恐破 4,300 億",
+      "title_orig": "台股量縮，證交稅恐短收2333億！許宇甄示警：明年舉債恐破4300億",
+      "summary_zh": "立委示警股市成交量萎縮，證交稅收可能大幅低於預算，恐推高明年政府舉債規模（依標題整理）。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%87%8F%E7%B8%AE-%E8%AD%89%E4%BA%A4%E7%A8%85%E6%81%90%E7%9F%AD%E6%94%B62333%E5%84%84-%E8%A8%B1%E5%AE%87%E7%94%84%E7%A4%BA%E8%AD%A6-%E6%98%8E%E5%B9%B4%E8%88%89%E5%82%B5%E6%81%90%E7%A0%B44300%E5%84%84-170108125.html",
+      "published_at": "2026-12-12T17:01:08Z"
+    },
+    {
+      "id": "2026-12-13-007",
+      "digest_date": "2026-12-13",
+      "source": "Yahoo股市",
+      "categories": [
+        "台股"
+      ],
+      "title_zh": "股災中散戶瘋搶息，投信打配息戰、年化配息率破 20%",
+      "title_orig": "股災搶息潮1／台股跌到怕、散戶瘋搶息！投信大打配息戰 年化配息率竟破20％",
+      "summary_zh": "台股重挫後資金轉向高股息 ETF，投信以高配息搶客，部分產品年化配息率超過 20%，同系列報導提醒高配息恐難持續（依標題整理）。",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://tw.news.yahoo.com/%E8%82%A1%E7%81%BD%E6%90%B6%E6%81%AF%E6%BD%AE1-%E5%8F%B0%E8%82%A1%E8%B7%8C%E5%88%B0%E6%80%95-%E6%95%A3%E6%88%B6%E7%98%8B%E6%90%B6%E6%81%AF-%E6%8A%95%E4%BF%A1%E5%A4%A7%E6%89%93%E9%85%8D%E6%81%AF%E6%88%B0-%E5%B9%B4%E5%8C%96%E9%85%8D%E6%81%AF%E7%8E%87%E7%AB%9F%E7%A0%B420-220003701.html",
+      "published_at": "2026-12-12T22:00:03Z"
+    },
+    {
+      "id": "2026-12-13-008",
+      "digest_date": "2026-12-13",
+      "source": "Yahoo股市",
+      "categories": [
+        "台股"
+      ],
+      "title_zh": "美股週五強彈，台股週一能否反彈？分析師點名 38,200 點為關鍵",
+      "title_orig": "美股強彈台股週一必反彈？江國中揭「4大止跌訊號」：38200點是關鍵",
+      "summary_zh": "分析師認為美股週五反彈有助台股止穩，但須觀察止跌訊號，38,200 點為短線關鍵壓力（依標題整理）。",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://tw.news.yahoo.com/%E7%BE%8E%E8%82%A1%E5%BC%B7%E5%BD%88%E5%8F%B0%E8%82%A1%E9%80%B1-%E5%BF%85%E5%8F%8D%E5%BD%88-%E6%B1%9F%E5%9C%8B%E4%B8%AD%E6%8F%AD-4%E5%A4%A7%E6%AD%A2%E8%B7%8C%E8%A8%8A%E8%99%9F-38200%E9%BB%9E%E6%98%AF%E9%97%9C%E9%8D%B5-142200753.html",
+      "published_at": "2026-12-12T14:22:00Z"
+    },
+    {
+      "id": "2026-12-13-009",
+      "digest_date": "2026-12-13",
+      "source": "Yahoo股市",
+      "categories": [
+        "台股",
+        "總經"
+      ],
+      "title_zh": "韓國智庫：解放軍若封鎖台海，台積電 4 週內停擺、韓國經濟也受重創",
+      "title_orig": "韓智庫警告別輕忽解放軍封鎖台海！台積電4周內停擺，韓國經濟也將受重創",
+      "summary_zh": "韓國智庫評估台海封鎖情境，認為台積電可能在 4 週內停產，衝擊將外溢至韓國等亞洲供應鏈（依標題整理）。",
+      "tickers": [
+        "2330"
+      ],
+      "sentiment": "負面",
+      "url": "https://tw.news.yahoo.com/%E9%9F%93%E6%99%BA%E5%BA%AB%E8%AD%A6%E5%91%8A%E5%88%A5%E8%BC%95%E5%BF%BD%E8%A7%A3%E6%94%BE%E8%BB%8D%E5%B0%81%E9%8E%96%E5%8F%B0%E6%B5%B7-%E5%8F%B0%E7%A9%8D%E9%9B%BB4%E5%91%A8%E5%85%A7%E5%81%9C%E6%93%BA-%E9%9F%93%E5%9C%8B%E7%B6%93%E6%BF%9F%E4%B9%9F%E5%B0%87%E5%8F%97%E9%87%8D%E5%89%B5-102500659.html",
+      "published_at": "2026-12-12T10:25:00Z"
+    },
+    {
+      "id": "2026-12-13-010",
+      "digest_date": "2026-12-13",
+      "source": "Yahoo股市",
+      "categories": [
+        "半導體",
+        "台股"
+      ],
+      "title_zh": "蘋果明年春季三機齊發，台積電、鴻海、和碩、大立光供應鏈啟動",
+      "title_orig": "蘋果明年春季三機齊發 台積、鴻海、和碩、大立光等供應鏈動起來",
+      "summary_zh": "iPhone 18、18e 與 iPhone Air 2 已進入試產，預計明年第一季末量產；A20 晶片採台積電 2 奈米，鴻海、和碩分攤組裝，大立光受惠鏡頭升級。",
+      "tickers": [
+        "AAPL",
+        "2330",
+        "2317",
+        "4938",
+        "3008"
+      ],
+      "sentiment": "正面",
+      "url": "https://tw.news.yahoo.com/%E8%98%8B%E6%9E%9C%E6%98%8E%E5%B9%B4%E6%98%A5%E5%AD%A3%E4%B8%89%E6%A9%9F%E9%BD%8A%E7%99%BC-%E5%8F%B0%E7%A9%8D-%E9%B4%BB%E6%B5%B7-%E5%92%8C%E7%A2%A9-%E5%A4%A7%E7%AB%8B%E5%85%89%E7%AD%89%E4%BE%9B%E6%87%89%E9%8F%88%E5%8B%95%E8%B5%B7%E4%BE%86-220246403.html",
+      "published_at": "2026-12-12T22:02:46Z"
+    },
+    {
+      "id": "2026-12-13-011",
+      "digest_date": "2026-12-13",
+      "source": "Yahoo股市",
+      "categories": [
+        "半導體"
+      ],
+      "title_zh": "三星德州廠遭台積電、特斯拉挖角，2 奈米研發恐缺工程師",
+      "title_orig": "三星德州廠遇意外威脅！被台積電、特斯拉瘋狂挖角 恐找不到工程師研發2奈米",
+      "summary_zh": "韓媒報導特斯拉以高出約七成的底薪挖角三星泰勒廠工程師，台積電也評估在德州另建新廠；人才流失可能影響三星爭取 2 奈米訂單（屬轉述報導）。",
+      "tickers": [
+        "TSLA",
+        "2330"
+      ],
+      "sentiment": "中性",
+      "url": "https://tw.news.yahoo.com/%E4%B8%89%E6%98%9F%E5%BE%B7%E5%B7%9E%E5%BB%A0%E9%81%87%E6%84%8F%E5%A4%96%E5%A8%81%E8%84%85-%E8%A2%AB%E5%8F%B0%E7%A9%8D%E9%9B%BB-%E7%89%B9%E6%96%AF%E6%8B%89%E7%98%8B%E7%8B%82%E6%8C%96%E8%A7%92-%E6%81%90%E6%89%BE%E4%B8%8D%E5%88%B0%E5%B7%A5%E7%A8%8B%E5%B8%AB%E7%A0%94%E7%99%BC2%E5%A5%88%E7%B1%B3-144748079.html",
+      "published_at": "2026-12-12T14:47:48Z"
+    },
+    {
+      "id": "2026-12-13-012",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "AI"
+      ],
+      "title_zh": "密碼學專家與學者批評 Anthropic 限制密碼學研究",
+      "title_orig": "Cryptography experts and academics slam Anthropic's decision to limit cryptography research - Business Insider",
+      "summary_zh": "Business Insider 報導，Anthropic 決定限制模型參與密碼學研究，引來學界與專家批評；延續本週 AI 安全與監管爭議（全文付費，細節未明）。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L4N47N044:0-cryptography-experts-and-academics-slam-anthropic-s-decision-to-limit-cryptography-research-business-insider/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-013",
+      "digest_date": "2026-12-13",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣",
+        "AI"
+      ],
+      "title_zh": "Coinbase 執行長阿姆斯壯：加密貨幣將成為 AI 的首選貨幣",
+      "title_orig": "Coinbase chief Armstrong says crypto will become preferred currency of AI",
+      "summary_zh": "阿姆斯壯認為 AI 代理需要可程式化、無須許可的支付工具，加密貨幣能提供法幣無法給的保證。",
+      "tickers": [
+        "COIN"
+      ],
+      "sentiment": "正面",
+      "url": "https://cointelegraph.com/news/coinbase-chief-armstrong-says-crypto-will-be-preferred-currency-of-ai",
+      "published_at": "2026-12-12T12:02:00Z"
+    },
+    {
+      "id": "2026-12-13-014",
+      "digest_date": "2026-12-13",
+      "source": "Yahoo股市",
+      "categories": [
+        "總經",
+        "台股"
+      ],
+      "title_zh": "彭博預測台灣央行週四升息半碼至 2.125%，業界仍不排除按兵不動",
+      "title_orig": "四大理由！彭博預測央行周四升息半碼 業界仍保留按兵不動可能性",
+      "summary_zh": "11 月 CPI 年增 2.53%、連七個月高於 2% 警戒線，加上新台幣貶值與資金外流，彭博預估 17 日理監事會升息半碼，結束連十次按兵不動，明年第一季可能再升。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://tw.stock.yahoo.com/news/%E5%9B%9B%E5%A4%A7%E7%90%86%E7%94%B1-%E5%BD%AD%E5%8D%9A%E9%A0%90%E6%B8%AC%E5%A4%AE%E8%A1%8C%E5%91%A8%E5%9B%9B%E5%8D%87%E6%81%AF%E5%8D%8A%E7%A2%BC-%E6%A5%AD%E7%95%8C%E4%BB%8D%E4%BF%9D%E7%95%99%E6%8C%89%E5%85%B5%E4%B8%8D%E5%8B%95%E5%8F%AF%E8%83%BD%E6%80%A7-215834703.html",
+      "published_at": "2026-12-12T21:58:34Z"
+    },
+    {
+      "id": "2026-12-13-015",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "川普將於邁阿密 G20 峰會結束後宴請習近平",
+      "title_orig": "Trump to host Xi for dinner at end of G20 summit",
+      "summary_zh": "白宮宣布川普將在 G20 峰會閉幕的週二晚間與習近平共進晚餐，美中關係與貿易、晶片管制議題成市場焦點。",
+      "tickers": [],
+      "sentiment": "正面",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47N04G:0-trump-to-host-xi-for-dinner-at-end-of-g20-summit/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-016",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "總經",
+        "美股"
+      ],
+      "title_zh": "川普簽署短期撥款法案，美國政府避免關門",
+      "title_orig": "U.S. govt. shutdown averted as Trump signs short-term funding bill",
+      "summary_zh": "短期撥款法案完成簽署，排除年底政府關門風險，但明年預算之爭可能更激烈。",
+      "tickers": [],
+      "sentiment": "正面",
+      "url": "https://www.tradingview.com/news/seekingalpha:8338fb021094b:0-u-s-govt-shutdown-averted-as-trump-signs-short-term-funding-bill/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-017",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "比利時政府因預算僵局垮台，總理德韋弗請辭",
+      "title_orig": "Belgium in crisis as government collapses amid months-long budget spat",
+      "summary_zh": "五黨聯合政府無法就明年預算達成共識，總理德韋弗請辭，情況與法國的預算困境相似，歐洲財政風險再受關注。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47N03X:0-belgium-in-crisis-as-government-collapses-amid-months-long-budget-spat/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-018",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "總經",
+        "美股"
+      ],
+      "title_zh": "中國就聯網汽車安全法案約談通用等美國車廠",
+      "title_orig": "China summons GM, other US automakers over connected-vehicle security bill",
+      "summary_zh": "中國針對美國擬議的聯網汽車安全法案約談通用等美系車廠，美中在汽車與資料安全上的摩擦升溫。",
+      "tickers": [
+        "GM"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_P8N45203F:0-china-summons-gm-other-us-automakers-over-connected-vehicle-security-bill/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-019",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "WSJ：衰退風險升高，Fed 準備持續升息直到通膨受控",
+      "title_orig": "Recession Risk Is Rising. Here's When You Should Worry. - Capital Account — WSJ",
+      "summary_zh": "美國 GDP 與就業仍強，但通膨未解，Fed 願意持續升息，使經濟衰退風險逐步升高。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/DJN_DN20261212000852:0-recession-risk-is-rising-here-s-when-you-should-worry-capital-account-wsj/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-020",
+      "digest_date": "2026-12-13",
+      "source": "MarketWatch",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "伊朗戰爭讓每個美國家庭多花 2,340 美元，Fed 升息恐雪上加霜",
+      "title_orig": "The Iran war is costing American families $2,340 each. The Fed's rate hikes could make things worse.",
+      "summary_zh": "文章估算戰爭推升的通膨使每戶負擔增加約 2,340 美元，Fed 持續升息可能進一步加重家庭財務壓力。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://www.marketwatch.com/story/the-iran-war-is-costing-american-families-2-340-each-the-feds-rate-hikes-could-make-things-worse-098c7a97",
+      "published_at": "2026-12-12T19:50:00Z"
+    },
+    {
+      "id": "2026-12-13-021",
+      "digest_date": "2026-12-13",
+      "source": "Yahoo股市",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "黃金恐寫 13 年來最差年度表現，金價自高點崩近 35%",
+      "title_orig": "黃金恐寫13年來最慘表現！金價崩近35% 底部快到了？",
+      "summary_zh": "金價從 1 月逾 5,500 美元跌到約 3,800 美元，前 11 月跌 16.4%，強美元與升息是主因；世界黃金協會認為再跌逾 15% 機率低。",
+      "tickers": [],
+      "sentiment": "負面",
+      "url": "https://tw.stock.yahoo.com/news/%E9%BB%83%E9%87%91%E6%81%90%E5%AF%AB13%E5%B9%B4%E4%BE%86%E6%9C%80%E6%85%98%E8%A1%A8%E7%8F%BE-%E9%87%91%E5%83%B9%E5%B4%A9%E8%BF%9135-%E5%BA%95%E9%83%A8%E5%BF%AB%E5%88%B0%E4%BA%86-201500427.html",
+      "published_at": "2026-12-12T20:15:00Z"
+    },
+    {
+      "id": "2026-12-13-022",
+      "digest_date": "2026-12-13",
+      "source": "Yahoo股市",
+      "categories": [
+        "總經"
+      ],
+      "title_zh": "國際油價降回 7 字頭，國內汽柴油連 13 週不調價",
+      "title_orig": "國際油價降回7字頭 汽柴油連13週不調價",
+      "summary_zh": "國際油價回落至每桶 70 多美元，國內油價續凍漲，有助緩和輸入性通膨壓力（依標題整理）。",
+      "tickers": [],
+      "sentiment": "正面",
+      "url": "https://tw.stock.yahoo.com/news/%E5%9C%8B%E9%9A%9B%E6%B2%B9%E5%83%B9%E9%99%8D%E5%9B%9E7%E5%AD%97%E9%A0%AD-%E6%B1%BD%E6%9F%B4%E6%B2%B9%E9%80%A313%E9%80%B1%E4%B8%8D%E8%AA%BF%E5%83%B9-183933722.html",
+      "published_at": "2026-12-12T18:39:33Z"
+    },
+    {
+      "id": "2026-12-13-023",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "比特幣現貨 ETF 結束連六週淨流出，上週淨流入 5.71 億美元",
+      "title_orig": "Bitcoin ETFs snap six-week outflow streak with $571 million weekly inflow, despite Friday losses",
+      "summary_zh": "美國比特幣現貨 ETF 上週淨流入約 5.71 億美元，富達 FBTC 吸金最多，但週四、週五轉為流出；以太幣 ETF 連 11 週流出。比特幣週六約 4.78 萬美元，七日漲約 13.6%。",
+      "tickers": [
+        "BTC",
+        "ETH",
+        "IBIT",
+        "FBTC"
+      ],
+      "sentiment": "正面",
+      "url": "https://www.tradingview.com/news/the_block:9a5c8539e094b:0-bitcoin-etfs-snap-six-week-outflow-streak-with-571-million-weekly-inflow-despite-friday-losses/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-024",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "Glassnode：比特幣反彈站上 5 萬美元後，現貨買家轉為淨賣方",
+      "title_orig": "Bitcoin spot buyers flip to net sellers after rebound above $50K, Glassnode says",
+      "summary_zh": "比特幣 12/9 回到 5 萬美元以上後現貨買盤轉為賣壓，期貨部位中性，顯示市場在月初大幅實現虧損後仍謹慎。",
+      "tickers": [
+        "BTC"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/cryptobriefing:d08e2cbb2094b:0-bitcoin-spot-buyers-flip-to-net-sellers-after-rebound-above-50k-glassnode-says/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-025",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "加密貨幣",
+        "美股"
+      ],
+      "title_zh": "Strategy 持有 85.3 萬枚比特幣，帳面低於成本 37%、未實現虧損 240 億美元",
+      "title_orig": "Strategy's 853,000 Bitcoin sit 37% below what it paid, with $24B unrealized loss",
+      "summary_zh": "Strategy 的比特幣持倉市值比買入成本低約 37%，未實現虧損約 240 億美元，比特幣今年以來跌約 45%。",
+      "tickers": [
+        "MSTR",
+        "BTC"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/cryptobriefing:5e7fc6164094b:0-strategy-s-853-000-bitcoin-sit-37-below-what-it-paid-with-24b-unrealized-loss/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-026",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "比特幣挖礦難度下調 7.18%，礦工收益創新低",
+      "title_orig": "Bitcoin mining difficulty falls 7.18% after hashprice low",
+      "summary_zh": "礦工每單位算力收益跌至歷史低點、部分礦機關機，帶動挖礦難度大幅下修 7.18%。",
+      "tickers": [
+        "BTC"
+      ],
+      "sentiment": "中性",
+      "url": "https://www.tradingview.com/news/cryptobriefing:c90bd5d9c094b:0-bitcoin-mining-difficulty-falls-7-18-after-hashprice-low/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-027",
+      "digest_date": "2026-12-13",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "史卡拉穆奇：比特幣可能跌至 3 萬美元出頭",
+      "title_orig": "Scaramucci says Bitcoin's price may drop into the low-$30,000 range: Report",
+      "summary_zh": "SkyBridge 創辦人史卡拉穆奇警告比特幣可能再跌到 3 萬美元出頭，同時提到網路正研議後量子與 AI 相關升級。",
+      "tickers": [
+        "BTC"
+      ],
+      "sentiment": "負面",
+      "url": "https://cointelegraph.com/news/scaramucci-says-bitcoin-price-may-drop-into-the-low-30000-range-report",
+      "published_at": "2026-12-12T09:13:00Z"
+    },
+    {
+      "id": "2026-12-13-028",
+      "digest_date": "2026-12-13",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣",
+        "總經"
+      ],
+      "title_zh": "歐洲央行研議具「加密敏捷性」的數位歐元設計",
+      "title_orig": "ECB considering adaptable digital euro protected by 'cryptoagility,' report says",
+      "summary_zh": "歐洲央行據報考慮讓數位歐元可以頻繁、容易地更換加密演算法，以因應量子運算等安全威脅。",
+      "tickers": [],
+      "sentiment": "中性",
+      "url": "https://cointelegraph.com/news/ecb-considering-adaptable-digital-euro-protected-by-cryptoagility-report-says",
+      "published_at": "2026-12-12T06:44:00Z"
+    },
+    {
+      "id": "2026-12-13-029",
+      "digest_date": "2026-12-13",
+      "source": "TradingView",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "Solana 協議 Hylo 遭駭，駭客 12 秒捲走 520 萬美元",
+      "title_orig": "'gg no re': Hacker nets $5.2 million from Solana protocol Hylo in 12 seconds",
+      "summary_zh": "Solana 上的 DeFi 協議 Hylo 遭攻擊，駭客在 12 秒內轉走約 520 萬美元，再添本月加密安全事件。",
+      "tickers": [
+        "SOL"
+      ],
+      "sentiment": "負面",
+      "url": "https://www.tradingview.com/news/the_block:96e3d7f79094b:0-gg-no-re-hacker-nets-5-2-million-from-solana-protocol-hylo-in-12-seconds/",
+      "published_at": "2026-12-12"
+    },
+    {
+      "id": "2026-12-13-030",
+      "digest_date": "2026-12-13",
+      "source": "Cointelegraph",
+      "categories": [
+        "加密貨幣"
+      ],
+      "title_zh": "首檔三倍槓桿比特幣 ETF 上市首日重挫 16.5%",
+      "title_orig": "Triple-leveraged Bitcoin ETF sheds 16.5% on first day of trading",
+      "summary_zh": "槓桿倍數超過兩倍的新型比特幣 ETF 上市首日即下跌 16.5%，凸顯高槓桿商品在弱勢行情中的風險。",
+      "tickers": [
+        "BTC"
+      ],
+      "sentiment": "負面",
+      "url": "https://cointelegraph.com/news/triple-leveraged-bitcoin-etf-sheds-first-day-trading",
+      "published_at": "2026-12-11T00:55:47Z"
+    }
+  ]
+}
