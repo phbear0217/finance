@@ -8002,5 +8002,538 @@
         "published_at": "2026-12-15T05:59:55+08:00"
       }
     ]
+  },
+  {
+    "digest_date": "2026-12-16",
+    "generated_at": "2026-12-16T07:20:00+08:00",
+    "sources": [
+      "MarketWatch",
+      "TradingView",
+      "Yahoo股市",
+      "Cointelegraph"
+    ],
+    "trends": [
+      "美股跌勢擴大、年內漲幅歸零：週二道瓊重挫 786 點（-1.6%）、標普跌 1.3% 收 6,893 點創 4 月以來新低，道瓊與那指 2026 年由漲轉跌；輝達不到 50 個交易日市值腰斬，AI 融資疑慮仍是主軸。",
+      "AI「循環融資」疑慮加深：報導指甲骨文 157 億美元設備融資由輝達提供，加上 Evercore 大砍輝達新雲端營收預估，市場質疑 AI 需求的品質；本週美光財報成為記憶體與半導體情緒的關鍵檢驗。",
+      "台股失守前低：週二重挫 926 點至約 36,100 點，台積電收 2,000 元，三大法人賣超 298 億元且投信賣超 214 億元比外資還多；美股夜間續跌，台指夜盤再跌 196 點，36,000 點關卡告急。",
+      "通膨與升息壓力未解：11 月 PPI 降幅小於預期、年增仍 5.7%，紐約 Fed 威廉斯稱明年需再緊縮，智利也意外升息；強勢美元與高利率持續壓抑風險資產。",
+      "加密貨幣續弱：比特幣跌破 4.5 萬美元，24 小時一度跌 7.5%，今年遭駭金額創 96 億美元紀錄；監管面則有英國穩定幣最終規則、WisdomTree 代幣化 ETF 等中長期利多。"
+    ],
+    "outlook": {
+      "stance": "偏空",
+      "region": "歐美",
+      "summary": "股市偏空、加密貨幣偏空；美股與台股同步跌破關鍵支撐，台股對 AI 供應鏈曝險更集中、法人賣壓較重，歐美略優於亞洲。",
+      "markets": {
+        "美股": "偏空",
+        "亞股": "偏空",
+        "歐股": "資料不足",
+        "加密貨幣": "偏空"
+      },
+      "reasons": [
+        "美股偏空：連兩日大跌，標普收 4 月以來新低、道瓊與那指年內轉負，分析師認為已進入下降趨勢；PPI 偏熱與威廉斯鷹派發言讓降息無望、升息延續。",
+        "亞股偏空：台股單日跌 926 點、三大法人賣超 298 億元，MSCI 亞太（除日本）指數跌 1.9%，台指夜盤再跌 196 點；輝達腰斬與晶片出口管制風險對台灣 AI 供應鏈衝擊最直接。",
+        "歐股資料不足：今日來源僅有特斯拉輔助駕駛獲歐洲核准、英國穩定幣規則等零星消息，沒有歐洲股市行情。",
+        "加密貨幣偏空：比特幣跌破 4.5 萬美元、ETF 週一淨流出 2.89 億美元、24 小時爆倉約 4.5 億美元，風險偏好低迷；監管利多屬中長期，難扭轉短線弱勢。"
+      ],
+      "risks": [
+        "美光本週財報若優於預期，可能緩和 AI 與記憶體下行疑慮，帶動台股與半導體跌深反彈。",
+        "商務部長盧特尼克週四出席參院聽證，若撤銷輝達對中國與東南亞出口許可，亞洲半導體將再受衝擊；反之若不撤銷則可望紓壓。",
+        "台灣央行 17 日理監事會、本週美國零售銷售與英、日央行決策；數據若降溫、升息預期回落，股市有機會反彈。",
+        "指數短線跌幅已大，技術性超跌反彈可能隨時出現，偏空判斷需逐日檢視。"
+      ]
+    },
+    "items": [
+      {
+        "id": "2026-12-16-001",
+        "digest_date": "2026-12-16",
+        "source": "MarketWatch",
+        "categories": [
+          "美股"
+        ],
+        "title_zh": "道瓊與那斯達克年內漲幅歸零，賣方掌控美股",
+        "title_orig": "Dow and Nasdaq turn negative for 2026 as sellers seize control of the stock market",
+        "summary_zh": "週二道瓊重挫 786 點（-1.6%）收 47,713 點、標普跌 1.3% 收 6,893 點、那指跌 0.9%，道瓊與那指雙雙由 2026 年漲轉跌；盈透證券分析師認為市場已進入下降趨勢。",
+        "tickers": [
+          "DJI",
+          "SPX",
+          "IXIC"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.marketwatch.com/story/dow-and-nasdaq-turn-negative-for-2026-as-sellers-seize-control-of-the-stock-market-841cfe05",
+        "published_at": "2026-12-16T05:04:00+08:00"
+      },
+      {
+        "id": "2026-12-16-002",
+        "digest_date": "2026-12-16",
+        "source": "TradingView",
+        "categories": [
+          "美股"
+        ],
+        "title_zh": "路透：標普 500 收在 4 月以來最低",
+        "title_orig": "S&P 500 posts lowest close since April",
+        "summary_zh": "標普 500 連兩日大跌後收在 4 月以來最低水準，道瓊與標普同創八個月收盤低點，市場在 AI 與通膨雙重疑慮下預期波動將持續升高。",
+        "tickers": [
+          "SPX"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Q1BL:0-s-p-500-posts-lowest-close-since-april/",
+        "published_at": "2026-12-16T06:20:00+08:00"
+      },
+      {
+        "id": "2026-12-16-003",
+        "digest_date": "2026-12-16",
+        "source": "MarketWatch",
+        "categories": [
+          "美股"
+        ],
+        "title_zh": "輝瑞砸 800 億美元找新藥，2027 年展望仍疲弱",
+        "title_orig": "Pfizer spent $80 billion to find its next blockbuster. Its outlook for 2027 shows why.",
+        "summary_zh": "輝瑞預估 2027 年營收走弱，顯示大舉併購與研發投入尚未轉化為新的暢銷藥，股價應聲下跌。",
+        "tickers": [
+          "PFE"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.marketwatch.com/story/pfizer-spent-80-billion-to-find-its-next-blockbuster-its-outlook-for-2027-shows-why-8451bb71",
+        "published_at": "2026-12-16T05:08:00+08:00"
+      },
+      {
+        "id": "2026-12-16-004",
+        "digest_date": "2026-12-16",
+        "source": "MarketWatch",
+        "categories": [
+          "美股",
+          "AI"
+        ],
+        "title_zh": "特斯拉輔助駕駛軟體獲歐洲核准，股價逆勢上漲",
+        "title_orig": "Tesla's stock gains as investors cheer a big milestone in Europe",
+        "summary_zh": "歐洲監管機關有條件核准特斯拉輔助駕駛軟體，被視為可挹注營收的里程碑，帶動股價在跌勢中走高。",
+        "tickers": [
+          "TSLA"
+        ],
+        "sentiment": "正面",
+        "url": "https://www.marketwatch.com/story/europe-just-cleared-teslas-assisted-driving-software-with-a-few-notable-catches-f5d00c78",
+        "published_at": "2026-12-16T03:24:00+08:00"
+      },
+      {
+        "id": "2026-12-16-005",
+        "digest_date": "2026-12-16",
+        "source": "MarketWatch",
+        "categories": [
+          "美股"
+        ],
+        "title_zh": "FDA 核准多癌症血液篩檢 Galleri，有望納入聯邦醫療保險",
+        "title_orig": "A blood test that screens for several cancers could soon be covered by Medicare",
+        "summary_zh": "美國 FDA 核准 GRAIL 的 Galleri 多癌症早期篩檢血液檢測，後續可望獲得 Medicare 給付，對相關醫療檢測股是利多。",
+        "tickers": [
+          "GRAL"
+        ],
+        "sentiment": "正面",
+        "url": "https://www.marketwatch.com/story/a-blood-test-that-screens-for-several-cancers-could-soon-be-covered-by-medicare-9d07cf44",
+        "published_at": "2026-12-16T05:07:00+08:00"
+      },
+      {
+        "id": "2026-12-16-006",
+        "digest_date": "2026-12-16",
+        "source": "MarketWatch",
+        "categories": [
+          "美股"
+        ],
+        "title_zh": "網攻影響緩解：信安金融 401(k) 系統恢復運作",
+        "title_orig": "Principal Financial's 401(k) plans are back online following cybersecurity outage",
+        "summary_zh": "先前因資安事件導致大量退休帳戶無法交易的信安金融，系統已恢復，客戶可重新進行交易；近期金融業網攻事件頻傳。",
+        "tickers": [
+          "PFG"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.marketwatch.com/story/principal-financials-401-k-plans-are-back-online-following-cybersecurity-outage-e7fa4735",
+        "published_at": "2026-12-16T06:30:00+08:00"
+      },
+      {
+        "id": "2026-12-16-007",
+        "digest_date": "2026-12-16",
+        "source": "MarketWatch",
+        "categories": [
+          "美股"
+        ],
+        "title_zh": "川普力挺核融合潛力，Trump Media 股東剛通過併購核融合公司",
+        "title_orig": "Trump talks up fusion's 'tremendous potential' a day after Trump Media shareholders OK fusion-company merger",
+        "summary_zh": "川普與能源部長萊特對談時稱讚核融合「潛力巨大」，時間點正好在 Trump Media 股東批准與核融合公司合併的隔天。",
+        "tickers": [
+          "DJT"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.marketwatch.com/story/trump-talks-up-nuclear-fusions-tremendous-potential-a-day-after-trump-media-shareholders-ok-fusion-company-merger-0d5f6af8",
+        "published_at": "2026-12-16T05:24:00+08:00"
+      },
+      {
+        "id": "2026-12-16-008",
+        "digest_date": "2026-12-16",
+        "source": "MarketWatch",
+        "categories": [
+          "半導體",
+          "AI",
+          "美股"
+        ],
+        "title_zh": "輝達不到 50 個交易日市值腰斬，分析師：短期仍艱難",
+        "title_orig": "Nvidia's stock has officially shed 50% in less than 50 trading days: 'We think it will be hard for a while'",
+        "summary_zh": "輝達股價自 10 月高點已跌約一半，週一收 123.62 美元創 18 個月低點；Evercore 將 2028 年新雲端客戶營收預估由 1,770 億美元砍至 640 億美元，分析師建議耐心等待。",
+        "tickers": [
+          "NVDA"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.marketwatch.com/story/nvidias-stock-has-officially-shed-50-in-less-than-50-trading-days-we-think-it-will-be-hard-for-a-while-781ee437",
+        "published_at": "2026-12-16T06:20:00+08:00"
+      },
+      {
+        "id": "2026-12-16-009",
+        "digest_date": "2026-12-16",
+        "source": "TradingView",
+        "categories": [
+          "AI",
+          "半導體"
+        ],
+        "title_zh": "Semafor：甲骨文 157 億美元設備融資由輝達提供",
+        "title_orig": "Nvidia provided Oracle's $15.7 billion equipment financing, Semafor reports",
+        "summary_zh": "報導指甲骨文本週揭露的 157 億美元融資額度來自輝達，凸顯輝達自己出資支撐客戶採購的「循環融資」模式，加深市場對 AI 資本支出品質的疑慮。",
+        "tickers": [
+          "NVDA",
+          "ORCL"
+        ],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Q1BU:0-nvidia-provided-oracle-s-15-7-billion-equipment-financing-semafor-reports/",
+        "published_at": "2026-12-16T05:50:00+08:00"
+      },
+      {
+        "id": "2026-12-16-010",
+        "digest_date": "2026-12-16",
+        "source": "MarketWatch",
+        "categories": [
+          "半導體",
+          "美股"
+        ],
+        "title_zh": "美光財報將檢驗記憶體景氣，市場擔心下行循環",
+        "title_orig": "Micron's earnings will put a new memory-chip debate on display as downturn fears creep in",
+        "summary_zh": "美光即將公布財報，華爾街對記憶體景氣轉趨悲觀，但摩根士丹利仍看好；結果將影響全球記憶體與台系供應鏈情緒。",
+        "tickers": [
+          "MU"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.marketwatch.com/story/microns-earnings-will-put-a-new-memory-chip-debate-on-display-as-downturn-fears-creep-in-eae747ff",
+        "published_at": "2026-12-16T04:37:00+08:00"
+      },
+      {
+        "id": "2026-12-16-011",
+        "digest_date": "2026-12-16",
+        "source": "MarketWatch",
+        "categories": [
+          "半導體",
+          "AI"
+        ],
+        "title_zh": "分析師首選博通：Anthropic 與 OpenAI 仍大舉投資",
+        "title_orig": "Broadcom's stock is this analyst's top chip pick as Anthropic and OpenAI spend enormous amounts",
+        "summary_zh": "分析師認為博通的兩大 AI 客戶 Anthropic 與 OpenAI 支出龐大，即便市場擔憂 AI 支出前景，仍可支撐博通需求。",
+        "tickers": [
+          "AVGO"
+        ],
+        "sentiment": "正面",
+        "url": "https://www.marketwatch.com/story/broadcoms-stock-is-this-analysts-top-chip-pick-as-anthropic-and-openai-spend-enormous-amounts-b2405818",
+        "published_at": "2026-12-15T23:28:00+08:00"
+      },
+      {
+        "id": "2026-12-16-012",
+        "digest_date": "2026-12-16",
+        "source": "TradingView",
+        "categories": [
+          "AI"
+        ],
+        "title_zh": "路透解析：OpenAI「Skydive」讓 ChatGPT 直接操作電腦",
+        "title_orig": "What is OpenAI's Skydive, and how does it let ChatGPT run your computer?",
+        "summary_zh": "路透說明 OpenAI 新推出的 Skydive 功能，讓 ChatGPT 能代替使用者操作電腦完成任務，AI 代理人競賽持續升溫。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47Q15N:0-what-is-openai-s-skydive-and-how-does-it-let-chatgpt-run-your-computer/",
+        "published_at": "2026-12-16T06:45:00+08:00"
+      },
+      {
+        "id": "2026-12-16-013",
+        "digest_date": "2026-12-16",
+        "source": "Yahoo股市",
+        "categories": [
+          "台股",
+          "半導體"
+        ],
+        "title_zh": "台股重挫 926 點力守 36,000 點，台積電守住 2,000 元",
+        "title_orig": "台股重挫926點！台積電守住2千元大關 三大法人賣超298億",
+        "summary_zh": "週二台股跌 926 點、收在 36,000 點附近（約 36,102 點），台積電下跌 50 元收 2,000 元，三大法人合計賣超 298 億元，AI 賣壓沉重。（依標題與搜尋結果整理，內文因抓取限流未讀取）",
+        "tickers": [
+          "TAIEX",
+          "2330"
+        ],
+        "sentiment": "負面",
+        "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E9%87%8D%E6%8C%AB926%E9%BB%9E-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%AE%88%E4%BD%8F2%E5%8D%83%E5%85%83%E5%A4%A7%E9%97%9C-%E4%B8%89%E5%A4%A7%E6%B3%95%E4%BA%BA%E8%B3%A3%E8%B6%85298%E5%84%84-080258522.html",
+        "published_at": "2026-12-15T16:02:58+08:00"
+      },
+      {
+        "id": "2026-12-16-014",
+        "digest_date": "2026-12-16",
+        "source": "Yahoo股市",
+        "categories": [
+          "台股"
+        ],
+        "title_zh": "投信賣超 213.99 億元比外資還兇，內資防線動搖",
+        "title_orig": "台股再殺926點 外資只賣89億 投信狂砍213.99億",
+        "summary_zh": "週二賣壓主力來自投信，單日賣超約 214 億元，外資僅賣超約 89 億元，顯示年底內資調節壓力浮現。（依標題整理）",
+        "tickers": [
+          "TAIEX"
+        ],
+        "sentiment": "負面",
+        "url": "https://tw.news.yahoo.com/%E5%8F%B0%E8%82%A1%E5%86%8D%E6%AE%BA926%E9%BB%9E-%E5%A4%96%E8%B3%87%E5%8F%AA%E8%B3%A389%E5%84%84-%E6%8A%95%E4%BF%A1%E7%8B%82%E7%A0%8D213-99%E5%84%84-084233898.html",
+        "published_at": "2026-12-15T16:42:33+08:00"
+      },
+      {
+        "id": "2026-12-16-015",
+        "digest_date": "2026-12-16",
+        "source": "Yahoo股市",
+        "categories": [
+          "台股",
+          "美股"
+        ],
+        "title_zh": "盤前：美股再殺一波、輝達創新低，台指夜盤跌 196 點、3 萬 6 告急",
+        "title_orig": "【盤前】美股又殺一波輝達股價創低！台指夜盤跌196點 台股3萬6告急",
+        "summary_zh": "美股週二續跌、輝達股價再創低點，台指期夜盤下跌 196 點，台股週三開盤 36,000 點關卡面臨考驗。（依標題整理）",
+        "tickers": [
+          "TAIEX",
+          "NVDA"
+        ],
+        "sentiment": "負面",
+        "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-%E7%BE%8E%E8%82%A1%E5%8F%88%E6%AE%BA-%E6%B3%A2%E8%BC%9D%E9%81%94%E8%82%A1%E5%83%B9%E5%89%B5%E4%BD%8E-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E8%B7%8C196%E9%BB%9E-%E5%8F%B0%E8%82%A13%E8%90%AC6%E5%91%8A%E6%80%A5-222800724.html",
+        "published_at": "2026-12-16T06:28:00+08:00"
+      },
+      {
+        "id": "2026-12-16-016",
+        "digest_date": "2026-12-16",
+        "source": "Cointelegraph",
+        "categories": [
+          "總經",
+          "加密貨幣"
+        ],
+        "title_zh": "美國 11 月 PPI 降幅小於預期，通膨黏著強化 1 月升息預期",
+        "title_orig": "US producer prices fall less than expected as Bitcoin slides to $44K",
+        "summary_zh": "11 月 PPI 月減 0.1%，小於預期的 -0.2%，年增率由 6.3% 降至 5.7%，能源跌 6.8% 但服務漲 0.5%；分析師認為通膨比 CPI 顯示的更頑固，Fed 1 月再升息難以排除。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "負面",
+        "url": "https://cointelegraph.com/markets/us-producer-prices-fall-inflation-pressures-persist-bitcoin",
+        "published_at": "2026-12-16T02:03:32+08:00"
+      },
+      {
+        "id": "2026-12-16-017",
+        "digest_date": "2026-12-16",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "紐約 Fed 威廉斯：明年可能仍需「進一步緊縮」",
+        "title_orig": "NYFed's Williams Assumes Some Further Tightening Next Year",
+        "summary_zh": "紐約 Fed 總裁威廉斯表示通膨「仍太高」且有上行風險，經濟與就業穩健，預期明年需要再緊縮，與 Fed 點陣圖暗示 2027 年再升息兩碼一致。",
+        "tickers": [],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/macenews:8bee2d3d8094b:0-nyfed-s-williams-assumes-some-further-tightening-next-year/",
+        "published_at": "2026-12-16T05:50:00+08:00"
+      },
+      {
+        "id": "2026-12-16-018",
+        "digest_date": "2026-12-16",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "10 月外資持有美債增加，中國持續減持",
+        "title_orig": "Foreign US Treasury holdings rise in October; China cuts exposure further, data show",
+        "summary_zh": "美國財政部 TIC 資料顯示 10 月外國持有美債總額上升，但中國持續降低美債部位；當月 TIC 淨流入 191 億美元、長期資金淨流出 137 億美元。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L2N47Q11N:0-foreign-us-treasury-holdings-rise-in-october-china-cuts-exposure-further-data-show/",
+        "published_at": "2026-12-16T06:25:00+08:00"
+      },
+      {
+        "id": "2026-12-16-019",
+        "digest_date": "2026-12-16",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "加拿大央行總裁：全球殖利率上升主因是通膨，非 AI 融資",
+        "title_orig": "BOC's Macklem: recent rise in global bond yield curves due mainly to inflation, not financing of AI projects",
+        "summary_zh": "加拿大央行總裁麥克勒姆表示全球長天期殖利率走高主要反映通膨，而非 AI 專案融資需求，並認為私募信貸疑慮尚不足以構成系統性風險。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/macenews:2561c6c3c094b:0-boc-s-macklem-recent-rise-in-global-bond-yield-curves-due-maily-to-inflation-not-financing-of-ai-projects/",
+        "published_at": "2026-12-16T05:50:00+08:00"
+      },
+      {
+        "id": "2026-12-16-020",
+        "digest_date": "2026-12-16",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "智利央行意外升息至 4.75%",
+        "title_orig": "Chile central bank unexpectedly hikes rate to 4.75%",
+        "summary_zh": "智利央行出乎市場預期宣布升息，政策利率升至 4.75%，全球央行升息潮延續。",
+        "tickers": [],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_S0N47500D:0-chile-central-bank-unexpectedly-hikes-rate-to-4-75/",
+        "published_at": "2026-12-16T04:50:00+08:00"
+      },
+      {
+        "id": "2026-12-16-021",
+        "digest_date": "2026-12-16",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "澳洲企業活動跌至疫情以來最弱",
+        "title_orig": "Australian Business Activity Weakest Since Pandemic",
+        "summary_zh": "最新調查顯示澳洲企業活動降至疫情以來最低，亞太地區景氣放緩跡象浮現。",
+        "tickers": [],
+        "sentiment": "負面",
+        "url": "https://www.tradingview.com/news/DJN_DN20261215008249:0-australian-business-activity-weakest-since-pandemic/",
+        "published_at": "2026-12-16T06:40:00+08:00"
+      },
+      {
+        "id": "2026-12-16-022",
+        "digest_date": "2026-12-16",
+        "source": "TradingView",
+        "categories": [
+          "總經"
+        ],
+        "title_zh": "金價逢低買盤進場，終止三連跌",
+        "title_orig": "Gold snaps three-session losing streak as investors go bargain hunting",
+        "summary_zh": "在升息預期與強勢美元壓抑下連跌三日的黃金，週二吸引逢低買盤反彈。",
+        "tickers": [
+          "XAU"
+        ],
+        "sentiment": "中性",
+        "url": "https://www.tradingview.com/news/seekingalpha:2c861dcf0094b:0-gold-snaps-three-session-losing-streak-as-investors-go-bargain-hunting/",
+        "published_at": "2026-12-16T06:40:00+08:00"
+      },
+      {
+        "id": "2026-12-16-023",
+        "digest_date": "2026-12-16",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣",
+          "總經"
+        ],
+        "title_zh": "科技股賣壓蔓延亞洲，比特幣跌破 4.5 萬美元",
+        "title_orig": "Bitcoin falls below $45K as tech sell-off spreads to Asia",
+        "summary_zh": "AI 融資疑慮擴散至亞洲，MSCI 亞太（除日本）指數跌 1.9% 至 11 月下旬以來低點；比特幣 24 小時跌 7.5% 至約 4.41 萬美元，一度觸及 43,650 美元，分析師看 4 萬美元支撐。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "負面",
+        "url": "https://cointelegraph.com/markets/bitcoin-below-45k-tech-sell-off-asia",
+        "published_at": "2026-12-15T15:49:13+08:00"
+      },
+      {
+        "id": "2026-12-16-024",
+        "digest_date": "2026-12-16",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "英國央行公布英鎊系統性穩定幣最終規則",
+        "title_orig": "Bank of England lays out final terms for sterling stablecoins",
+        "summary_zh": "發行商可取得央行流動性，但發行上限約 513 億美元，並限制準備金收益；英國穩定幣監管框架成形。",
+        "tickers": [],
+        "sentiment": "中性",
+        "url": "https://cointelegraph.com/news/bank-of-england-final-rules-systemic-sterling-stablecoins",
+        "published_at": "2026-12-16T04:44:48+08:00"
+      },
+      {
+        "id": "2026-12-16-025",
+        "digest_date": "2026-12-16",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "WisdomTree 獲 SEC 不採取行動函，可發行代幣化 ETF 份額",
+        "title_orig": "WisdomTree secures SEC relief for tokenized ETF shares",
+        "summary_zh": "SEC 函允許 WisdomTree 直接將既有 ETF 份額代幣化，不必另設基金，為龐大的美國 ETF 市場開啟新的交易與結算管道。",
+        "tickers": [
+          "WT"
+        ],
+        "sentiment": "正面",
+        "url": "https://cointelegraph.com/news/wisdomtree-gets-sec-no-action-letter-for-tokenized-etf-shares",
+        "published_at": "2026-12-16T05:47:40+08:00"
+      },
+      {
+        "id": "2026-12-16-026",
+        "digest_date": "2026-12-16",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "Galaxy：沉睡 15 年的比特幣以創紀錄速度移動",
+        "title_orig": "Bitcoin dormant for 15 years moves at record pace: Galaxy",
+        "summary_zh": "早期比特幣持有者正以創紀錄速度把幣轉到較不易受密碼學攻擊的地址，約 2.31 萬顆沉睡逾 15 年的 BTC 已移動，引發市場對潛在賣壓的關注。",
+        "tickers": [
+          "BTC"
+        ],
+        "sentiment": "中性",
+        "url": "https://cointelegraph.com/news/record-23100-btc-dormant-15-years-moves-galaxy",
+        "published_at": "2026-12-16T06:02:20+08:00"
+      },
+      {
+        "id": "2026-12-16-027",
+        "digest_date": "2026-12-16",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "CertiK：2026 年加密貨幣遭竊金額創紀錄達 96 億美元",
+        "title_orig": "Crypto hackers shatter theft records with $9.6B haul in 2026: CertiK",
+        "summary_zh": "今年加密資安損失大幅攀升至 96 億美元，其中幣安遭駭占大宗，錢包遭入侵案件激增。",
+        "tickers": [],
+        "sentiment": "負面",
+        "url": "https://cointelegraph.com/news/crypto-hackers-shatter-theft-records-with-96b-haul-in-2026-certik",
+        "published_at": "2026-12-15T17:48:27+08:00"
+      },
+      {
+        "id": "2026-12-16-028",
+        "digest_date": "2026-12-16",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "美國穩定幣新規恐迫使 Circle 與 SoFi 轉向美債",
+        "title_orig": "US stablecoin rules could push Circle and SoFi toward Treasurys",
+        "summary_zh": "擬議的 40% 準備金集中度上限可能讓 Circle 改持更多高收益美債，同時削弱 SoFi 作為銀行的優勢。",
+        "tickers": [
+          "CRCL",
+          "SOFI"
+        ],
+        "sentiment": "中性",
+        "url": "https://cointelegraph.com/news/us-stablecoin-rules-could-push-circle-and-sofi-toward-treasurys",
+        "published_at": "2026-12-16T02:19:39+08:00"
+      },
+      {
+        "id": "2026-12-16-029",
+        "digest_date": "2026-12-16",
+        "source": "Cointelegraph",
+        "categories": [
+          "加密貨幣"
+        ],
+        "title_zh": "歐洲清算銀行與法國央行推出代幣化商業本票",
+        "title_orig": "Euroclear, French central bank launch tokenized debt in $322B market",
+        "summary_zh": "法國央行與 Euroclear 在規模 3,220 億美元的商業本票市場推出代幣化基礎設施，首批預計有八家發行機構。",
+        "tickers": [],
+        "sentiment": "正面",
+        "url": "https://cointelegraph.com/news/euroclear-french-central-bank-tokenized-debt",
+        "published_at": "2026-12-15T19:39:06+08:00"
+      }
+    ]
   }
 ]
