@@ -1,0 +1,587 @@
+{
+ "digest_date": "2026-12-17",
+ "generated_at": "2026-12-17T07:05:00+08:00",
+ "sources": [
+  "Yahoo股市",
+  "MarketWatch",
+  "TradingView",
+  "Cointelegraph"
+ ],
+ "trends": [
+  "科技股跌深大反彈：週三費半狂飆 5.99%、那指漲 1.48%、標普漲 1.17%，美光（+7.9%）、AMD（+9.3%）領漲；催化劑是美光與蘋果 85 億美元記憶體合約、傳 Anthropic 洽談約 170 億美元債務融資買輝達晶片，暫時緩解 AI 需求疑慮。",
+  "台股破底後 V 轉：16 日盤中探 34,847 點後收漲 764 點至 36,866 點，台指夜盤再漲 935 點；川普 G20 後表示將對中國出售更多晶片，鴻海、廣達等 AI 供應鏈受惠，但外資現貨幾乎持平、期貨淨空單近 10 萬口。",
+  "反彈之下趨勢仍弱：標普 12 月仍跌約 5%、恐創 1941 年來首次年底連四月下跌；債市信用利差擴大、美元因利差預期急升，升息壓力未解。",
+  "本週關鍵：美光週四盤後財報、參院週四質詢盧特尼克輝達出口案、英日央行可能升息，將決定這波反彈能否延續。",
+  "加密貨幣未跟上股市反彈：比特幣跌破 4.3 萬美元、ETF 流出 7.8 億美元，預測市場押注先跌到 2.5 萬的機率達 46%，情緒處於極度恐慌。"
+ ],
+ "outlook": {
+  "stance": "中性",
+  "region": "亞洲",
+  "summary": "股市由偏空回到中性、加密貨幣偏空；晶片股反彈與對中晶片出口鬆綁讓亞洲略優於歐美。",
+  "markets": {
+   "美股": "中性",
+   "亞股": "中性偏多",
+   "歐股": "資料不足",
+   "加密貨幣": "偏空"
+  },
+  "reasons": [
+   "美股中性：費半單日飆近 6%、標普收 6,974 點收復部分失土，但 12 月仍跌約 5%、信用利差擴大，殖利率與美元同步走高，一日反彈不足以確認趨勢翻轉。",
+   "亞股中性偏多：台股 16 日 V 轉漲 764 點、台指夜盤再漲 935 點、台積電 ADR 漲逾 5%；川普表示將對中國出售更多晶片，直接利多台灣 AI 伺服器與晶圓代工供應鏈。",
+   "歐股資料不足：今日來源僅有荷蘭加密稅改、英國可能升息等零星消息，沒有歐洲股市行情。",
+   "加密貨幣偏空：比特幣跌破 4.3 萬美元、ETF 單日流出 7.8 億美元，Gemini 示警可能賣幣、預測市場押注下探 2.5 萬機率 46%，並未跟隨股市反彈。"
+  ],
+  "risks": [
+   "美光週四盤後財報若展望不如預期，晶片股反彈可能快速回吐，台股首當其衝。",
+   "參院週四質詢盧特尼克輝達出口案，若出口政策反向收緊，將抵銷川普 G20 對中晶片的利多。",
+   "外資台指期淨空單近 10 萬口、現貨幾乎未回補，若外資續空，台股反彈可能只是技術性。",
+   "英、日央行本週決策與美元走強；若多國同步升息，風險資產與加密貨幣壓力將加大。"
+  ]
+ },
+ "items": [
+  {
+   "id": "2026-12-17-001",
+   "digest_date": "2026-12-17",
+   "source": "TradingView",
+   "categories": [
+    "美股",
+    "AI",
+    "半導體"
+   ],
+   "title_zh": "美股反彈收紅：科技股領漲，那指漲 1.5%、費半飆近 6%",
+   "title_orig": "US stocks jump with tech; US yields, dollar also rise",
+   "summary_zh": "週三標普 500 漲 1.17% 至 6,974 點、那指漲 1.48%、道瓊漲 203 點，費城半導體指數大漲 5.99%，AI 與晶片股跌深回補；但美債殖利率與美元同步走高。",
+   "tickers": [
+    "SPX",
+    "IXIC",
+    "SOX",
+    "NVDA",
+    "AMD",
+    "QCOM"
+   ],
+   "sentiment": "正面",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R19S:0-us-stocks-jump-with-tech-us-yields-dollar-also-rise/",
+   "published_at": "2026-12-16"
+  },
+  {
+   "id": "2026-12-17-002",
+   "digest_date": "2026-12-17",
+   "source": "MarketWatch",
+   "categories": [
+    "美股"
+   ],
+   "title_zh": "標普 500 恐 1941 年以來首見年底連四個月下跌",
+   "title_orig": "For the first time since 1941, the S&P 500 is on pace to book losses in each of the final four months of a year",
+   "summary_zh": "即使單日反彈，標普 12 月以來仍跌約 5%，若月底收黑將是 1941 年以來首度 9 到 12 月連四月下跌，顯示中期趨勢仍弱。",
+   "tickers": [
+    "SPX"
+   ],
+   "sentiment": "負面",
+   "url": "https://www.marketwatch.com/story/for-the-first-time-since-1941-the-s-p-500-is-on-pace-to-book-losses-in-each-of-the-final-four-months-of-a-year-55e93c38?mod=mw_rss_topstories",
+   "published_at": "2026-12-16T21:41:00+00:00"
+  },
+  {
+   "id": "2026-12-17-003",
+   "digest_date": "2026-12-17",
+   "source": "MarketWatch",
+   "categories": [
+    "美股",
+    "AI"
+   ],
+   "title_zh": "分析師警告：AI 排擠 IT 預算，Salesforce 股價恐落後同業",
+   "title_orig": "Salesforce's stock could trail its rivals as AI worries turn into financial reality, analyst warns",
+   "summary_zh": "分析師認為企業 IT 部門將把預算移往 AI 與資安支出，Salesforce 的成長可能因此受壓、表現落後其他軟體股。",
+   "tickers": [
+    "CRM"
+   ],
+   "sentiment": "負面",
+   "url": "https://www.marketwatch.com/story/salesforces-stock-could-trail-its-rivals-as-ai-worries-turn-into-financial-reality-analyst-warns-f7a1cb55?mod=mw_rss_topstories",
+   "published_at": "2026-12-16T22:48:00+00:00"
+  },
+  {
+   "id": "2026-12-17-004",
+   "digest_date": "2026-12-17",
+   "source": "MarketWatch",
+   "categories": [
+    "美股",
+    "AI"
+   ],
+   "title_zh": "伯恩斯坦：若 AI 泡沫崩盤，蘋果與希捷是最抗跌的硬體股",
+   "title_orig": "These hardware stocks look like the safest bets in an AI doomsday scenario, analyst says",
+   "summary_zh": "Bernstein 模擬 AI 市場重挫情境，認為蘋果股價相對突出、希捷也能守住，反映市場開始為 AI 下行情境做防禦配置。",
+   "tickers": [
+    "AAPL",
+    "STX"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.marketwatch.com/story/these-hardware-stocks-look-like-the-safest-bets-in-an-ai-doomsday-scenario-analyst-says-2f9760a1?mod=mw_rss_topstories",
+   "published_at": "2026-12-16T21:13:00+00:00"
+  },
+  {
+   "id": "2026-12-17-005",
+   "digest_date": "2026-12-17",
+   "source": "MarketWatch",
+   "categories": [
+    "美股",
+    "AI"
+   ],
+   "title_zh": "瑞穗：軟體股明年有望回神，點名甲骨文等 6 檔首選",
+   "title_orig": "Software stocks could stage a comeback next year — and these 6 were just named top picks",
+   "summary_zh": "瑞穗分析師認為甲骨文、Snowflake、Twilio 等軟體股評價已被低估，2027 年有機會反彈。",
+   "tickers": [
+    "ORCL",
+    "SNOW",
+    "TWLO"
+   ],
+   "sentiment": "正面",
+   "url": "https://www.marketwatch.com/story/software-stocks-could-stage-a-comeback-next-year-and-these-6-were-just-named-top-picks-6aa632b5?mod=mw_rss_topstories",
+   "published_at": "2026-12-16T17:35:00+00:00"
+  },
+  {
+   "id": "2026-12-17-006",
+   "digest_date": "2026-12-17",
+   "source": "Yahoo股市",
+   "categories": [
+    "台股",
+    "半導體",
+    "AI"
+   ],
+   "title_zh": "盤前：AI 股大反攻、費半飆近 6%，台指夜盤漲 935 點",
+   "title_orig": "【盤前】AI股大反攻費半飆近6%！台指夜盤漲935點　台股今有戲拚續攻",
+   "summary_zh": "美光與蘋果簽 85 億美元記憶體合約、傳 Anthropic 洽談約 170 億美元債務融資採購輝達晶片，帶動晶片股大漲；台指期夜盤漲 935 點，但外資期貨淨空單增至約 9.96 萬口，美光週四財報為下一關。",
+   "tickers": [
+    "MU",
+    "AAPL",
+    "NVDA",
+    "TSM",
+    "2330"
+   ],
+   "sentiment": "正面",
+   "url": "https://tw.news.yahoo.com/%E7%9B%A4%E5%89%8D-ai%E8%82%A1%E5%A4%A7%E5%8F%8D%E6%94%BB%E8%B2%BB%E5%8D%8A%E9%A3%86%E8%BF%916-%E5%8F%B0%E6%8C%87%E5%A4%9C%E7%9B%A4%E6%BC%B2935%E9%BB%9E-%E5%8F%B0%E8%82%A1%E4%BB%8A%E6%9C%89%E6%88%B2%E6%8B%9A%E7%BA%8C%E6%94%BB-222500259.html",
+   "published_at": "2026-12-16T22:25:00+00:00"
+  },
+  {
+   "id": "2026-12-17-007",
+   "digest_date": "2026-12-17",
+   "source": "Yahoo股市",
+   "categories": [
+    "台股"
+   ],
+   "title_zh": "台股 16 日破底後 V 轉，逆漲 764 點收 36,866 點",
+   "title_orig": "買盤點火權值股台股16日逆漲764點作收 台積電終場收漲1%",
+   "summary_zh": "加權指數盤中一度跌至 34,847 點後強彈，終場漲 764 點（+2.12%）收 36,866 點，櫃買指數漲 3.62%，台積電收漲 1%。",
+   "tickers": [
+    "TAIEX",
+    "2330"
+   ],
+   "sentiment": "正面",
+   "url": "https://tw.stock.yahoo.com/news/%E8%B2%B7%E7%9B%A4%E9%BB%9E%E7%81%AB%E6%AC%8A%E5%80%BC%E8%82%A1%E5%8F%B0%E8%82%A116%E6%97%A5%E9%80%86%E6%BC%B2764%E9%BB%9E%E4%BD%9C%E6%94%B6-%E5%8F%B0%E7%A9%8D%E9%9B%BB%E7%B5%82%E5%A0%B4%E6%94%B6%E6%BC%B21-084448893.html",
+   "published_at": "2026-12-16T08:44:48+00:00"
+  },
+  {
+   "id": "2026-12-17-008",
+   "digest_date": "2026-12-17",
+   "source": "Yahoo股市",
+   "categories": [
+    "台股"
+   ],
+   "title_zh": "振幅 2,099 點、外資僅買 5,566 萬：台股真的反轉了嗎？",
+   "title_orig": "狂震2,099點、強彈764點！外資只買5,566萬、自營避險撐九成，台股真反轉了嗎？",
+   "summary_zh": "16 日反彈主要靠自營商避險與官股買盤撐盤，三大法人合計買超約 46 億元，外資幾乎持平，籌碼面仍未見外資回補。",
+   "tickers": [
+    "TAIEX"
+   ],
+   "sentiment": "中性",
+   "url": "https://tw.stock.yahoo.com/news/%E7%8B%82%E9%9C%872-099%E9%BB%9E-%E5%BC%B7%E5%BD%88764%E9%BB%9E-%E5%A4%96%E8%B3%87%E5%8F%AA%E8%B2%B75-566%E8%90%AC-084543461.html",
+   "published_at": "2026-12-16T08:45:43+00:00"
+  },
+  {
+   "id": "2026-12-17-009",
+   "digest_date": "2026-12-17",
+   "source": "Yahoo股市",
+   "categories": [
+    "台股",
+    "半導體",
+    "AI"
+   ],
+   "title_zh": "G20 川普同意對中國出售更多晶片，鴻海、廣達等 AI 供應鏈受惠",
+   "title_orig": "G20川普同意銷陸更多晶片 AI鏈振奮！鴻海、廣達等受惠",
+   "summary_zh": "川普在 G20 與習近平會面後表示將擴大對中國晶片出口與半導體合作，但未說明範圍；分析師推測指 AI 晶片，點名台積電、鴻海、廣達、緯創、緯穎受惠。",
+   "tickers": [
+    "2330",
+    "2317",
+    "2382",
+    "3231",
+    "6669",
+    "NVDA"
+   ],
+   "sentiment": "正面",
+   "url": "https://tw.news.yahoo.com/g20%E5%B7%9D%E6%99%AE%E5%90%8C%E6%84%8F%E9%8A%B7%E9%99%B8%E6%9B%B4%E5%A4%9A%E6%99%B6%E7%89%87-ai%E9%8F%88%E6%8C%AF%E5%A5%AE-%E9%B4%BB%E6%B5%B7-%E5%BB%A3%E9%81%94%E7%AD%89%E5%8F%97%E6%83%A0-224301502.html",
+   "published_at": "2026-12-16T22:43:01+00:00"
+  },
+  {
+   "id": "2026-12-17-010",
+   "digest_date": "2026-12-17",
+   "source": "Yahoo股市",
+   "categories": [
+    "台股",
+    "AI"
+   ],
+   "title_zh": "鴻海子公司斥資 273 億元擴充算力設備",
+   "title_orig": "鴻海集團軟硬通吃！子公司斥資273億 擴充算力設備",
+   "summary_zh": "鴻海集團 16 日公告子公司投入約新台幣 273 億元添購算力設備，持續加碼 AI 基礎建設布局。",
+   "tickers": [
+    "2317"
+   ],
+   "sentiment": "正面",
+   "url": "https://tw.news.yahoo.com/%E9%B4%BB%E6%B5%B7%E9%9B%86%E5%9C%98%E8%BB%9F%E7%A1%AC%E9%80%9A%E5%90%83-%E5%AD%90%E5%85%AC%E5%8F%B8%E6%96%A5%E8%B3%87273%E5%84%84-%E6%93%B4%E5%85%85%E7%AE%97%E5%8A%9B%E8%A8%AD%E5%82%99-224301172.html",
+   "published_at": "2026-12-16T22:43:01+00:00"
+  },
+  {
+   "id": "2026-12-17-011",
+   "digest_date": "2026-12-17",
+   "source": "Yahoo股市",
+   "categories": [
+    "台股"
+   ],
+   "title_zh": "巨大美國暫扣令撤除，自行車即日起全面恢復輸美",
+   "title_orig": "巨大捷安特暫扣令撤除！即日起自行車商品全面恢復輸美",
+   "summary_zh": "美方撤銷對巨大（捷安特）產品的暫扣令，其自行車商品即日起可全面恢復出口美國，解除營運不確定性。",
+   "tickers": [
+    "9921"
+   ],
+   "sentiment": "正面",
+   "url": "https://tw.stock.yahoo.com/news/%E5%B7%A8%E5%A4%A7%E6%8D%B7%E5%AE%89%E7%89%B9%E6%9A%AB%E6%89%A3%E4%BB%A4%E6%92%A4%E9%99%A4%EF%BC%81%E5%8D%B3%E6%97%A5%E8%B5%B7%E8%87%AA%E8%A1%8C%E8%BB%8A%E5%95%86%E5%93%81%E5%85%A8%E9%9D%A2%E6%81%A2%E5%BE%A9%E8%BC%B8%E7%BE%8E-144623215.html",
+   "published_at": "2026-12-16T14:46:23+00:00"
+  },
+  {
+   "id": "2026-12-17-012",
+   "digest_date": "2026-12-17",
+   "source": "MarketWatch",
+   "categories": [
+    "半導體",
+    "AI"
+   ],
+   "title_zh": "美光財報預期大幅成長，但華爾街仍緊張",
+   "title_orig": "Micron's earnings report is expected to show major growth, but Wall Street is jittery",
+   "summary_zh": "美光將於週四美股盤後公布財報，市場預期營收大增，但投資人更在意成長能否延續；美光週三已大漲近 7.9%，並宣布與蘋果簽 85 億美元記憶體合約。",
+   "tickers": [
+    "MU",
+    "AAPL"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.marketwatch.com/story/microns-earnings-report-is-expected-to-show-major-growth-but-wall-street-is-jittery-beea1707?mod=mw_rss_topstories",
+   "published_at": "2026-12-16T21:54:00+00:00"
+  },
+  {
+   "id": "2026-12-17-013",
+   "digest_date": "2026-12-17",
+   "source": "MarketWatch",
+   "categories": [
+    "半導體",
+    "總經"
+   ],
+   "title_zh": "參院週四將質詢商務部長盧特尼克輝達出口案，市場風險浮現",
+   "title_orig": "The Senate is set to hammer Howard Lutnick over Nvidia tomorrow. Here's the possible danger to markets.",
+   "summary_zh": "盧特尼克被視為可能去職，聽證會焦點在輝達晶片出口許可；若政策轉向收緊，半導體與亞洲供應鏈可能再受衝擊。",
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment": "負面",
+   "url": "https://www.marketwatch.com/story/the-senate-is-set-to-hammer-howard-lutnick-over-nvidia-tomorrow-heres-the-possible-danger-to-markets-01a63056?mod=mw_rss_topstories",
+   "published_at": "2026-12-16T18:15:00+00:00"
+  },
+  {
+   "id": "2026-12-17-014",
+   "digest_date": "2026-12-17",
+   "source": "MarketWatch",
+   "categories": [
+    "半導體",
+    "AI"
+   ],
+   "title_zh": "輝達股價回升，但公司面臨的挑戰持續增加",
+   "title_orig": "Nvidia's stock edges higher, but the company's challenges are mounting",
+   "summary_zh": "輝達週三反彈約 3.4%，但傳出紐約州檢察長調查，以及黃仁勳更多私人爭議報導，讓投資人面臨的不確定性升高。",
+   "tickers": [
+    "NVDA"
+   ],
+   "sentiment": "負面",
+   "url": "https://www.marketwatch.com/story/nvidias-stock-rallies-but-the-companys-challenges-are-mounting-872c87f7?mod=mw_rss_topstories",
+   "published_at": "2026-12-16T22:46:00+00:00"
+  },
+  {
+   "id": "2026-12-17-015",
+   "digest_date": "2026-12-17",
+   "source": "Yahoo股市",
+   "categories": [
+    "半導體",
+    "台股"
+   ],
+   "title_zh": "台積電前進德州設新廠，邁向「美國製造 2.0」",
+   "title_orig": "台積電前進德州蓋新廠 邁向「美國製造 2.0」時代",
+   "summary_zh": "台積電將在德州設立新廠，擴大美國布局；相關報導指出供應鏈（含太陽能廠）也有望搭上新一波商機。",
+   "tickers": [
+    "2330",
+    "TSM"
+   ],
+   "sentiment": "中性",
+   "url": "https://tw.news.yahoo.com/%E5%8F%B0%E7%A9%8D%E9%9B%BB%E5%89%8D%E9%80%B2%E5%BE%B7%E5%B7%9E%E8%93%8B%E6%96%B0%E5%BB%A0-%E9%82%81%E5%90%91-%E7%BE%8E%E5%9C%8B%E8%A3%BD%E9%80%A0-2-0-224219690.html",
+   "published_at": "2026-12-16T22:42:19+00:00"
+  },
+  {
+   "id": "2026-12-17-016",
+   "digest_date": "2026-12-17",
+   "source": "TradingView",
+   "categories": [
+    "AI",
+    "半導體"
+   ],
+   "title_zh": "The Information：阿波羅、高盛設計新融資結構，支撐 5,000 億美元輝達晶片計畫",
+   "title_orig": "Apollo, Goldman Craft Novel Structure To Make $500 Billion Nvidia Chip Plan Work",
+   "summary_zh": "據 The Information 報導，阿波羅與高盛正為一項 5,000 億美元的輝達晶片採購計畫設計新型融資架構，AI 資本支出的資金來源仍是市場焦點（全文付費，細節未揭露）。",
+   "tickers": [
+    "APO",
+    "GS",
+    "NVDA"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_FWN47R1JQ:0-apollo-goldman-craft-novel-structure-to-make-500-billion-nvidia-chip-plan-work-the-information/",
+   "published_at": "2026-12-16"
+  },
+  {
+   "id": "2026-12-17-017",
+   "digest_date": "2026-12-17",
+   "source": "Yahoo股市",
+   "categories": [
+    "AI",
+    "台股"
+   ],
+   "title_zh": "童子賢：十年內未普及運用 AI，就會淪為二流國家",
+   "title_orig": "童子賢：十年內沒普及運用AI，就是二流國家",
+   "summary_zh": "和碩董事長童子賢呼籲台灣加速導入 AI，認為十年內未能普及應用將失去競爭力。",
+   "tickers": [
+    "4938"
+   ],
+   "sentiment": "中性",
+   "url": "https://tw.stock.yahoo.com/news/%E7%AB%A5%E5%AD%90%E8%B3%A2%EF%BC%9A%E5%8D%81%E5%B9%B4%E5%85%A7%E6%B2%92%E6%99%AE%E5%8F%8A%E9%81%8B%E7%94%A8ai%EF%BC%8C%E5%B0%B1%E6%98%AF%E4%BA%8C%E6%B5%81%E5%9C%8B%E5%AE%B6-115621627.html",
+   "published_at": "2026-12-16T11:56:21+00:00"
+  },
+  {
+   "id": "2026-12-17-018",
+   "digest_date": "2026-12-17",
+   "source": "MarketWatch",
+   "categories": [
+    "總經"
+   ],
+   "title_zh": "債市對經濟放緩的警訊越來越響",
+   "title_orig": "Bond-market warnings about an economic slowdown are growing louder by the day",
+   "summary_zh": "信用利差持續擴大，顯示市場壓力已從股市擴散到信用市場，經濟放緩風險升溫。",
+   "tickers": [],
+   "sentiment": "負面",
+   "url": "https://www.marketwatch.com/story/bond-market-warnings-about-an-economic-slowdown-are-growing-louder-by-the-day-ab5b6959?mod=mw_rss_topstories",
+   "published_at": "2026-12-16T18:49:00+00:00"
+  },
+  {
+   "id": "2026-12-17-019",
+   "digest_date": "2026-12-17",
+   "source": "TradingView",
+   "categories": [
+    "總經"
+   ],
+   "title_zh": "路透：美股止跌反彈，美元因利差擴大預期急升",
+   "title_orig": "Stocks bounce back, dollar surges",
+   "summary_zh": "市場預期美國與他國利差將進一步擴大，美元漲勢加速；強勢美元對新興市場資金與風險資產形成壓力。",
+   "tickers": [
+    "DXY"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.tradingview.com/news/reuters.com,2026:newsml_L6N47R137:0-stocks-bounce-back-dollar-surges/",
+   "published_at": "2026-12-16"
+  },
+  {
+   "id": "2026-12-17-020",
+   "digest_date": "2026-12-17",
+   "source": "TradingView",
+   "categories": [
+    "總經"
+   ],
+   "title_zh": "華爾街日報：Fed 官員對季度經濟預測（點陣圖）用處看法分歧",
+   "title_orig": "Fed Officials Diverge on Quarterly Projections — WSJ",
+   "summary_zh": "Fed 主席華許上週表示，明年可能調整季度利率預測的呈現方式，本週另有兩位資深官員對經濟預測摘要的效用發表不同看法。",
+   "tickers": [],
+   "sentiment": "中性",
+   "url": "https://www.tradingview.com/news/DJN_DN20261216007339:0-fed-officials-diverge-on-quarterly-projections-wsj/",
+   "published_at": "2026-12-16"
+  },
+  {
+   "id": "2026-12-17-021",
+   "digest_date": "2026-12-17",
+   "source": "MarketWatch",
+   "categories": [
+    "總經",
+    "AI"
+   ],
+   "title_zh": "美國員工投入度降至 29%，創 2011 年來新低",
+   "title_orig": "Here's how to get your spark back at work",
+   "summary_zh": "調查顯示美國員工工作投入度跌至 29%，為 2011 年以來最低，反映勞動市場士氣轉弱。",
+   "tickers": [],
+   "sentiment": "負面",
+   "url": "https://www.marketwatch.com/story/feeling-checked-out-at-work-heres-how-to-get-your-spark-back-8fa14903?mod=mw_rss_topstories",
+   "published_at": "2026-12-16T19:04:00+00:00"
+  },
+  {
+   "id": "2026-12-17-022",
+   "digest_date": "2026-12-17",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣",
+    "總經"
+   ],
+   "title_zh": "比特幣跌破 4.3 萬美元，ETF 資金流出 7.8 億美元",
+   "title_orig": "Bitcoin sinks below $43K as investors pull $780M from ETFs",
+   "summary_zh": "市場擔心英、日央行可能升息與美中貿易緊張，比特幣現貨 ETF 單日淨流出約 7.8 億美元，幣價跌破 4.3 萬美元。",
+   "tickers": [
+    "BTC"
+   ],
+   "sentiment": "負面",
+   "url": "https://cointelegraph.com/markets/bitcoin-sinks-43k-investors-pull-780m-etfs",
+   "published_at": "2026-12-16T16:24:15+00:00"
+  },
+  {
+   "id": "2026-12-17-023",
+   "digest_date": "2026-12-17",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "CryptoQuant 執行長：比特幣可能在 4 萬美元築底，或下探 3 萬",
+   "title_orig": "Bitcoin could bottom at $40K or sink to $30K, CryptoQuant CEO says",
+   "summary_zh": "恐慌情緒指標創紀錄低點，CryptoQuant 執行長認為比特幣底部可能落在 4 萬美元，最壞情境下探 3 萬美元。",
+   "tickers": [
+    "BTC"
+   ],
+   "sentiment": "負面",
+   "url": "https://cointelegraph.com/markets/bitcoin-could-bottom-40k-sink-30k-cryptoquant-ceo",
+   "published_at": "2026-12-16T08:43:09+00:00"
+  },
+  {
+   "id": "2026-12-17-024",
+   "digest_date": "2026-12-17",
+   "source": "TradingView",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "Kalshi 交易員認為比特幣先跌到 2.5 萬美元的機率達 46%",
+   "title_orig": "Kalshi traders put 46% odds on Bitcoin hitting $25,000 before $100,000",
+   "summary_zh": "預測市場 Kalshi 顯示，交易員認為比特幣先觸及 2.5 萬美元、再碰 10 萬美元的機率達 46%，情緒相當悲觀。",
+   "tickers": [
+    "BTC"
+   ],
+   "sentiment": "負面",
+   "url": "https://www.tradingview.com/news/cryptobriefing:27fadb528094b:0-kalshi-traders-put-46-odds-on-bitcoin-hitting-25-000-before-100-000/",
+   "published_at": "2026-12-16"
+  },
+  {
+   "id": "2026-12-17-025",
+   "digest_date": "2026-12-17",
+   "source": "MarketWatch",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "比特幣較合理價值低 31%，逆向投資人視為買點",
+   "title_orig": "Bitcoin is trading 31% below its fair-value estimate. Why contrarian investors see a buying opportunity.",
+   "summary_zh": "文章探討比特幣下跌是 AI 帶來的結構性威脅還是一般波動，並指出依估值模型，目前價格低於合理價值約 31%。",
+   "tickers": [
+    "BTC"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.marketwatch.com/story/is-bitcoins-slump-an-ai-driven-existential-threat-or-just-normal-market-noise-8b9781cf?mod=mw_rss_topstories",
+   "published_at": "2026-12-16T18:30:00+00:00"
+  },
+  {
+   "id": "2026-12-17-026",
+   "digest_date": "2026-12-17",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣",
+    "美股"
+   ],
+   "title_zh": "Gemini 擬發債 5,000 萬美元，並示警可能出售比特幣",
+   "title_orig": "Gemini seeks $50M debt raise, flags potential Bitcoin sales",
+   "summary_zh": "股價大跌的 Gemini 計畫發行無擔保票據籌資支應保證金借貸業務，並提及可能賣出持有的比特幣。",
+   "tickers": [
+    "GEMI",
+    "BTC"
+   ],
+   "sentiment": "負面",
+   "url": "https://cointelegraph.com/news/gemini-50m-debt-raise-flags-potential-bitcoin-sales",
+   "published_at": "2026-12-16T18:54:11+00:00"
+  },
+  {
+   "id": "2026-12-17-027",
+   "digest_date": "2026-12-17",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣",
+    "美股"
+   ],
+   "title_zh": "Strategy 承認 STRC 特別股超發，考慮保留現金因應幣價下跌",
+   "title_orig": "Strategy admits STRC overissuance, eyes cash for Bitcoin downturns",
+   "summary_zh": "Strategy 坦承 STRC 特別股發行過量，未來可能更審慎地出售特別股，並保留現金以因應比特幣下行。",
+   "tickers": [
+    "MSTR",
+    "BTC"
+   ],
+   "sentiment": "中性",
+   "url": "https://cointelegraph.com/news/strategy-strc-overissued-cash-bitcoin-downturns",
+   "published_at": "2026-12-16T10:05:34+00:00"
+  },
+  {
+   "id": "2026-12-17-028",
+   "digest_date": "2026-12-17",
+   "source": "Cointelegraph",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "荷蘭參議院通過稅改，加密貨幣仍須課未實現利得稅",
+   "title_orig": "Dutch Senate passes tax reform, keeps crypto subject to unrealized gains tax",
+   "summary_zh": "新制下直接持有加密資產者自 2029 年起須就未實現利得繳稅，對歐洲散戶持幣意願不利。",
+   "tickers": [],
+   "sentiment": "負面",
+   "url": "https://cointelegraph.com/news/dutch-senate-passes-tax-reform-keeps-crypto-subject-unrealized-gains-tax",
+   "published_at": "2026-12-16T18:17:25+00:00"
+  },
+  {
+   "id": "2026-12-17-029",
+   "digest_date": "2026-12-17",
+   "source": "TradingView",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "SEC 釐清部分借貸池不須進行證券註冊",
+   "title_orig": "SEC clarifies certain lending pools fall outside securities registration requirements",
+   "summary_zh": "美國 SEC 表示特定類型的加密借貸池不屬證券註冊範圍，DeFi 監管不確定性略為降低。",
+   "tickers": [],
+   "sentiment": "正面",
+   "url": "https://www.tradingview.com/news/the_block:5501f3df5094b:0-sec-clarifies-certain-lending-pools-fall-outside-securities-registration-requirements/",
+   "published_at": "2026-12-16"
+  },
+  {
+   "id": "2026-12-17-030",
+   "digest_date": "2026-12-17",
+   "source": "TradingView",
+   "categories": [
+    "加密貨幣"
+   ],
+   "title_zh": "BiT Global 用 BitGo 量子風險工具搬移逾 11.5 萬枚 WBTC 儲備比特幣",
+   "title_orig": "BiT Global moves over 115,000 WBTC reserve Bitcoin to new addresses using BitGo quantum risk tools",
+   "summary_zh": "WBTC 託管方將逾 11.5 萬枚儲備比特幣轉到較不受量子運算風險影響的新地址，抗量子議題持續發酵。",
+   "tickers": [
+    "WBTC",
+    "BTC"
+   ],
+   "sentiment": "中性",
+   "url": "https://www.tradingview.com/news/cryptobriefing:db2e53a9e094b:0-bit-global-moves-over-115-000-wbtc-reserve-bitcoin-to-new-addresses-using-bitgo-quantum-risk-tools/",
+   "published_at": "2026-12-16"
+  }
+ ]
+}
